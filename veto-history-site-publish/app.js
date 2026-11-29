@@ -212,9 +212,9 @@ const TEAM_MAP_CONTROL_DATA = Object.fromEntries(
   Object.entries(TEAMS_CONFIG).map(([key, cfg]) => [key, cfg.mapControl])
 );
 const allDefensiveRetake = {};
-const RETAKE_DATA_VERSION = "202611280930";
-const AGENTS_DATA_VERSION = "202611280930";
-const ECONOMY_DATA_VERSION = "202611280930";
+const RETAKE_DATA_VERSION = "202611290923";
+const AGENTS_DATA_VERSION = "202611290923";
+const ECONOMY_DATA_VERSION = "202611290923";
 const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =>
   ["ct", "t"].flatMap(side =>
     cfg.retakeMaps.map(map => ({
@@ -225,7 +225,7 @@ const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =
     }))
   )
 );
-  const MAP_IMAGE_VERSION = "202611280930";
+  const MAP_IMAGE_VERSION = "202611290923";
   const MAP_IMAGE_ASPECTS = {
     Abyss: 1,
     Summit: 1,
@@ -273,7 +273,7 @@ const calibrationOverrides = {
   "dortmund|Haven|t": []
 };
 
-const ACTIVE_TEAMS = new Set(["eintracht", "mir", "joblife", "nvjunior", "barca", "f9eicar", "f9victim", "wip", "aurora", "pixellumina", "cgn", "lamasia", "giantx", "ucam", "mandatory", "enterprise", "epiluri"]);
+const ACTIVE_TEAMS = new Set(["eintracht", "mir", "joblife", "nvjunior", "barca", "f9eicar", "f9victim", "wip", "cgn", "ucam", "mandatory", "enterprise"]);
 // Alphabetical (case/accent-insensitive); teams without data at the bottom
 const teamOrder = Object.keys(TEAMS_CONFIG)
   .filter((key) => allVetoHistoryData[key] && ACTIVE_TEAMS.has(key))

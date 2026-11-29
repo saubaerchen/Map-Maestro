@@ -85,11 +85,12 @@ TEAMS = {
                     "veto_subtitle": "VCT 2027 Kickoff prep — official vetoes since 2026-09-01 (Liquipedia)"},
     "wip":         {"prefix": "wip", "tag": "WIP", "name": "WIP Esports",
                     "roster": ["Vorwenn", "mepeezy", "TakaS", "Jesse", "wtex"]},
-    "aurora":      {"prefix": "aur", "tag": "AURA", "name": "Aurora Gaming",
+    "aurora":      {"prefix": "aur", "tag": "AURA", "name": "Aurora Gaming", "hidden": True,
                     "roster": ["Boo", "B1SK", "chiwa", "trexx", "Derke"]},
-    "pixellumina": {"prefix": "pxl", "tag": "PXL", "name": "Pixel Lumina",
+    "pixellumina": {"prefix": "pxl", "tag": "PXL", "name": "Pixel Lumina", "hidden": True,
                     "roster": ["MOLSI", "Chadi", "nataNk", "Kamisseq", "Saiz"]},
     # hidden: built as usual (its vetoes are still mirrored to opponents) but not in the team dropdown
+    # (Aurora, Pixel Lumina, La Masia, GIANTX, Enterprise (iluri) hidden on Vincent's request 2026-11-29)
     "mpmt":        {"prefix": "mpmt", "tag": "MPMT", "name": "xXxMasterProMegaTeamxXx", "hidden": True,
                     "roster": ["adore", "Michel", "moner", "ORI4K", "shawN"]},
     # CGN: Map-Info only from the Kickoff Qualifier Playoffs (Swiss stage, tournament accounts):
@@ -103,10 +104,10 @@ TEAMS = {
                     "liquipedia_vetoes": os.path.join(ROOT, "data", "staging", "cgn_vetoes_2026.json"),
                     "veto_since": "2026-11-25",
                     "veto_subtitle": "VCT 2027 Kickoff Qualifier Playoffs — official vetoes (Liquipedia)"},
-    "lamasia":     {"prefix": "lam", "tag": "MSA", "name": "La Masia",
+    "lamasia":     {"prefix": "lam", "tag": "MSA", "name": "La Masia", "hidden": True,
                     "roster": ["soren", "izana", "nayte", "lux9", "askoo"]},
     # --- Invited teams without usable official data (shown with a 'no data yet' note) ---
-    "giantx":      {"prefix": "gx", "tag": "GX", "name": "GIANTX",
+    "giantx":      {"prefix": "gx", "tag": "GX", "name": "GIANTX", "hidden": True,
                     "roster": ["globeX", "sickrey", "Vitie", "WACKIE", "ZachKappa"]},
     "ucam":        {"prefix": "ucam", "tag": "UCAM", "name": "UCAM Esports Club",
                     "roster": ["BULD", "Filu", "Flickless", "kamyk", "waddle"]},
@@ -136,7 +137,7 @@ TEAMS = {
     # Enterprise (iluri): EP's official 2026 games before the Kickoff (2026-01-29..2026-08-23), all with
     # iluri (IGL), on the 5 Kickoff maps they played. Requested by Vincent 2026-11-27. All games are used
     # (no last-3 sample). Source = Liquipedia map ids -> Valolytics esports details (+ local old-season data).
-    "epiluri":     {"prefix": "epiluri", "tag": "EP", "name": "Enterprise Esports (iluri)",
+    "epiluri":     {"prefix": "epiluri", "tag": "EP", "name": "Enterprise Esports (iluri)", "hidden": True,
                     "roster": ["iluri", "Lime", "MAGNUM", "Proxh", "kozzy"],
                     "esports_source": os.path.join(ROOT, "data", "staging", "ep_iluri_2026_preNov_raw_responses.jsonl"),
                     "ignore_core": True, "min_date": "2026-01-01",
