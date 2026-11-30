@@ -125,6 +125,21 @@ def _map_scores(game_ids, games, tag, opp_tag):
     return scores
 
 
+def _vlr_scores(prefix):
+    """{(date, norm(opponent)): {map: 'own:opp'}} from the team's VLR registry (fallback for missing game data)."""
+    path = os.path.join(VLR_DIR, f"{prefix}.json")
+    out = {}
+    for m in (json.load(open(path, encoding="utf-8"))["matches"] if os.path.exists(path) else []):
+        own = norm(m["listTeams"][0])
+        sc = {}
+        for mp in m["maps"]:
+            i = 0 if norm(mp["teams"][0]) == own else 1
+            if any(mp["score"]):
+                sc[mp["map"]] = f'{mp["score"][i]}:{mp["score"][1 - i]}'
+        out[(m["listDate"], norm(m["listTeams"][1]))] = sc
+    return out
+
+
 def build_team_liquipedia(cfg):
     """Rows from scripts/fetch_liquipedia_team_vetoes.py output (any format: Bo2/Bo3/Bo5).
 
@@ -134,7 +149,10 @@ def build_team_liquipedia(cfg):
     src = json.load(open(cfg["liquipedia_vetoes"], encoding="utf-8"))
     tag = cfg["tag"]
     games = _local_games([i for r in src if r["veto"] for i in r["veto"].get("mapIds", [])])
+    vlr = _vlr_scores(cfg["prefix"])
     rows, skipped = [], []
+    if cfg.get("veto_events"):   # keep only these tournaments (Liquipedia tournament-name prefixes)
+        src = [r for r in src if any(r["tournament"].startswith(e) for e in cfg["veto_events"])]
     for r in src:
         v = r["veto"]
         if not v or v["focusSlot"] is None:
@@ -142,6 +160,9 @@ def build_team_liquipedia(cfg):
             continue
         opp_tag = r["opponentAbbr"]
         scores = _map_scores(v.get("mapIds", []), games, tag, opp_tag)
+        # maps without local game data: VLR registry scores of the same series (same date + opponent)
+        vlr_sc = vlr.get((r["date"], norm(r["opponent"])), {})
+        scores = {**vlr_sc, **scores}
         steps = [s for s in v["steps"] if s["action"] in ("ban", "pick")]
         n_picks = sum(s["action"] == "pick" for s in steps)
         decider = v["decider"]
@@ -230,9 +251,20 @@ def manual_rows(key, cfg):
 
 
 def merge_manual(team, extra):
-    """Add manual rows not already present (same date + opponent), newest first; stable for same-day rows."""
-    have = {(r["date"], r["opponent"].lower()) for r in team["rows"]}
-    team["rows"] += [r for r in extra if (r["date"], r["opponent"].lower()) not in have]
+    """Add manual rows (same date + opponent = same series), newest first; stable for same-day rows.
+
+    Manual rows (Liquipedia match pages / screenshots) replace VLR rows of the same series: VLR vetoes can be
+    wrong (MDR vs MIR 2026-11-26 lists a Split ban outside the Kickoff pool). Rows from a team's Liquipedia
+    file are kept over manual ones, since they also carry map pool / maps played.
+    """
+    key = lambda r: (r["date"], r["opponent"].lower())
+    manual = {key(r) for r in extra}
+    team["rows"] = [r for r in team["rows"] if r.get("sourceLabel") == "liquipedia" or key(r) not in manual]
+    have = {key(r) for r in team["rows"]}
+    for r in extra:
+        if key(r) not in have:
+            team["rows"].append(r)
+            have.add(key(r))
     team["rows"].sort(key=lambda r: r["date"], reverse=True)
 
 
@@ -248,6 +280,8 @@ def main():
             data[key]["rows"] = [r for r in data[key]["rows"] if r["date"] < cfg["veto_before"]]
         if cfg.get("veto_since"):
             data[key]["rows"] = [r for r in data[key]["rows"] if r["date"] >= cfg["veto_since"]]
+        if cfg.get("veto_last"):   # newest N series only (rows are sorted newest first by merge_manual)
+            data[key]["rows"] = data[key]["rows"][:cfg["veto_last"]]
         print(f"{key:10} vetoes: {len(data[key]['rows'])}" + (f"  skipped: {skipped}" if skipped else ""))
     open(os.path.join(PUBLISH_DIR, "data.js"), "w", encoding="utf-8").write(
         "const vetoHistoryData = " + json.dumps(data, indent=2, ensure_ascii=False) + ";\n")

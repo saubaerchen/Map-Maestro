@@ -48,7 +48,7 @@ PALETTE = ["#1565C0", "#F9A825", "#C62828", "#2E7D32", "#E91E63"]
 STANDIN_COLOR = "#9E9E9E"
 
 # Display-name aliases: VLR scoreboard name -> Liquipedia Kickoff roster name.
-NAME_ALIASES = {"Indra": "xserten", "sizo": "sizovskyy", "Darxcioo": "Darxcio"}
+NAME_ALIASES = {"Indra": "xserten", "sizo": "sizovskyy", "Darxcioo": "Darxcio", "Buld": "BULD"}
 
 # key = site team key (TEAMS_CONFIG), prefix = file prefix (= registry key), tag = VLR team tag
 # roster = players coloured with the palette (current Kickoff roster first); others get STANDIN_COLOR.
@@ -56,15 +56,30 @@ TEAMS = {
     "eintracht": {"prefix": "sge", "tag": "SGE", "name": "Eintracht Frankfurt",
                   "roster": ["azury", "musashi", "Fizzy", "foe", "H1ber"]},
     "mir":       {"prefix": "mir", "tag": "MIR", "name": "MIR",
-                  "roster": ["Bishepss", "reblyik", "innersavage", "kospa1n", "xserten"]},
-    "joblife":   {"prefix": "jl", "tag": "JL", "name": "Joblife",
+                  "roster": ["Bishepss", "reblyik", "innersavage", "kospa1n", "xserten"],
+                  # Veto view: Kickoff Swiss Stage + Spike Series: IBIT (Playday 6 = forfeit, no veto) from
+                  # Liquipedia; Swiss games the stale team Matches page lacks are in manual_vetoes.json.
+                  # Requested by Vincent 2026-11-30.
+                  # Refresh: python scripts/fetch_liquipedia_team_vetoes.py --page MIR --year 2026
+                  #          --tag MIR --names "MIR" "MIR Gaming" --out data/staging/mir_vetoes_2026
+                  "liquipedia_vetoes": os.path.join(ROOT, "data", "staging", "mir_vetoes_2026.json"),
+                  "veto_events": ["VCT EMEA: Kickoff EU", "Spike Series: IBIT"],
+                  "veto_subtitle": "VCT 2027 Kickoff Swiss Stage + Spike Series: IBIT — official vetoes (Liquipedia)"},
+    "joblife":   {"prefix": "jl", "tag": "JL", "name": "Joblife", "hidden": True,
                   "roster": ["WanZeru", "Sevire", "hoody", "runneR", "soulcas"]},
-    "nvjunior":  {"prefix": "nvj", "tag": "NVJ", "name": "NAVI Junior",
+    "nvjunior":  {"prefix": "nvj", "tag": "NVJ", "name": "NAVI Junior", "hidden": True,
                   "roster": ["avey", "Darxcio", "Javelin", "Kolosha", "sizovskyy"]},
     # --- Open Qualifier teams (core = their Kickoff Open Qualifier five) ---
-    "barca":       {"prefix": "bar", "tag": "BAR", "name": "Barça eSports",
-                    "roster": ["purp0", "Fit1nho", "Pa1ze", "MONSTEERR", "Proxh"]},
-    "f9eicar":     {"prefix": "f9", "tag": "F9", "name": "F9 EICAR",
+    "barca":       {"prefix": "bar", "tag": "BAR", "name": "Barça eSports", "hidden": True,
+                    "roster": ["purp0", "Fit1nho", "Pa1ze", "MONSTEERR", "Proxh"],
+                    # Veto view: newest 10 series from Liquipedia (+ manual_vetoes.json for Swiss games the stale
+                    # team Matches page lacks). Requested by Vincent 2026-11-29.
+                    # Refresh: python scripts/fetch_liquipedia_team_vetoes.py --page "Bar%C3%A7a_eSports" --year 2026
+                    #          --tag BAR --names "Barça eSports" "Barca eSports" "FCB" --out data/staging/bar_vetoes_2026
+                    "liquipedia_vetoes": os.path.join(ROOT, "data", "staging", "bar_vetoes_2026.json"),
+                    "veto_last": 10,
+                    "veto_subtitle": "VCT 2027 Kickoff — last 10 official vetoes (Liquipedia)"},
+    "f9eicar":     {"prefix": "f9", "tag": "F9", "name": "F9 EICAR", "hidden": True,
                     "roster": ["TITOUNE", "Kajuks", "Yohpa", "poeth", "H1ber"],
                     # Veto view from Liquipedia (date rule: since 2026-09-01). Requested 2026-11-28.
                     # Refresh: python scripts/fetch_liquipedia_team_vetoes.py --page F9_EICAR --year 2026
@@ -76,21 +91,22 @@ TEAMS = {
     # but each F9 death's victimLocation is added to that kill's playerLocations (prepare_site_data
     # add_victim_locations), so Position at First Kill, Map Control, Rotation Patterns and Post-plant
     # also show where F9 players died. Run prepare_site_data for f9eicar first.
-    "f9victim":    {"prefix": "f9v", "tag": "F9", "name": "F9 Eicar (VictimLoc)",
+    "f9victim":    {"prefix": "f9v", "tag": "F9", "name": "F9 Eicar (VictimLoc)", "hidden": True,
                     "roster": ["TITOUNE", "Kajuks", "Yohpa", "poeth", "H1ber"],
                     "esports_source": os.path.join(SITE_RAW_DIR, "f9_2026_raw_responses.jsonl"),
                     "victim_loc": True,
                     "liquipedia_vetoes": os.path.join(ROOT, "data", "staging", "f9_vetoes_2026.json"),
                     "veto_since": "2026-09-01",
                     "veto_subtitle": "VCT 2027 Kickoff prep — official vetoes since 2026-09-01 (Liquipedia)"},
-    "wip":         {"prefix": "wip", "tag": "WIP", "name": "WIP Esports",
+    "wip":         {"prefix": "wip", "tag": "WIP", "name": "WIP Esports", "hidden": True,
                     "roster": ["Vorwenn", "mepeezy", "TakaS", "Jesse", "wtex"]},
     "aurora":      {"prefix": "aur", "tag": "AURA", "name": "Aurora Gaming", "hidden": True,
                     "roster": ["Boo", "B1SK", "chiwa", "trexx", "Derke"]},
     "pixellumina": {"prefix": "pxl", "tag": "PXL", "name": "Pixel Lumina", "hidden": True,
                     "roster": ["MOLSI", "Chadi", "nataNk", "Kamisseq", "Saiz"]},
     # hidden: built as usual (its vetoes are still mirrored to opponents) but not in the team dropdown
-    # (Aurora, Pixel Lumina, La Masia, GIANTX, Enterprise (iluri) hidden on Vincent's request 2026-11-29)
+    # (Aurora, Pixel Lumina, La Masia, GIANTX, Enterprise (iluri) hidden on Vincent's request 2026-11-29;
+    #  2026-11-30: everyone except Eintracht, MIR, Mandatory and CGN hidden on Vincent's request)
     "mpmt":        {"prefix": "mpmt", "tag": "MPMT", "name": "xXxMasterProMegaTeamxXx", "hidden": True,
                     "roster": ["adore", "Michel", "moner", "ORI4K", "shawN"]},
     # CGN: Map-Info only from the Kickoff Qualifier Playoffs (Swiss stage, tournament accounts):
@@ -109,11 +125,15 @@ TEAMS = {
     # --- Invited teams without usable official data (shown with a 'no data yet' note) ---
     "giantx":      {"prefix": "gx", "tag": "GX", "name": "GIANTX", "hidden": True,
                     "roster": ["globeX", "sickrey", "Vitie", "WACKIE", "ZachKappa"]},
-    "ucam":        {"prefix": "ucam", "tag": "UCAM", "name": "UCAM Esports Club",
-                    "roster": ["BULD", "Filu", "Flickless", "kamyk", "waddle"]},
+    "ucam":        {"prefix": "ucam", "tag": "UCAM", "name": "UCAM Esports Club", "hidden": True,
+                    "roster": ["BULD", "Filu", "Flickless", "kamyk", "waddle"],
+                    # Veto view: Qualifier Playoffs Swiss games only, hand-entered in manual_vetoes.json from the
+                    # Liquipedia match pages (the UCAM team Matches page did not list them yet). Requested 2026-11-29.
+                    "veto_since": "2026-11-25",
+                    "veto_subtitle": "VCT 2027 Kickoff Qualifier Playoffs — official vetoes (Liquipedia)"},
     "mandatory":   {"prefix": "mdr", "tag": "MDR", "name": "Mandatory",
                     "roster": ["Veqaj", "starxo", "runneR", "Kicks", "MiniBoo"]},
-    "enterprise":  {"prefix": "ep", "tag": "EP", "name": "Enterprise Esports",
+    "enterprise":  {"prefix": "ep", "tag": "EP", "name": "Enterprise Esports", "hidden": True,
                     "roster": ["sh1n", "rexxtoned", "iluri", "koshmaras", "stonezy"],
                     # Veto view: every 2026 veto from Liquipedia (+ tournament map pool), requested 2026-11-26.
                     # Refresh: python scripts/fetch_liquipedia_team_vetoes.py --page Enterprise_Esports --year 2026

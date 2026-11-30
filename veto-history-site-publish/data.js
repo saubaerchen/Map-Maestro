@@ -5,6 +5,171 @@ const vetoHistoryData = {
     "subtitle": "VCT 2027 Kickoff prep — official vetoes since 2026-09-01 (VLR)",
     "rows": [
       {
+        "date": "2026-11-27",
+        "opponent": "UCAM Esports Club",
+        "opponentAbbr": "UCAM",
+        "score": "2 - 0",
+        "source": "https://liquipedia.net/valorant/Match:ID_DoAjFfS0vM_0001",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Bind",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "UCAM",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "SGE",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Sunset",
+          "type": "pick",
+          "ownerLabel": "UCAM",
+          "ownerKind": "opp",
+          "score": "13:4",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "SGE",
+          "ownerKind": "team",
+          "score": "13:3",
+          "pickLabel": "SGE PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Lotus",
+          "type": "ban",
+          "ownerLabel": "UCAM",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "SGE",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-26",
+        "opponent": "GIANTX",
+        "opponentAbbr": "GX",
+        "score": "2 - 0",
+        "source": "https://liquipedia.net/valorant/Match:ID_SfWcgeE2Hf_0003",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Bind",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "SGE",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "GX",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Summit",
+          "type": "pick",
+          "ownerLabel": "SGE",
+          "ownerKind": "team",
+          "score": "13:9",
+          "pickLabel": "SGE PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "GX",
+          "ownerKind": "opp",
+          "score": "13:6",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "SGE",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "GX",
+          "ownerKind": "opp"
+        }
+      },
+      {
+        "date": "2026-11-25",
+        "opponent": "F9 EICAR",
+        "opponentAbbr": "F9",
+        "score": "2 - 1",
+        "source": "https://liquipedia.net/valorant/Match:ID_vxROdQ0rom_0005",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Sunset",
+        "deciderScore": "13:4",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "SGE",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "F9",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Summit",
+          "type": "pick",
+          "ownerLabel": "SGE",
+          "ownerKind": "team",
+          "score": "13:9",
+          "pickLabel": "SGE PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "F9",
+          "ownerKind": "opp",
+          "score": "12:14",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "SGE",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "F9",
+          "ownerKind": "opp"
+        }
+      },
+      {
         "date": "2026-10-24",
         "opponent": "CGN Esports",
         "opponentAbbr": "CGN",
@@ -279,19 +444,528 @@ const vetoHistoryData = {
   "mir": {
     "name": "MIR",
     "ownerLabel": "MIR",
-    "subtitle": "VCT 2027 Kickoff prep — official vetoes since 2026-09-01 (VLR)",
+    "subtitle": "VCT 2027 Kickoff Swiss Stage + Spike Series: IBIT — official vetoes (Liquipedia)",
     "rows": [
+      {
+        "date": "2026-11-29",
+        "opponent": "Joblife",
+        "opponentAbbr": "JL",
+        "score": "2 - 0",
+        "source": "https://liquipedia.net/valorant/Match:ID_5ioHBKv7xU_0003",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Lotus",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "JL",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Corrode",
+          "type": "pick",
+          "ownerLabel": "JL",
+          "ownerKind": "opp",
+          "score": "13:11",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Sunset",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "13:2",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "JL",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-28",
+        "opponent": "Pixel Lumina",
+        "opponentAbbr": "PXL",
+        "score": "2 - 1",
+        "source": "https://liquipedia.net/valorant/Match:ID_rBoOS0SoAe_0003",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Low (1-2)",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Europe",
+        "decider": "Sunset",
+        "deciderScore": "13:9",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Abyss",
+          "Lotus",
+          "Sunset"
+        ],
+        "deciderPlayed": true,
+        "ban1": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "PXL",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "3:13",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "PXL",
+          "ownerKind": "opp",
+          "score": "13:4",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "PXL",
+          "ownerKind": "opp"
+        }
+      },
+      {
+        "date": "2026-11-27",
+        "opponent": "F9 EICAR",
+        "opponentAbbr": "F9",
+        "score": "1 - 2",
+        "source": "https://liquipedia.net/valorant/Match:ID_RmxcsCgYth_0002",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Mid (1-1)",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Europe",
+        "decider": "Corrode",
+        "deciderScore": "4:13",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Lotus",
+          "Sunset",
+          "Corrode"
+        ],
+        "deciderPlayed": true,
+        "ban1": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "F9",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "F9",
+          "ownerKind": "opp",
+          "score": "11:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Sunset",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "13:5",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "F9",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-26",
+        "opponent": "Mandatory",
+        "opponentAbbr": "MDR",
+        "score": "2 - 0",
+        "source": "https://liquipedia.net/valorant/Match:ID_RS8cj2quBQ_0004",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Low (0-1)",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Europe",
+        "decider": "Abyss",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Corrode",
+          "Sunset"
+        ],
+        "deciderPlayed": false,
+        "ban1": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Corrode",
+          "type": "pick",
+          "ownerLabel": "MDR",
+          "ownerKind": "opp",
+          "score": "13:5",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Sunset",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "13:6",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Lotus",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-25",
+        "opponent": "La Masia",
+        "opponentAbbr": "MSA",
+        "score": "1 - 2",
+        "source": "https://liquipedia.net/valorant/Match:ID_vxROdQ0rom_0007",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Round 1 (0-0)",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Europe",
+        "decider": "Haven",
+        "deciderScore": "14:16",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Abyss",
+          "Lotus",
+          "Haven"
+        ],
+        "deciderPlayed": true,
+        "ban1": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MSA",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "13:8",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "MSA",
+          "ownerKind": "opp",
+          "score": "13:15",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MSA",
+          "ownerKind": "opp"
+        }
+      },
+      {
+        "date": "2026-11-15",
+        "opponent": "Questionmarks",
+        "opponentAbbr": "QM",
+        "score": "2 - 0",
+        "source": "https://liquipedia.net/valorant/Match:ID_bzLJgYAIzo_0004",
+        "sourceLabel": "liquipedia",
+        "event": "Spike Series: IBIT - Playday 5",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/Spike_Series/2026/Convergence_EMEA/IBIT",
+        "decider": "Lotus",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Sunset",
+          "Abyss"
+        ],
+        "deciderPlayed": false,
+        "ban1": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "QM",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Sunset",
+          "type": "pick",
+          "ownerLabel": "QM",
+          "ownerKind": "opp",
+          "score": "13:10",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "13:5",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "QM",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-13",
+        "opponent": "Locked Esports",
+        "opponentAbbr": "LCK",
+        "score": "2 - 0",
+        "source": "https://liquipedia.net/valorant/Match:ID_siv5JEQRsr_0004",
+        "sourceLabel": "liquipedia",
+        "event": "Spike Series: IBIT - Playday 4",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/Spike_Series/2026/Convergence_EMEA/IBIT",
+        "decider": "Sunset",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Lotus",
+          "Abyss"
+        ],
+        "deciderPlayed": false,
+        "ban1": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "LCK",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "LCK",
+          "ownerKind": "opp",
+          "score": "13:8",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "13:1",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "LCK",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        }
+      },
       {
         "date": "2026-11-01",
         "opponent": "IVPITER",
-        "opponentAbbr": "IVPITER",
+        "opponentAbbr": "IPT",
         "score": "1 - 2",
-        "source": "https://www.vlr.gg/777070/mir-vs-ivpiter-spike-series-2026-convergence-emea-ibit-r3",
-        "event": "Spike Series 2026: Convergence EMEA - IBIT Group Stage: Round 3",
+        "source": "https://liquipedia.net/valorant/Match:ID_ZehziAPTrL_0003",
+        "sourceLabel": "liquipedia",
+        "event": "Spike Series: IBIT - Playday 3",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/Spike_Series/2026/Convergence_EMEA/IBIT",
         "decider": "Sunset",
         "deciderScore": "10:13",
         "deciderLabel": "DECIDER",
         "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Lotus",
+          "Haven",
+          "Sunset"
+        ],
+        "deciderPlayed": true,
         "ban1": {
           "map": "Corrode",
           "type": "ban",
@@ -301,7 +975,7 @@ const vetoHistoryData = {
         "ban2": {
           "map": "Summit",
           "type": "ban",
-          "ownerLabel": "IVPITER",
+          "ownerLabel": "IPT",
           "ownerKind": "opp"
         },
         "pick1": {
@@ -316,7 +990,7 @@ const vetoHistoryData = {
         "pick2": {
           "map": "Haven",
           "type": "pick",
-          "ownerLabel": "IVPITER",
+          "ownerLabel": "IPT",
           "ownerKind": "opp",
           "score": "13:6",
           "pickLabel": "OPPONENT PICK",
@@ -331,25 +1005,44 @@ const vetoHistoryData = {
         "ban4": {
           "map": "Abyss",
           "type": "ban",
-          "ownerLabel": "IVPITER",
+          "ownerLabel": "IPT",
           "ownerKind": "opp"
         }
       },
       {
         "date": "2026-10-27",
-        "opponent": "TEAM GEORGE",
-        "opponentAbbr": "GRG",
+        "opponent": "Team George",
+        "opponentAbbr": "TGG",
         "score": "2 - 1",
-        "source": "https://www.vlr.gg/777060/mir-vs-team-george-spike-series-2026-convergence-emea-ibit-r2",
-        "event": "Spike Series 2026: Convergence EMEA - IBIT Group Stage: Round 2",
+        "source": "https://liquipedia.net/valorant/Match:ID_JQUJBzVpDz_0002",
+        "sourceLabel": "liquipedia",
+        "event": "Spike Series: IBIT - Playday 2",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/Spike_Series/2026/Convergence_EMEA/IBIT",
         "decider": "Lotus",
         "deciderScore": "13:7",
         "deciderLabel": "DECIDER",
         "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Summit",
+          "Abyss",
+          "Lotus"
+        ],
+        "deciderPlayed": true,
         "ban1": {
           "map": "Haven",
           "type": "ban",
-          "ownerLabel": "GRG",
+          "ownerLabel": "TGG",
           "ownerKind": "opp"
         },
         "ban2": {
@@ -361,7 +1054,7 @@ const vetoHistoryData = {
         "pick1": {
           "map": "Summit",
           "type": "pick",
-          "ownerLabel": "GRG",
+          "ownerLabel": "TGG",
           "ownerKind": "opp",
           "score": "13:3",
           "pickLabel": "OPPONENT PICK",
@@ -379,7 +1072,7 @@ const vetoHistoryData = {
         "ban3": {
           "map": "Bind",
           "type": "ban",
-          "ownerLabel": "GRG",
+          "ownerLabel": "TGG",
           "ownerKind": "opp"
         },
         "ban4": {
@@ -392,14 +1085,33 @@ const vetoHistoryData = {
       {
         "date": "2026-10-23",
         "opponent": "THE ONE",
-        "opponentAbbr": "THE ONE",
+        "opponentAbbr": "ONE",
         "score": "2 - 1",
-        "source": "https://www.vlr.gg/777051/the-one-vs-mir-spike-series-2026-convergence-emea-ibit-r1",
-        "event": "Spike Series 2026: Convergence EMEA - IBIT Group Stage: Round 1",
+        "source": "https://liquipedia.net/valorant/Match:ID_wK4tZQ4u2k_0001",
+        "sourceLabel": "liquipedia",
+        "event": "Spike Series: IBIT - Playday 1",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/Spike_Series/2026/Convergence_EMEA/IBIT",
         "decider": "Haven",
         "deciderScore": "13:8",
         "deciderLabel": "DECIDER",
         "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Lotus",
+          "Summit",
+          "Haven"
+        ],
+        "deciderPlayed": true,
         "ban1": {
           "map": "Corrode",
           "type": "ban",
@@ -409,7 +1121,7 @@ const vetoHistoryData = {
         "ban2": {
           "map": "Sunset",
           "type": "ban",
-          "ownerLabel": "THE ONE",
+          "ownerLabel": "ONE",
           "ownerKind": "opp"
         },
         "pick1": {
@@ -424,7 +1136,7 @@ const vetoHistoryData = {
         "pick2": {
           "map": "Summit",
           "type": "pick",
-          "ownerLabel": "THE ONE",
+          "ownerLabel": "ONE",
           "ownerKind": "opp",
           "score": "9:13",
           "pickLabel": "OPPONENT PICK",
@@ -439,7 +1151,7 @@ const vetoHistoryData = {
         "ban4": {
           "map": "Abyss",
           "type": "ban",
-          "ownerLabel": "THE ONE",
+          "ownerLabel": "ONE",
           "ownerKind": "opp"
         }
       }
@@ -450,6 +1162,116 @@ const vetoHistoryData = {
     "ownerLabel": "JL",
     "subtitle": "VCT 2027 Kickoff prep — official vetoes since 2026-09-01 (VLR)",
     "rows": [
+      {
+        "date": "2026-11-29",
+        "opponent": "MIR",
+        "opponentAbbr": "MIR",
+        "score": "0 - 2",
+        "source": "https://liquipedia.net/valorant/Match:ID_5ioHBKv7xU_0003",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Lotus",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "JL",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Corrode",
+          "type": "pick",
+          "ownerLabel": "JL",
+          "ownerKind": "team",
+          "score": "11:13",
+          "pickLabel": "JL PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Sunset",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "opp",
+          "score": "2:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "JL",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "opp"
+        }
+      },
+      {
+        "date": "2026-11-28",
+        "opponent": "Barça eSports",
+        "opponentAbbr": "BAR",
+        "score": "0 - 2",
+        "source": "https://liquipedia.net/valorant/Match:ID_rPCOPcqvGt_0003",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Summit",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "JL",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Sunset",
+          "type": "pick",
+          "ownerLabel": "JL",
+          "ownerKind": "team",
+          "score": "11:13",
+          "pickLabel": "JL PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "BAR",
+          "ownerKind": "opp",
+          "score": "4:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "JL",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "opp"
+        }
+      },
       {
         "date": "2026-10-22",
         "opponent": "Eintracht Frankfurt",
@@ -840,14 +1662,776 @@ const vetoHistoryData = {
   "barca": {
     "name": "Barça eSports",
     "ownerLabel": "BAR",
-    "subtitle": "VCT 2027 Kickoff prep — official vetoes since 2026-09-01 (VLR)",
-    "rows": []
+    "subtitle": "VCT 2027 Kickoff — last 10 official vetoes (Liquipedia)",
+    "rows": [
+      {
+        "date": "2026-11-28",
+        "opponent": "Joblife",
+        "opponentAbbr": "JL",
+        "score": "2 - 0",
+        "source": "https://liquipedia.net/valorant/Match:ID_rPCOPcqvGt_0003",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Summit",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "JL",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Sunset",
+          "type": "pick",
+          "ownerLabel": "JL",
+          "ownerKind": "opp",
+          "score": "13:11",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "BAR",
+          "ownerKind": "team",
+          "score": "13:4",
+          "pickLabel": "BAR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "JL",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-27",
+        "opponent": "La Masia",
+        "opponentAbbr": "MSA",
+        "score": "2 - 1",
+        "source": "https://liquipedia.net/valorant/Match:ID_RmxcsCgYth_0003",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Mid (1-1)",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Europe",
+        "decider": "Sunset",
+        "deciderScore": "13:5",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Bind",
+          "Lotus",
+          "Sunset"
+        ],
+        "deciderPlayed": true,
+        "ban1": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MSA",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Bind",
+          "type": "pick",
+          "ownerLabel": "MSA",
+          "ownerKind": "opp",
+          "score": "14:12",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "BAR",
+          "ownerKind": "team",
+          "score": "12:14",
+          "pickLabel": "BAR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MSA",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-26",
+        "opponent": "Natus Vincere Junior",
+        "opponentAbbr": "NAVI.J",
+        "score": "1 - 2",
+        "source": "https://liquipedia.net/valorant/Match:ID_SfWcgeE2Hf_0002",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - High (1-0)",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Europe",
+        "decider": "Bind",
+        "deciderScore": "6:13",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Corrode",
+          "Lotus",
+          "Bind"
+        ],
+        "deciderPlayed": true,
+        "ban1": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "NAVI.J",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Corrode",
+          "type": "pick",
+          "ownerLabel": "NAVI.J",
+          "ownerKind": "opp",
+          "score": "8:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "BAR",
+          "ownerKind": "team",
+          "score": "13:6",
+          "pickLabel": "BAR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "NAVI.J",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-25",
+        "opponent": "Mandatory",
+        "opponentAbbr": "MDR",
+        "score": "2 - 0",
+        "source": "https://liquipedia.net/valorant/Match:ID_vxROdQ0rom_0003",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Round 1 (0-0)",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Europe",
+        "decider": "Sunset",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Corrode",
+          "Lotus"
+        ],
+        "deciderPlayed": false,
+        "ban1": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Corrode",
+          "type": "pick",
+          "ownerLabel": "MDR",
+          "ownerKind": "opp",
+          "score": "13:7",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "BAR",
+          "ownerKind": "team",
+          "score": "13:6",
+          "pickLabel": "BAR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-15",
+        "opponent": "CGN Esports",
+        "opponentAbbr": "CGN",
+        "score": "0 - 2",
+        "source": "https://liquipedia.net/valorant/Match:ID_Tsv3qlOiGR_R06-M001",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - OQ #2",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Europe/Qualifier_2",
+        "decider": "Summit",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Corrode",
+          "Lotus"
+        ],
+        "deciderPlayed": false,
+        "ban1": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "CGN",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Corrode",
+          "type": "pick",
+          "ownerLabel": "CGN",
+          "ownerKind": "opp",
+          "score": "4:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "BAR",
+          "ownerKind": "team",
+          "score": "1:13",
+          "pickLabel": "BAR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "CGN",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-15",
+        "opponent": "WIP Esports",
+        "opponentAbbr": "WIP",
+        "score": "2 - 1",
+        "source": "https://liquipedia.net/valorant/Match:ID_Tsv3qlOiGR_R05-M001",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - OQ #2",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Europe/Qualifier_2",
+        "decider": "Corrode",
+        "deciderScore": "15:13",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Sunset",
+          "Lotus",
+          "Corrode"
+        ],
+        "deciderPlayed": true,
+        "ban1": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "WIP",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Sunset",
+          "type": "pick",
+          "ownerLabel": "WIP",
+          "ownerKind": "opp",
+          "score": "7:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "BAR",
+          "ownerKind": "team",
+          "score": "13:1",
+          "pickLabel": "BAR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "WIP",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-14",
+        "opponent": "HONK (European team)",
+        "opponentAbbr": "HONK",
+        "score": "2 - 0",
+        "source": "https://liquipedia.net/valorant/Match:ID_Tsv3qlOiGR_R04-M001",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - OQ #2",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Europe/Qualifier_2",
+        "decider": "Sunset",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Corrode",
+          "Lotus"
+        ],
+        "deciderPlayed": false,
+        "ban1": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "HONK",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Corrode",
+          "type": "pick",
+          "ownerLabel": "HONK",
+          "ownerKind": "opp",
+          "score": "",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "BAR",
+          "ownerKind": "team",
+          "score": "",
+          "pickLabel": "BAR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "HONK",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-14",
+        "opponent": "Bacon and eggs",
+        "opponentAbbr": "BAE",
+        "score": "2 - 0",
+        "source": "https://liquipedia.net/valorant/Match:ID_Tsv3qlOiGR_R03-M001",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - OQ #2",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Europe/Qualifier_2",
+        "decider": "Summit",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Bind",
+          "Lotus"
+        ],
+        "deciderPlayed": false,
+        "ban1": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "BAE",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Bind",
+          "type": "pick",
+          "ownerLabel": "BAE",
+          "ownerKind": "opp",
+          "score": "13:5",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "BAR",
+          "ownerKind": "team",
+          "score": "13:4",
+          "pickLabel": "BAR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "BAE",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-13",
+        "opponent": "Frankfurt Bahnhofsviertel",
+        "opponentAbbr": "FBV",
+        "score": "2 - 0",
+        "source": "https://liquipedia.net/valorant/Match:ID_Tsv3qlOiGR_R02-M001",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - OQ #2",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Europe/Qualifier_2",
+        "decider": "Sunset",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Bind",
+          "Lotus"
+        ],
+        "deciderPlayed": false,
+        "ban1": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "FBV",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Bind",
+          "type": "pick",
+          "ownerLabel": "FBV",
+          "ownerKind": "opp",
+          "score": "13:10",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "BAR",
+          "ownerKind": "team",
+          "score": "13:0",
+          "pickLabel": "BAR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "FBV",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-13",
+        "opponent": "Szach Mat",
+        "opponentAbbr": "SM",
+        "score": "2 - 0",
+        "source": "https://liquipedia.net/valorant/Match:ID_Tsv3qlOiGR_R01-M001",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - OQ #2",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Europe/Qualifier_2",
+        "decider": "Bind",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Sunset",
+          "Lotus"
+        ],
+        "deciderPlayed": false,
+        "ban1": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "SM",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Sunset",
+          "type": "pick",
+          "ownerLabel": "BAR",
+          "ownerKind": "team",
+          "score": "13:2",
+          "pickLabel": "BAR PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "SM",
+          "ownerKind": "opp",
+          "score": "13:2",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "SM",
+          "ownerKind": "opp"
+        }
+      }
+    ]
   },
   "f9eicar": {
     "name": "F9 EICAR",
     "ownerLabel": "F9",
     "subtitle": "VCT 2027 Kickoff prep — official vetoes since 2026-09-01 (Liquipedia)",
     "rows": [
+      {
+        "date": "2026-11-28",
+        "opponent": "CGN Esports",
+        "opponentAbbr": "CGN",
+        "score": "0 - 2",
+        "source": "https://liquipedia.net/valorant/Match:ID_rPCOPcqvGt_0001",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Lotus",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "CGN",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "F9",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "CGN",
+          "ownerKind": "opp",
+          "score": "9:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Corrode",
+          "type": "pick",
+          "ownerLabel": "F9",
+          "ownerKind": "team",
+          "score": "6:13",
+          "pickLabel": "F9 PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "CGN",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "F9",
+          "ownerKind": "team"
+        }
+      },
       {
         "date": "2026-11-27",
         "opponent": "MIR",
@@ -1511,6 +3095,61 @@ const vetoHistoryData = {
     "subtitle": "VCT 2027 Kickoff prep — official vetoes since 2026-09-01 (Liquipedia)",
     "rows": [
       {
+        "date": "2026-11-28",
+        "opponent": "CGN Esports",
+        "opponentAbbr": "CGN",
+        "score": "0 - 2",
+        "source": "https://liquipedia.net/valorant/Match:ID_rPCOPcqvGt_0001",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Lotus",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "CGN",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "F9",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "CGN",
+          "ownerKind": "opp",
+          "score": "9:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Corrode",
+          "type": "pick",
+          "ownerLabel": "F9",
+          "ownerKind": "team",
+          "score": "6:13",
+          "pickLabel": "F9 PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "CGN",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "F9",
+          "ownerKind": "team"
+        }
+      },
+      {
         "date": "2026-11-27",
         "opponent": "MIR",
         "opponentAbbr": "MIR",
@@ -2171,7 +3810,63 @@ const vetoHistoryData = {
     "name": "WIP Esports",
     "ownerLabel": "WIP",
     "subtitle": "VCT 2027 Kickoff prep — official vetoes since 2026-09-01 (VLR)",
-    "rows": []
+    "rows": [
+      {
+        "date": "2026-11-28",
+        "opponent": "UCAM Esports Club",
+        "opponentAbbr": "UCAM",
+        "score": "1 - 2",
+        "source": "https://liquipedia.net/valorant/Match:ID_rPCOPcqvGt_0002",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Sunset",
+        "deciderScore": "10:13",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "WIP",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "UCAM",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Haven",
+          "type": "pick",
+          "ownerLabel": "WIP",
+          "ownerKind": "team",
+          "score": "13:7",
+          "pickLabel": "WIP PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Corrode",
+          "type": "pick",
+          "ownerLabel": "UCAM",
+          "ownerKind": "opp",
+          "score": "8:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Lotus",
+          "type": "ban",
+          "ownerLabel": "WIP",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "UCAM",
+          "ownerKind": "opp"
+        }
+      }
+    ]
   },
   "aurora": {
     "name": "Aurora Gaming",
@@ -2183,7 +3878,63 @@ const vetoHistoryData = {
     "name": "Pixel Lumina",
     "ownerLabel": "PXL",
     "subtitle": "VCT 2027 Kickoff prep — official vetoes since 2026-09-01 (VLR)",
-    "rows": []
+    "rows": [
+      {
+        "date": "2026-11-28",
+        "opponent": "MIR",
+        "opponentAbbr": "MIR",
+        "score": "1 - 2",
+        "source": "https://liquipedia.net/valorant/Match:ID_rBoOS0SoAe_0003",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Sunset",
+        "deciderScore": "9:13",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "PXL",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "opp",
+          "score": "13:3",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "PXL",
+          "ownerKind": "team",
+          "score": "4:13",
+          "pickLabel": "PXL PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "PXL",
+          "ownerKind": "team"
+        }
+      }
+    ]
   },
   "mpmt": {
     "name": "xXxMasterProMegaTeamxXx",
@@ -2636,6 +4387,61 @@ const vetoHistoryData = {
     "subtitle": "VCT 2027 Kickoff Qualifier Playoffs — official vetoes (Liquipedia)",
     "rows": [
       {
+        "date": "2026-11-28",
+        "opponent": "F9 EICAR",
+        "opponentAbbr": "F9",
+        "score": "2 - 0",
+        "source": "https://liquipedia.net/valorant/Match:ID_rPCOPcqvGt_0001",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Lotus",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "CGN",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "F9",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "CGN",
+          "ownerKind": "team",
+          "score": "13:9",
+          "pickLabel": "CGN PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Corrode",
+          "type": "pick",
+          "ownerLabel": "F9",
+          "ownerKind": "opp",
+          "score": "13:6",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "CGN",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "F9",
+          "ownerKind": "opp"
+        }
+      },
+      {
         "date": "2026-11-27",
         "opponent": "Enterprise Esports",
         "opponentAbbr": "EP",
@@ -2859,25 +4665,687 @@ const vetoHistoryData = {
     "name": "La Masia",
     "ownerLabel": "MSA",
     "subtitle": "VCT 2027 Kickoff prep — official vetoes since 2026-09-01 (VLR)",
-    "rows": []
+    "rows": [
+      {
+        "date": "2026-11-28",
+        "opponent": "Mandatory",
+        "opponentAbbr": "MDR",
+        "score": "0 - 2",
+        "source": "https://liquipedia.net/valorant/Match:ID_rBoOS0SoAe_0002",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Bind",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MSA",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "MSA",
+          "ownerKind": "team",
+          "score": "3:13",
+          "pickLabel": "MSA PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "MDR",
+          "ownerKind": "opp",
+          "score": "11:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "MSA",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "opp"
+        }
+      },
+      {
+        "date": "2026-11-25",
+        "opponent": "MIR",
+        "opponentAbbr": "MIR",
+        "score": "2 - 1",
+        "source": "https://liquipedia.net/valorant/Match:ID_vxROdQ0rom_0007",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Haven",
+        "deciderScore": "16:14",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MSA",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "opp",
+          "score": "8:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "MSA",
+          "ownerKind": "team",
+          "score": "15:13",
+          "pickLabel": "MSA PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MSA",
+          "ownerKind": "team"
+        }
+      }
+    ]
   },
   "giantx": {
     "name": "GIANTX",
     "ownerLabel": "GX",
     "subtitle": "VCT 2027 Kickoff prep — official vetoes since 2026-09-01 (VLR)",
-    "rows": []
+    "rows": [
+      {
+        "date": "2026-11-26",
+        "opponent": "Eintracht Frankfurt",
+        "opponentAbbr": "SGE",
+        "score": "0 - 2",
+        "source": "https://liquipedia.net/valorant/Match:ID_SfWcgeE2Hf_0003",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Bind",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "SGE",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "GX",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Summit",
+          "type": "pick",
+          "ownerLabel": "SGE",
+          "ownerKind": "opp",
+          "score": "9:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "GX",
+          "ownerKind": "team",
+          "score": "6:13",
+          "pickLabel": "GX PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "SGE",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "GX",
+          "ownerKind": "team"
+        }
+      }
+    ]
   },
   "ucam": {
     "name": "UCAM Esports Club",
     "ownerLabel": "UCAM",
     "subtitle": "VCT 2027 Kickoff prep — official vetoes since 2026-09-01 (VLR)",
-    "rows": []
+    "rows": [
+      {
+        "date": "2026-11-28",
+        "opponent": "WIP Esports",
+        "opponentAbbr": "WIP",
+        "score": "2 - 1",
+        "source": "https://liquipedia.net/valorant/Match:ID_rPCOPcqvGt_0002",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Sunset",
+        "deciderScore": "13:10",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "WIP",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "UCAM",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Haven",
+          "type": "pick",
+          "ownerLabel": "WIP",
+          "ownerKind": "opp",
+          "score": "7:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Corrode",
+          "type": "pick",
+          "ownerLabel": "UCAM",
+          "ownerKind": "team",
+          "score": "13:8",
+          "pickLabel": "UCAM PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Lotus",
+          "type": "ban",
+          "ownerLabel": "WIP",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "UCAM",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-27",
+        "opponent": "Eintracht Frankfurt",
+        "opponentAbbr": "SGE",
+        "score": "0 - 2",
+        "source": "https://liquipedia.net/valorant/Match:ID_DoAjFfS0vM_0001",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Bind",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "UCAM",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "SGE",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Sunset",
+          "type": "pick",
+          "ownerLabel": "UCAM",
+          "ownerKind": "team",
+          "score": "4:13",
+          "pickLabel": "UCAM PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "SGE",
+          "ownerKind": "opp",
+          "score": "3:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Lotus",
+          "type": "ban",
+          "ownerLabel": "UCAM",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "SGE",
+          "ownerKind": "opp"
+        }
+      },
+      {
+        "date": "2026-11-26",
+        "opponent": "Enterprise Esports",
+        "opponentAbbr": "EP",
+        "score": "2 - 1",
+        "source": "https://liquipedia.net/valorant/Match:ID_SfWcgeE2Hf_0001",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Corrode",
+        "deciderScore": "13:10",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "EP",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "UCAM",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "EP",
+          "ownerKind": "opp",
+          "score": "13:15",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Bind",
+          "type": "pick",
+          "ownerLabel": "UCAM",
+          "ownerKind": "team",
+          "score": "13:9",
+          "pickLabel": "UCAM PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "EP",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "UCAM",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-25",
+        "opponent": "CGN Esports",
+        "opponentAbbr": "CGN",
+        "score": "2 - 1",
+        "source": "https://liquipedia.net/valorant/Match:ID_vxROdQ0rom_0001",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Bind",
+        "deciderScore": "13:6",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "UCAM",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "CGN",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Sunset",
+          "type": "pick",
+          "ownerLabel": "UCAM",
+          "ownerKind": "team",
+          "score": "13:8",
+          "pickLabel": "UCAM PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "CGN",
+          "ownerKind": "opp",
+          "score": "9:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "UCAM",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "CGN",
+          "ownerKind": "opp"
+        }
+      }
+    ]
   },
   "mandatory": {
     "name": "Mandatory",
     "ownerLabel": "MDR",
     "subtitle": "VCT 2027 Kickoff prep — official vetoes since 2026-09-01 (VLR)",
-    "rows": []
+    "rows": [
+      {
+        "date": "2026-11-29",
+        "opponent": "Enterprise Esports",
+        "opponentAbbr": "EP",
+        "score": "2 - 1",
+        "source": "https://www.vlr.gg/795584/mandatory-vs-enterprise-esports-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r5-2-2",
+        "event": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs Swiss Stage: Round 5 (2-2)",
+        "decider": "Abyss",
+        "deciderScore": "13:6",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "EP",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Haven",
+          "type": "pick",
+          "ownerLabel": "EP",
+          "ownerKind": "opp",
+          "score": "11:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "MDR",
+          "ownerKind": "team",
+          "score": "13:11",
+          "pickLabel": "MDR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "EP",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-28",
+        "opponent": "La Masia",
+        "opponentAbbr": "MSA",
+        "score": "2 - 0",
+        "source": "https://liquipedia.net/valorant/Match:ID_rBoOS0SoAe_0002",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Bind",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MSA",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "MSA",
+          "ownerKind": "opp",
+          "score": "13:3",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "MDR",
+          "ownerKind": "team",
+          "score": "13:11",
+          "pickLabel": "MDR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "MSA",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-27",
+        "opponent": "Aurora Gaming",
+        "opponentAbbr": "AURA",
+        "score": "2 - 1",
+        "source": "https://www.vlr.gg/795000/aurora-gaming-vs-mandatory-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r3-0-2",
+        "event": "VCT 2027: EMEA Kickoff - Europe Qualifier Playoffs Swiss Stage: Round 3 (0-2)",
+        "decider": "Sunset",
+        "deciderScore": "14:12",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "AURA",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Bind",
+          "type": "pick",
+          "ownerLabel": "MDR",
+          "ownerKind": "team",
+          "score": "16:14",
+          "pickLabel": "MDR PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Haven",
+          "type": "pick",
+          "ownerLabel": "AURA",
+          "ownerKind": "opp",
+          "score": "9:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Lotus",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "AURA",
+          "ownerKind": "opp"
+        }
+      },
+      {
+        "date": "2026-11-26",
+        "opponent": "MIR",
+        "opponentAbbr": "MIR",
+        "score": "0 - 2",
+        "source": "https://liquipedia.net/valorant/Match:ID_RS8cj2quBQ_0004",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Abyss",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Corrode",
+          "type": "pick",
+          "ownerLabel": "MDR",
+          "ownerKind": "team",
+          "score": "5:13",
+          "pickLabel": "MDR PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Sunset",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "opp",
+          "score": "6:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Lotus",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "opp"
+        }
+      },
+      {
+        "date": "2026-11-25",
+        "opponent": "Barça eSports",
+        "opponentAbbr": "BAR",
+        "score": "0 - 2",
+        "source": "https://liquipedia.net/valorant/Match:ID_vxROdQ0rom_0003",
+        "sourceLabel": "liquipedia",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Sunset",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Corrode",
+          "type": "pick",
+          "ownerLabel": "MDR",
+          "ownerKind": "team",
+          "score": "7:13",
+          "pickLabel": "MDR PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "BAR",
+          "ownerKind": "opp",
+          "score": "6:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "BAR",
+          "ownerKind": "opp"
+        }
+      }
+    ]
   },
   "enterprise": {
     "name": "Enterprise Esports",
