@@ -35,17 +35,17 @@ const TEAMS_CONFIG = {
   eintracht: {
     filePrefix:   "sge",
     mapControl:   typeof sgeMapControlData !== "undefined" ? sgeMapControlData : {},
-    statMaps:     ["Abyss", "Lotus", "Summit"],
-    retakeMaps:   ["Abyss", "Lotus", "Summit"],
-    playerColors: {"azury": "#1565C0", "musashi": "#F9A825", "Fizzy": "#C62828", "foe": "#2E7D32", "H1ber": "#E91E63"},
-    playerOrder:  ["azury", "musashi", "Fizzy", "foe", "H1ber"],
+    statMaps:     ["Abyss", "Lotus", "Summit", "Sunset"],
+    retakeMaps:   ["Abyss", "Lotus", "Summit", "Sunset"],
+    playerColors: {"azury": "#1565C0", "musashi": "#F9A825", "Fizzy": "#C62828", "foe": "#2E7D32", "H1ber": "#E91E63", "bipo": "#9E9E9E"},
+    playerOrder:  ["azury", "musashi", "Fizzy", "foe", "H1ber", "bipo"],
     displayName:  "Eintracht Frankfurt",
   },
   mir: {
     filePrefix:   "mir",
     mapControl:   typeof mirMapControlData !== "undefined" ? mirMapControlData : {},
-    statMaps:     ["Abyss", "Haven", "Lotus", "Sunset"],
-    retakeMaps:   ["Abyss", "Haven", "Lotus", "Sunset"],
+    statMaps:     ["Abyss", "Corrode", "Haven", "Lotus", "Sunset"],
+    retakeMaps:   ["Abyss", "Corrode", "Haven", "Lotus", "Sunset"],
     playerColors: {"Bishepss": "#1565C0", "reblyik": "#F9A825", "innersavage": "#C62828", "kospa1n": "#2E7D32", "xserten": "#E91E63", "feithjay": "#9E9E9E", "Raz": "#9E9E9E"},
     playerOrder:  ["Bishepss", "reblyik", "innersavage", "kospa1n", "xserten", "feithjay", "Raz"],
     displayName:  "MIR",
@@ -134,8 +134,8 @@ const TEAMS_CONFIG = {
   cgn: {
     filePrefix:   "cgn",
     mapControl:   typeof cgnMapControlData !== "undefined" ? cgnMapControlData : {},
-    statMaps:     ["Abyss", "Bind", "Lotus", "Summit", "Sunset"],
-    retakeMaps:   ["Abyss", "Bind", "Lotus", "Summit", "Sunset"],
+    statMaps:     ["Abyss", "Bind", "Corrode", "Lotus", "Summit", "Sunset"],
+    retakeMaps:   ["Abyss", "Bind", "Corrode", "Lotus", "Summit", "Sunset"],
     playerColors: {"Wolfen": "#1565C0", "Serial": "#F9A825", "shinnok": "#C62828", "samed": "#2E7D32", "Vince": "#E91E63"},
     playerOrder:  ["Wolfen", "Serial", "shinnok", "samed", "Vince"],
     displayName:  "CGN Esports",
@@ -162,22 +162,20 @@ const TEAMS_CONFIG = {
   ucam: {
     filePrefix:   "ucam",
     mapControl:   typeof ucamMapControlData !== "undefined" ? ucamMapControlData : {},
-    statMaps:     [],
-    retakeMaps:   [],
-    playerColors: {},
-    playerOrder:  [],
+    statMaps:     ["Abyss", "Bind", "Corrode", "Haven", "Lotus", "Sunset"],
+    retakeMaps:   ["Abyss", "Bind", "Corrode", "Haven", "Lotus", "Sunset"],
+    playerColors: {"BULD": "#1565C0", "Filu": "#F9A825", "Flickless": "#C62828", "kamyk": "#2E7D32", "waddle": "#E91E63"},
+    playerOrder:  ["BULD", "Filu", "Flickless", "kamyk", "waddle"],
     displayName:  "UCAM Esports Club",
-    noData:       true,
   },
   mandatory: {
     filePrefix:   "mdr",
     mapControl:   typeof mdrMapControlData !== "undefined" ? mdrMapControlData : {},
-    statMaps:     [],
-    retakeMaps:   [],
-    playerColors: {},
-    playerOrder:  [],
+    statMaps:     ["Abyss", "Bind", "Corrode", "Haven", "Lotus", "Sunset"],
+    retakeMaps:   ["Abyss", "Bind", "Corrode", "Haven", "Lotus", "Sunset"],
+    playerColors: {"Veqaj": "#1565C0", "starxo": "#F9A825", "runneR": "#C62828", "Kicks": "#2E7D32", "MiniBoo": "#E91E63"},
+    playerOrder:  ["Veqaj", "starxo", "runneR", "Kicks", "MiniBoo"],
     displayName:  "Mandatory",
-    noData:       true,
   },
   enterprise: {
     filePrefix:   "ep",
@@ -212,9 +210,9 @@ const TEAM_MAP_CONTROL_DATA = Object.fromEntries(
   Object.entries(TEAMS_CONFIG).map(([key, cfg]) => [key, cfg.mapControl])
 );
 const allDefensiveRetake = {};
-const RETAKE_DATA_VERSION = "202611290923";
-const AGENTS_DATA_VERSION = "202611290923";
-const ECONOMY_DATA_VERSION = "202611290923";
+const RETAKE_DATA_VERSION = "202611300826";
+const AGENTS_DATA_VERSION = "202611300826";
+const ECONOMY_DATA_VERSION = "202611300826";
 const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =>
   ["ct", "t"].flatMap(side =>
     cfg.retakeMaps.map(map => ({
@@ -225,7 +223,7 @@ const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =
     }))
   )
 );
-  const MAP_IMAGE_VERSION = "202611290923";
+  const MAP_IMAGE_VERSION = "202611300826";
   const MAP_IMAGE_ASPECTS = {
     Abyss: 1,
     Summit: 1,
@@ -273,7 +271,7 @@ const calibrationOverrides = {
   "dortmund|Haven|t": []
 };
 
-const ACTIVE_TEAMS = new Set(["eintracht", "mir", "joblife", "nvjunior", "barca", "f9eicar", "f9victim", "wip", "cgn", "ucam", "mandatory", "enterprise"]);
+const ACTIVE_TEAMS = new Set(["eintracht", "mir", "cgn", "mandatory"]);
 // Alphabetical (case/accent-insensitive); teams without data at the bottom
 const teamOrder = Object.keys(TEAMS_CONFIG)
   .filter((key) => allVetoHistoryData[key] && ACTIVE_TEAMS.has(key))
@@ -2263,7 +2261,121 @@ function renderVisibility() {
   mainToolbar?.classList.remove("hidden");
 }
 
+/* ── Veto Simulator ── */
+// Seven slots in the history table's column order: ban, ban, pick, pick, ban, ban, decider.
+// Slots alternate between the side that bans first and the other side; the decider is the map left over.
+const KICKOFF_MAP_POOL = ["Abyss", "Bind", "Corrode", "Haven", "Lotus", "Summit", "Sunset"];
+const SIM_SLOTS = [
+  { key: "ban1", type: "ban" }, { key: "ban2", type: "ban" },
+  { key: "pick1", type: "pick" }, { key: "pick2", type: "pick" },
+  { key: "ban3", type: "ban" }, { key: "ban4", type: "ban" }
+];
+const simToggle = document.getElementById("sim-toggle");
+const vetoSim = document.getElementById("veto-sim");
+const vetoSimBody = document.getElementById("veto-sim-body");
+const simState = { open: false, teamKey: null, starter: "team", maps: {} };
+
+function simMapPool(team) {
+  // Newest series with a full 7-map pool, else the Kickoff pool.
+  const row = (team.rows ?? []).find((r) => r.mapPool?.length === 7);
+  return row ? row.mapPool : KICKOFF_MAP_POOL;
+}
+
+function simOwner(index) {
+  const firstSide = index % 2 === 0;
+  return (firstSide ? simState.starter : (simState.starter === "team" ? "opp" : "team"));
+}
+
+function renderVetoSim(team) {
+  if (simState.teamKey !== activeTeam) {
+    simState.teamKey = activeTeam;
+    simState.maps = {};
+  }
+  simToggle.classList.toggle("active", simState.open);
+  simToggle.setAttribute("aria-expanded", String(simState.open));
+  vetoSim.classList.toggle("hidden", !simState.open);
+  if (!simState.open) return;
+
+  const teamLabel = team.ownerLabel ?? "TEAM";
+  const pool = simMapPool(team);
+  const used = new Set(Object.values(simState.maps).filter(Boolean));
+  const left = pool.filter((map) => !used.has(map));
+  const decider = left.length === 1 ? left[0] : null;
+
+  const slotCells = SIM_SLOTS.map(({ key, type }, index) => {
+    const owner = simOwner(index);
+    const ownerText = owner === "team" ? teamLabel : "OPP";
+    const value = simState.maps[key] ?? "";
+    const options = pool
+      .filter((map) => map === value || !used.has(map))
+      .map((map) => `<option value="${map}"${map === value ? " selected" : ""}>${map}</option>`)
+      .join("");
+    const label = type === "pick" ? `${ownerText} PICK` : ownerText;
+    return `
+      <td class="map-cell">
+        <div class="map-pill sim-slot ${type} ${value ? owner : "sim-empty"}">
+          <select class="sim-select" data-sim-slot="${key}" aria-label="${ownerText} ${type} ${index + 1}">
+            <option value="">${value ? "— clear —" : "+ " + type}</option>
+            ${options}
+          </select>
+          <div class="${type === "pick" ? "step-meta" : "owner-tag"}">${label}</div>
+        </div>
+      </td>
+    `;
+  }).join("");
+
+  vetoSimBody.innerHTML = `
+    <tr>
+      <td>
+        <div class="date-cell sim-info">
+          <span class="date-label">Simulation</span>
+          <span class="sim-progress">${used.size}/6 steps</span>
+          <button class="sim-reset" type="button" data-sim-reset>Reset</button>
+        </div>
+      </td>
+      <td class="opponent-cell">
+        <div class="opponent-cell-wrap sim-starter">
+          <button class="sim-starter-btn${simState.starter === "team" ? " active" : ""}" type="button" data-sim-starter="team">${teamLabel}</button>
+          <button class="sim-starter-btn${simState.starter === "opp" ? " active" : ""}" type="button" data-sim-starter="opp">OPP</button>
+        </div>
+      </td>
+      ${slotCells}
+      <td class="map-cell">
+        <div class="map-pill ${decider ? "decider" : "sim-slot sim-empty"}">
+          <p class="map-name">${decider ?? "—"}</p>
+          <div class="step-meta">${decider ? "DECIDER" : `${left.length} maps left`}</div>
+        </div>
+      </td>
+    </tr>
+  `;
+}
+
+simToggle?.addEventListener("click", () => {
+  simState.open = !simState.open;
+  renderVetoSim(allVetoHistoryData[activeTeam]);
+});
+
+vetoSimBody?.addEventListener("change", (event) => {
+  const select = event.target.closest("[data-sim-slot]");
+  if (!select) return;
+  simState.maps[select.dataset.simSlot] = select.value || null;
+  renderVetoSim(allVetoHistoryData[activeTeam]);
+});
+
+vetoSimBody?.addEventListener("click", (event) => {
+  const starter = event.target.closest("[data-sim-starter]");
+  if (starter) {
+    simState.starter = starter.dataset.simStarter;
+  } else if (event.target.closest("[data-sim-reset]")) {
+    simState.maps = {};
+  } else {
+    return;
+  }
+  renderVetoSim(allVetoHistoryData[activeTeam]);
+});
+
 function renderVeto(team) {
+  renderVetoSim(team);
   tableTitle.textContent = `${team.name} Veto History`;
   tableSubtitle.textContent = startDateFilter
     ? `${team.subtitle} starting ${startDateFilter}`
