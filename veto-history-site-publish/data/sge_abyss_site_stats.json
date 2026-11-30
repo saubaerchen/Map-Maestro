@@ -1,69 +1,74 @@
 {
   "t_side": {
-    "total_rounds": 12,
-    "rounds_won": 7,
-    "pct_rounds_won": 58.3,
-    "won_by_kills": 6,
-    "pct_won_by_kills": 50.0,
+    "total_rounds": 16,
+    "rounds_won": 11,
+    "pct_rounds_won": 68.8,
+    "won_by_kills": 10,
+    "pct_won_by_kills": 62.5,
     "won_by_explosion": 1,
-    "pct_won_by_explosion": 8.3,
-    "avg_fk_time": 27.6,
+    "pct_won_by_explosion": 6.2,
+    "avg_fk_time": 23.2,
     "sites": {
       "A": {
-        "plant_count": 3,
-        "pct_plant": 37.5,
-        "pct_win": 66.7,
-        "avg_plant_time": 56.2,
-        "min_plant_time": 33.6,
+        "plant_count": 4,
+        "pct_plant": 36.4,
+        "pct_win": 75.0,
+        "avg_plant_time": 48.7,
+        "min_plant_time": 26.3,
         "max_plant_time": 88.0,
-        "fk_to_plant_avg": 27.8,
-        "fk_to_plant_n": 3
+        "fk_to_plant_avg": 23.6,
+        "fk_to_plant_n": 4
       },
       "B": {
-        "plant_count": 5,
-        "pct_plant": 62.5,
+        "plant_count": 7,
+        "pct_plant": 63.6,
         "pct_win": 100.0,
-        "avg_plant_time": 67.4,
-        "min_plant_time": 35.8,
+        "avg_plant_time": 56.6,
+        "min_plant_time": 20.3,
         "max_plant_time": 95.6,
-        "fk_to_plant_avg": 36.9,
-        "fk_to_plant_n": 5
+        "fk_to_plant_avg": 31.4,
+        "fk_to_plant_n": 7
       }
     }
   },
   "ct_side": {
-    "total_rounds": 11,
-    "rounds_won": 3,
-    "pct_rounds_won": 27.3,
-    "won_by_kills": 3,
-    "pct_won_by_kills": 27.3,
-    "won_by_defuse": 0,
-    "pct_won_by_defuse": 0.0,
-    "avg_fk_time": 39.4,
+    "total_rounds": 23,
+    "rounds_won": 12,
+    "pct_rounds_won": 52.2,
+    "won_by_kills": 9,
+    "pct_won_by_kills": 39.1,
+    "won_by_defuse": 3,
+    "pct_won_by_defuse": 13.0,
+    "avg_fk_time": 29.4,
     "sites": {
       "A": {
-        "plant_count": 4,
-        "defuse_count": 0,
-        "pct_defuse_win": 0.0,
-        "pct_defuse_share": null,
-        "avg_defuse_time": null,
-        "fk_after_plant_avg": 9.3,
-        "fk_after_plant_n": 2
+        "plant_count": 8,
+        "defuse_count": 1,
+        "pct_defuse_win": 12.5,
+        "pct_defuse_share": 33.3,
+        "avg_defuse_time": 38.4,
+        "fk_after_plant_avg": 7.0,
+        "fk_after_plant_n": 4
       },
       "B": {
-        "plant_count": 4,
-        "defuse_count": 0,
-        "pct_defuse_win": 0.0,
-        "pct_defuse_share": null,
-        "avg_defuse_time": null,
-        "fk_after_plant_avg": 2.0,
-        "fk_after_plant_n": 2
+        "plant_count": 6,
+        "defuse_count": 2,
+        "pct_defuse_win": 33.3,
+        "pct_defuse_share": 66.7,
+        "avg_defuse_time": 14.9,
+        "fk_after_plant_avg": 2.5,
+        "fk_after_plant_n": 4
       }
     }
   },
   "team": "Eintracht Frankfurt",
   "map": "Abyss",
   "matches": [
+    {
+      "date": "2026-11-27",
+      "opponent": "UCAM",
+      "matchId": "66704705-111c-4ebd-9568-32385e781258"
+    },
     {
       "date": "2026-10-22",
       "opponent": "JL",

@@ -1,69 +1,79 @@
 {
   "t_side": {
-    "total_rounds": 26,
-    "rounds_won": 15,
-    "pct_rounds_won": 57.7,
-    "won_by_kills": 13,
-    "pct_won_by_kills": 50.0,
-    "won_by_explosion": 2,
-    "pct_won_by_explosion": 7.7,
-    "avg_fk_time": 32.9,
+    "total_rounds": 48,
+    "rounds_won": 27,
+    "pct_rounds_won": 56.2,
+    "won_by_kills": 23,
+    "pct_won_by_kills": 47.9,
+    "won_by_explosion": 4,
+    "pct_won_by_explosion": 8.3,
+    "avg_fk_time": 33.8,
     "sites": {
       "A": {
-        "plant_count": 9,
-        "pct_plant": 52.9,
+        "plant_count": 18,
+        "pct_plant": 51.4,
         "pct_win": 66.7,
-        "avg_plant_time": 63.0,
-        "min_plant_time": 25.0,
-        "max_plant_time": 77.6,
-        "fk_to_plant_avg": 24.1,
-        "fk_to_plant_n": 9
+        "avg_plant_time": 64.5,
+        "min_plant_time": 19.3,
+        "max_plant_time": 90.9,
+        "fk_to_plant_avg": 30.0,
+        "fk_to_plant_n": 17
       },
       "B": {
-        "plant_count": 8,
-        "pct_plant": 47.1,
-        "pct_win": 87.5,
-        "avg_plant_time": 51.1,
+        "plant_count": 17,
+        "pct_plant": 48.6,
+        "pct_win": 76.5,
+        "avg_plant_time": 60.3,
         "min_plant_time": 22.8,
-        "max_plant_time": 81.5,
-        "fk_to_plant_avg": 20.6,
-        "fk_to_plant_n": 8
+        "max_plant_time": 92.8,
+        "fk_to_plant_avg": 30.4,
+        "fk_to_plant_n": 16
       }
     }
   },
   "ct_side": {
-    "total_rounds": 35,
-    "rounds_won": 16,
-    "pct_rounds_won": 45.7,
-    "won_by_kills": 10,
-    "pct_won_by_kills": 28.6,
-    "won_by_defuse": 6,
-    "pct_won_by_defuse": 17.1,
-    "avg_fk_time": 38.3,
+    "total_rounds": 57,
+    "rounds_won": 30,
+    "pct_rounds_won": 52.6,
+    "won_by_kills": 20,
+    "pct_won_by_kills": 35.1,
+    "won_by_defuse": 10,
+    "pct_won_by_defuse": 17.5,
+    "avg_fk_time": 41.2,
     "sites": {
       "A": {
+        "plant_count": 20,
+        "defuse_count": 7,
+        "pct_defuse_win": 35.0,
+        "pct_defuse_share": 70.0,
+        "avg_defuse_time": 22.7,
+        "fk_after_plant_avg": 11.3,
+        "fk_after_plant_n": 14
+      },
+      "B": {
         "plant_count": 13,
         "defuse_count": 3,
         "pct_defuse_win": 23.1,
-        "pct_defuse_share": 50.0,
-        "avg_defuse_time": 28.1,
-        "fk_after_plant_avg": 16.4,
-        "fk_after_plant_n": 7
-      },
-      "B": {
-        "plant_count": 8,
-        "defuse_count": 3,
-        "pct_defuse_win": 37.5,
-        "pct_defuse_share": 50.0,
+        "pct_defuse_share": 30.0,
         "avg_defuse_time": 35.3,
-        "fk_after_plant_avg": 12.6,
-        "fk_after_plant_n": 8
+        "fk_after_plant_avg": 14.4,
+        "fk_after_plant_n": 11
       }
     }
   },
   "team": "Eintracht Frankfurt",
   "map": "Summit",
   "matches": [
+    {
+      "date": "2026-11-26",
+      "opponent": "GX",
+      "matchId": "1441b355-082a-412d-a4b9-30e08aea4fbf"
+    },
+    {
+      "date": "2026-11-25",
+      "opponent": "F9",
+      "matchId": "39f8f9e0-d1cf-40d1-89e5-b253203c4d65"
+    },
     {
       "date": "2026-10-23",
       "opponent": "EF",

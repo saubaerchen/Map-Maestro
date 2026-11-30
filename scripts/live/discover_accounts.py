@@ -203,11 +203,21 @@ def main():
                 for r in vm["groups"].get(own_tag, []):
                     if r["name"] not in names:
                         names.append(r["name"])
+            # Tournament tag = VLR tag, or the prefix the team's main accounts use (Barça: VLR 'BAR', accounts 'FCB ...').
+            tags = [own_tag]
+            for acc in reg["accounts"].values():
+                rid = acc.get("riotId", "")
+                if acc.get("team") == a.prefix and acc.get("route", "eu") == "eu" and " " in rid.split("#")[0]:
+                    pre = rid.split(" ", 1)[0]
+                    if pre not in tags:
+                        tags.append(pre)
             for n in names:
-                acc = resolve_tournament_account(f"{own_tag} {n}#epval")
-                print(f"tournament account {own_tag} {n}#epval:", "found" if acc else "not found")
-                if acc:
-                    tq.append(acc["puuid"])   # names that don't follow the pattern are found through the games
+                for t in tags:
+                    acc = resolve_tournament_account(f"{t} {n}#epval")
+                    print(f"tournament account {t} {n}#epval:", "found" if acc else "not found")
+                    if acc:
+                        tq.append(acc["puuid"])   # names that don't follow the pattern are found through the games
+                        break
         scan("esports", tq)
 
     found ={v["gameId"] for v in team["official"].values()}

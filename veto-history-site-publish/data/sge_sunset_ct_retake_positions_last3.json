@@ -1,0 +1,173 @@
+{
+  "map": "Sunset",
+  "side": "ct",
+  "selectedMaps": [
+    {
+      "date": "2026-11-27",
+      "opponent": "UCAM",
+      "matchId": "421e5b9d-a598-45cd-9afd-7b5218f8bb20",
+      "score": "13-4"
+    },
+    {
+      "date": "2026-11-25",
+      "opponent": "F9",
+      "matchId": "27875275-fd30-426b-a54e-c3130bfa66c0",
+      "score": "13-4"
+    }
+  ],
+  "sites": {
+    "A": {
+      "roundCount": 2,
+      "pointCount": 5,
+      "points": [
+        {
+          "site": "A",
+          "player": "foe",
+          "normX": 71.5592,
+          "normY": 43.2867,
+          "roundNum": 15,
+          "plantRoundTimeMs": 73458,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "421e5b9d-a598-45cd-9afd-7b5218f8bb20",
+          "score": "13-4"
+        },
+        {
+          "site": "A",
+          "player": "azury",
+          "normX": 71.4422,
+          "normY": 48.7545,
+          "roundNum": 15,
+          "plantRoundTimeMs": 73458,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "421e5b9d-a598-45cd-9afd-7b5218f8bb20",
+          "score": "13-4"
+        },
+        {
+          "site": "A",
+          "player": "foe",
+          "normX": 33.2456,
+          "normY": 27.6009,
+          "roundNum": 16,
+          "plantRoundTimeMs": 84104,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "27875275-fd30-426b-a54e-c3130bfa66c0",
+          "score": "13-4"
+        },
+        {
+          "site": "A",
+          "player": "azury",
+          "normX": 67.4642,
+          "normY": 20.7213,
+          "roundNum": 16,
+          "plantRoundTimeMs": 84104,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "27875275-fd30-426b-a54e-c3130bfa66c0",
+          "score": "13-4"
+        },
+        {
+          "site": "A",
+          "player": "Fizzy",
+          "normX": 80.7788,
+          "normY": 28.4823,
+          "roundNum": 16,
+          "plantRoundTimeMs": 84104,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "27875275-fd30-426b-a54e-c3130bfa66c0",
+          "score": "13-4"
+        }
+      ]
+    },
+    "B": {
+      "roundCount": 1,
+      "pointCount": 1,
+      "points": [
+        {
+          "site": "B",
+          "player": "Fizzy",
+          "normX": 82.331,
+          "normY": 50.0415,
+          "roundNum": 14,
+          "plantRoundTimeMs": 55952,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "27875275-fd30-426b-a54e-c3130bfa66c0",
+          "score": "13-4"
+        }
+      ]
+    }
+  },
+  "postPlant10_20": {
+    "A": {
+      "rounds": [
+        {
+          "roundNum": 15,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 11174,
+              "players": [
+                {
+                  "player": "foe",
+                  "normX": 82.3856,
+                  "normY": 38.3883
+                },
+                {
+                  "player": "azury",
+                  "normX": 78.2828,
+                  "normY": 39.2541
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 13508,
+              "players": [
+                {
+                  "player": "azury",
+                  "normX": 80.6774,
+                  "normY": 33.9969
+                }
+              ]
+            }
+          ],
+          "matchId": "421e5b9d-a598-45cd-9afd-7b5218f8bb20",
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "score": "13-4"
+        },
+        {
+          "roundNum": 16,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 13632,
+              "players": [
+                {
+                  "player": "foe",
+                  "normX": 78.6026,
+                  "normY": 19.9491
+                },
+                {
+                  "player": "azury",
+                  "normX": 81.8552,
+                  "normY": 20.5263
+                },
+                {
+                  "player": "Fizzy",
+                  "normX": 85.8488,
+                  "normY": 30.5025
+                }
+              ]
+            }
+          ],
+          "matchId": "27875275-fd30-426b-a54e-c3130bfa66c0",
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "score": "13-4"
+        }
+      ]
+    }
+  }
+}

@@ -3,6 +3,12 @@
   "side": "t",
   "selectedMaps": [
     {
+      "date": "2026-11-25",
+      "opponent": "MSA",
+      "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+      "score": "14-16"
+    },
+    {
       "date": "2026-10-10",
       "opponent": "TSE",
       "matchId": "f42dc59d-66e7-485b-a60a-57887e66d0b8",
@@ -13,19 +19,85 @@
       "opponent": "kolb",
       "matchId": "4bf52607-1797-4c76-b966-507a1b865fcb",
       "score": "13-15"
-    },
-    {
-      "date": "2026-09-26",
-      "opponent": "FRG",
-      "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-      "score": "13-8"
     }
   ],
   "sites": {
     "A": {
-      "roundCount": 13,
-      "pointCount": 36,
+      "roundCount": 9,
+      "pointCount": 26,
       "points": [
+        {
+          "site": "A",
+          "player": "kospa1n",
+          "normX": 34.675,
+          "normY": 9.1028,
+          "roundNum": 3,
+          "plantRoundTimeMs": 53625,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "A",
+          "player": "xserten",
+          "normX": 48.055,
+          "normY": 23.9528,
+          "roundNum": 3,
+          "plantRoundTimeMs": 53625,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "A",
+          "player": "reblyik",
+          "normX": 50.5,
+          "normY": 18.5753,
+          "roundNum": 11,
+          "plantRoundTimeMs": 38221,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "A",
+          "player": "Bishepss",
+          "normX": 40.2925,
+          "normY": 17.7278,
+          "roundNum": 11,
+          "plantRoundTimeMs": 38221,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "A",
+          "player": "kospa1n",
+          "normX": 54.01,
+          "normY": 13.6103,
+          "roundNum": 11,
+          "plantRoundTimeMs": 38221,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "A",
+          "player": "xserten",
+          "normX": 39.85,
+          "normY": 27.9503,
+          "roundNum": 11,
+          "plantRoundTimeMs": 38221,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
         {
           "site": "A",
           "player": "Bishepss",
@@ -265,235 +337,247 @@
           "opponent": "kolb",
           "matchId": "4bf52607-1797-4c76-b966-507a1b865fcb",
           "score": "13-15"
-        },
-        {
-          "site": "A",
-          "player": "Bishepss",
-          "normX": 37.165,
-          "normY": 12.8228,
-          "roundNum": 2,
-          "plantRoundTimeMs": 64387,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "A",
-          "player": "feithjay",
-          "normX": 39.97,
-          "normY": 16.8428,
-          "roundNum": 2,
-          "plantRoundTimeMs": 64387,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "A",
-          "player": "reblyik",
-          "normX": 48.2725,
-          "normY": 24.8078,
-          "roundNum": 2,
-          "plantRoundTimeMs": 64387,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "A",
-          "player": "Bishepss",
-          "normX": 20.635,
-          "normY": 35.1203,
-          "roundNum": 3,
-          "plantRoundTimeMs": 78357,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "A",
-          "player": "feithjay",
-          "normX": 40.2475,
-          "normY": 17.8928,
-          "roundNum": 3,
-          "plantRoundTimeMs": 78357,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "A",
-          "player": "innersavage",
-          "normX": 29.215,
-          "normY": 25.6103,
-          "roundNum": 3,
-          "plantRoundTimeMs": 78357,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "A",
-          "player": "Raz",
-          "normX": 29.815,
-          "normY": 24.5828,
-          "roundNum": 3,
-          "plantRoundTimeMs": 78357,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "A",
-          "player": "innersavage",
-          "normX": 42.205,
-          "normY": 11.2928,
-          "roundNum": 4,
-          "plantRoundTimeMs": 66738,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "A",
-          "player": "feithjay",
-          "normX": 40.0525,
-          "normY": 17.1503,
-          "roundNum": 5,
-          "plantRoundTimeMs": 77831,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "A",
-          "player": "innersavage",
-          "normX": 35.05,
-          "normY": 27.9503,
-          "roundNum": 5,
-          "plantRoundTimeMs": 77831,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "A",
-          "player": "Raz",
-          "normX": 32.53,
-          "normY": 16.5203,
-          "roundNum": 5,
-          "plantRoundTimeMs": 77831,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "A",
-          "player": "Bishepss",
-          "normX": 40.8175,
-          "normY": 19.3253,
-          "roundNum": 8,
-          "plantRoundTimeMs": 74625,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "A",
-          "player": "innersavage",
-          "normX": 50.065,
-          "normY": 14.8328,
-          "roundNum": 8,
-          "plantRoundTimeMs": 74625,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "A",
-          "player": "reblyik",
-          "normX": 45.1675,
-          "normY": 35.6378,
-          "roundNum": 8,
-          "plantRoundTimeMs": 74625,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "A",
-          "player": "feithjay",
-          "normX": 53.485,
-          "normY": 15.5303,
-          "roundNum": 9,
-          "plantRoundTimeMs": 64549,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "A",
-          "player": "Raz",
-          "normX": 39.6175,
-          "normY": 15.5378,
-          "roundNum": 9,
-          "plantRoundTimeMs": 64549,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
         }
       ]
     },
     "B": {
       "roundCount": 1,
-      "pointCount": 2,
+      "pointCount": 3,
       "points": [
         {
           "site": "B",
-          "player": "innersavage",
-          "normX": 30.1225,
-          "normY": 50.1128,
-          "roundNum": 7,
-          "plantRoundTimeMs": 82721,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
+          "player": "reblyik",
+          "normX": 53.68,
+          "normY": 64.9628,
+          "roundNum": 24,
+          "plantRoundTimeMs": 61262,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
         },
         {
           "site": "B",
-          "player": "reblyik",
-          "normX": 40.75,
-          "normY": 54.3278,
-          "roundNum": 7,
-          "plantRoundTimeMs": 82721,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
+          "player": "innersavage",
+          "normX": 31.06,
+          "normY": 49.3628,
+          "roundNum": 24,
+          "plantRoundTimeMs": 61262,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "B",
+          "player": "xserten",
+          "normX": 43.9375,
+          "normY": 45.1253,
+          "roundNum": 24,
+          "plantRoundTimeMs": 61262,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
         }
       ]
     },
     "C": {
-      "roundCount": 9,
-      "pointCount": 26,
+      "roundCount": 12,
+      "pointCount": 35,
       "points": [
+        {
+          "site": "C",
+          "player": "reblyik",
+          "normX": 41.7475,
+          "normY": 61.8428,
+          "roundNum": 1,
+          "plantRoundTimeMs": 46059,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "C",
+          "player": "Bishepss",
+          "normX": 31.4875,
+          "normY": 74.0903,
+          "roundNum": 1,
+          "plantRoundTimeMs": 46059,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "C",
+          "player": "xserten",
+          "normX": 40.6675,
+          "normY": 81.2753,
+          "roundNum": 1,
+          "plantRoundTimeMs": 46059,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "C",
+          "player": "reblyik",
+          "normX": 38.3725,
+          "normY": 82.1903,
+          "roundNum": 4,
+          "plantRoundTimeMs": 42543,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "C",
+          "player": "innersavage",
+          "normX": 33.655,
+          "normY": 75.5753,
+          "roundNum": 4,
+          "plantRoundTimeMs": 42543,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "C",
+          "player": "xserten",
+          "normX": 77.4475,
+          "normY": 69.7703,
+          "roundNum": 4,
+          "plantRoundTimeMs": 42543,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "C",
+          "player": "Bishepss",
+          "normX": 32.4925,
+          "normY": 88.0928,
+          "roundNum": 5,
+          "plantRoundTimeMs": 68631,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "C",
+          "player": "reblyik",
+          "normX": 39.7975,
+          "normY": 73.7228,
+          "roundNum": 8,
+          "plantRoundTimeMs": 33336,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "C",
+          "player": "Bishepss",
+          "normX": 40.24,
+          "normY": 83.3378,
+          "roundNum": 8,
+          "plantRoundTimeMs": 33336,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "C",
+          "player": "kospa1n",
+          "normX": 38.3875,
+          "normY": 77.0453,
+          "roundNum": 8,
+          "plantRoundTimeMs": 33336,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "C",
+          "player": "innersavage",
+          "normX": 38.875,
+          "normY": 83.5928,
+          "roundNum": 8,
+          "plantRoundTimeMs": 33336,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "C",
+          "player": "xserten",
+          "normX": 32.1925,
+          "normY": 47.5403,
+          "roundNum": 8,
+          "plantRoundTimeMs": 33336,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "C",
+          "player": "Bishepss",
+          "normX": 40.705,
+          "normY": 79.1078,
+          "roundNum": 10,
+          "plantRoundTimeMs": 30966,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "C",
+          "player": "kospa1n",
+          "normX": 52.5025,
+          "normY": 65.8553,
+          "roundNum": 10,
+          "plantRoundTimeMs": 30966,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "C",
+          "player": "innersavage",
+          "normX": 33.07,
+          "normY": 91.7003,
+          "roundNum": 10,
+          "plantRoundTimeMs": 30966,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
+        {
+          "site": "C",
+          "player": "xserten",
+          "normX": 48.97,
+          "normY": 79.2353,
+          "roundNum": 10,
+          "plantRoundTimeMs": 30966,
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "score": "14-16"
+        },
         {
           "site": "C",
           "player": "feithjay",
@@ -721,90 +805,6 @@
           "opponent": "kolb",
           "matchId": "4bf52607-1797-4c76-b966-507a1b865fcb",
           "score": "13-15"
-        },
-        {
-          "site": "C",
-          "player": "Bishepss",
-          "normX": 30.8875,
-          "normY": 50.8928,
-          "roundNum": 0,
-          "plantRoundTimeMs": 69033,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "C",
-          "player": "feithjay",
-          "normX": 41.4775,
-          "normY": 87.2003,
-          "roundNum": 0,
-          "plantRoundTimeMs": 69033,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "C",
-          "player": "innersavage",
-          "normX": 33.4975,
-          "normY": 73.8578,
-          "roundNum": 0,
-          "plantRoundTimeMs": 69033,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "C",
-          "player": "Bishepss",
-          "normX": 38.53,
-          "normY": 82.0853,
-          "roundNum": 11,
-          "plantRoundTimeMs": 25929,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "C",
-          "player": "innersavage",
-          "normX": 33.715,
-          "normY": 73.7753,
-          "roundNum": 11,
-          "plantRoundTimeMs": 25929,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "C",
-          "player": "reblyik",
-          "normX": 58.1425,
-          "normY": 79.9403,
-          "roundNum": 11,
-          "plantRoundTimeMs": 25929,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
-        },
-        {
-          "site": "C",
-          "player": "Raz",
-          "normX": 33.6475,
-          "normY": 80.6603,
-          "roundNum": 11,
-          "plantRoundTimeMs": 25929,
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "score": "13-8"
         }
       ]
     }
@@ -812,6 +812,113 @@
   "postPlant10_20": {
     "C": {
       "rounds": [
+        {
+          "roundNum": 4,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 12897,
+              "players": [
+                {
+                  "player": "reblyik",
+                  "normX": 33.97,
+                  "normY": 83.7728
+                },
+                {
+                  "player": "innersavage",
+                  "normX": 33.85,
+                  "normY": 72.8378
+                },
+                {
+                  "player": "xserten",
+                  "normX": 49.8325,
+                  "normY": 61.5128
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 18857,
+              "players": [
+                {
+                  "player": "reblyik",
+                  "normX": 33.85,
+                  "normY": 82.0403
+                },
+                {
+                  "player": "xserten",
+                  "normX": 74.32,
+                  "normY": 61.6328
+                }
+              ]
+            }
+          ],
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "score": "14-16"
+        },
+        {
+          "roundNum": 8,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 11688,
+              "players": [
+                {
+                  "player": "reblyik",
+                  "normX": 40.9075,
+                  "normY": 73.6028
+                },
+                {
+                  "player": "Bishepss",
+                  "normX": 42.8725,
+                  "normY": 80.1053
+                },
+                {
+                  "player": "kospa1n",
+                  "normX": 37.165,
+                  "normY": 74.4653
+                },
+                {
+                  "player": "innersavage",
+                  "normX": 30.1075,
+                  "normY": 73.9928
+                }
+              ]
+            }
+          ],
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "score": "14-16"
+        },
+        {
+          "roundNum": 10,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 17789,
+              "players": [
+                {
+                  "player": "Bishepss",
+                  "normX": 39.4225,
+                  "normY": 76.6103
+                },
+                {
+                  "player": "innersavage",
+                  "normX": 28.075,
+                  "normY": 69.6653
+                },
+                {
+                  "player": "xserten",
+                  "normX": 50.53,
+                  "normY": 76.9703
+                }
+              ]
+            }
+          ],
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "score": "14-16"
+        },
         {
           "roundNum": 16,
           "snapshots": [
@@ -913,129 +1020,45 @@
           "date": "2026-09-27",
           "opponent": "kolb",
           "score": "13-15"
-        },
-        {
-          "roundNum": 0,
-          "snapshots": [
-            {
-              "timeSincePlantMs": 15844,
-              "players": [
-                {
-                  "player": "Bishepss",
-                  "normX": 35.08,
-                  "normY": 53.5778
-                },
-                {
-                  "player": "feithjay",
-                  "normX": 46.3,
-                  "normY": 85.5353
-                }
-              ]
-            },
-            {
-              "timeSincePlantMs": 16726,
-              "players": [
-                {
-                  "player": "Bishepss",
-                  "normX": 36.37,
-                  "normY": 55.4678
-                },
-                {
-                  "player": "feithjay",
-                  "normX": 45.1825,
-                  "normY": 84.9278
-                }
-              ]
-            }
-          ],
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "score": "13-8"
-        },
-        {
-          "roundNum": 11,
-          "snapshots": [
-            {
-              "timeSincePlantMs": 12621,
-              "players": [
-                {
-                  "player": "Bishepss",
-                  "normX": 38.5225,
-                  "normY": 79.9028
-                },
-                {
-                  "player": "innersavage",
-                  "normX": 21.7075,
-                  "normY": 54.9728
-                },
-                {
-                  "player": "reblyik",
-                  "normX": 37.78,
-                  "normY": 73.6403
-                },
-                {
-                  "player": "Raz",
-                  "normX": 33.5275,
-                  "normY": 73.1078
-                }
-              ]
-            },
-            {
-              "timeSincePlantMs": 14122,
-              "players": [
-                {
-                  "player": "Bishepss",
-                  "normX": 38.53,
-                  "normY": 80.5928
-                },
-                {
-                  "player": "innersavage",
-                  "normX": 21.925,
-                  "normY": 60.7628
-                },
-                {
-                  "player": "reblyik",
-                  "normX": 38.005,
-                  "normY": 73.5953
-                },
-                {
-                  "player": "Raz",
-                  "normX": 35.7175,
-                  "normY": 72.9128
-                }
-              ]
-            },
-            {
-              "timeSincePlantMs": 19686,
-              "players": [
-                {
-                  "player": "Bishepss",
-                  "normX": 35.6875,
-                  "normY": 81.0578
-                },
-                {
-                  "player": "innersavage",
-                  "normX": 34.225,
-                  "normY": 72.8378
-                },
-                {
-                  "player": "reblyik",
-                  "normX": 37.1125,
-                  "normY": 78.0728
-                }
-              ]
-            }
-          ],
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "score": "13-8"
         }
       ]
     },
     "A": {
       "rounds": [
+        {
+          "roundNum": 11,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 10658,
+              "players": [
+                {
+                  "player": "reblyik",
+                  "normX": 45.355,
+                  "normY": 20.2178
+                },
+                {
+                  "player": "Bishepss",
+                  "normX": 36.0025,
+                  "normY": 17.1878
+                },
+                {
+                  "player": "kospa1n",
+                  "normX": 54.19,
+                  "normY": 9.3128
+                },
+                {
+                  "player": "xserten",
+                  "normX": 36.97,
+                  "normY": 38.6003
+                }
+              ]
+            }
+          ],
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "score": "14-16"
+        },
         {
           "roundNum": 19,
           "snapshots": [
@@ -1256,58 +1279,49 @@
           "date": "2026-09-27",
           "opponent": "kolb",
           "score": "13-15"
-        },
-        {
-          "roundNum": 2,
-          "snapshots": [
-            {
-              "timeSincePlantMs": 12259,
-              "players": [
-                {
-                  "player": "Bishepss",
-                  "normX": 35.1475,
-                  "normY": 13.7828
-                },
-                {
-                  "player": "feithjay",
-                  "normX": 42.655,
-                  "normY": 9.2453
-                },
-                {
-                  "player": "reblyik",
-                  "normX": 47.245,
-                  "normY": 24.4253
-                }
-              ]
-            }
-          ],
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "score": "13-8"
         }
       ]
     },
     "B": {
       "rounds": [
         {
-          "roundNum": 7,
+          "roundNum": 24,
           "snapshots": [
             {
-              "timeSincePlantMs": 14647,
+              "timeSincePlantMs": 14701,
               "players": [
                 {
                   "player": "innersavage",
-                  "normX": 29.335,
-                  "normY": 47.7503
+                  "normX": 34.0075,
+                  "normY": 59.4803
+                },
+                {
+                  "player": "xserten",
+                  "normX": 38.5825,
+                  "normY": 61.7678
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 14896,
+              "players": [
+                {
+                  "player": "innersavage",
+                  "normX": 34.09,
+                  "normY": 59.6603
+                },
+                {
+                  "player": "xserten",
+                  "normX": 38.9725,
+                  "normY": 62.2553
                 }
               ]
             }
           ],
-          "matchId": "5161778b-bdca-4895-adc1-43c052a67147",
-          "date": "2026-09-26",
-          "opponent": "FRG",
-          "score": "13-8"
+          "matchId": "13d6c039-5c79-479f-889e-48d64cb53fb1",
+          "date": "2026-11-25",
+          "opponent": "MSA",
+          "score": "14-16"
         }
       ]
     }

@@ -1,0 +1,87 @@
+{
+  "map": "Abyss",
+  "side": "ct",
+  "selectedMaps": [
+    {
+      "date": "2026-11-27",
+      "opponent": "SGE",
+      "matchId": "66704705-111c-4ebd-9568-32385e781258",
+      "score": "3-13"
+    }
+  ],
+  "sites": {
+    "A": {
+      "roundCount": 1,
+      "pointCount": 1,
+      "points": [
+        {
+          "site": "A",
+          "player": "waddle",
+          "normX": 18.2723,
+          "normY": 63.527,
+          "roundNum": 13,
+          "plantRoundTimeMs": 26289,
+          "date": "2026-11-27",
+          "opponent": "SGE",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "3-13"
+        }
+      ]
+    },
+    "B": {
+      "roundCount": 1,
+      "pointCount": 2,
+      "points": [
+        {
+          "site": "B",
+          "player": "Flickless",
+          "normX": 34.2455,
+          "normY": 53.6774,
+          "roundNum": 14,
+          "plantRoundTimeMs": 20253,
+          "date": "2026-11-27",
+          "opponent": "SGE",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "3-13"
+        },
+        {
+          "site": "B",
+          "player": "kamyk",
+          "normX": 33.1358,
+          "normY": 40.6688,
+          "roundNum": 14,
+          "plantRoundTimeMs": 20253,
+          "date": "2026-11-27",
+          "opponent": "SGE",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "3-13"
+        }
+      ]
+    }
+  },
+  "postPlant10_20": {
+    "A": {
+      "rounds": [
+        {
+          "roundNum": 13,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 16510,
+              "players": [
+                {
+                  "player": "waddle",
+                  "normX": 25.9916,
+                  "normY": 31.4915
+                }
+              ]
+            }
+          ],
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "date": "2026-11-27",
+          "opponent": "SGE",
+          "score": "3-13"
+        }
+      ]
+    }
+  }
+}

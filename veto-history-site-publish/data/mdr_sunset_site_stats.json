@@ -1,0 +1,78 @@
+{
+  "t_side": {
+    "total_rounds": 25,
+    "rounds_won": 15,
+    "pct_rounds_won": 60.0,
+    "won_by_kills": 13,
+    "pct_won_by_kills": 52.0,
+    "won_by_explosion": 2,
+    "pct_won_by_explosion": 8.0,
+    "avg_fk_time": 25.7,
+    "sites": {
+      "A": {
+        "plant_count": 9,
+        "pct_plant": 45.0,
+        "pct_win": 66.7,
+        "avg_plant_time": 60.9,
+        "min_plant_time": 30.5,
+        "max_plant_time": 87.7,
+        "fk_to_plant_avg": 45.1,
+        "fk_to_plant_n": 7
+      },
+      "B": {
+        "plant_count": 11,
+        "pct_plant": 55.0,
+        "pct_win": 81.8,
+        "avg_plant_time": 50.7,
+        "min_plant_time": 22.0,
+        "max_plant_time": 92.9,
+        "fk_to_plant_avg": 32.2,
+        "fk_to_plant_n": 9
+      }
+    }
+  },
+  "ct_side": {
+    "total_rounds": 20,
+    "rounds_won": 5,
+    "pct_rounds_won": 25.0,
+    "won_by_kills": 4,
+    "pct_won_by_kills": 20.0,
+    "won_by_defuse": 1,
+    "pct_won_by_defuse": 5.0,
+    "avg_fk_time": 42.9,
+    "sites": {
+      "A": {
+        "plant_count": 6,
+        "defuse_count": 1,
+        "pct_defuse_win": 16.7,
+        "pct_defuse_share": 100.0,
+        "avg_defuse_time": 34.7,
+        "fk_after_plant_avg": 17.7,
+        "fk_after_plant_n": 4
+      },
+      "B": {
+        "plant_count": 9,
+        "defuse_count": 0,
+        "pct_defuse_win": 0.0,
+        "pct_defuse_share": 0.0,
+        "avg_defuse_time": null,
+        "fk_after_plant_avg": 13.1,
+        "fk_after_plant_n": 5
+      }
+    }
+  },
+  "team": "Mandatory",
+  "map": "Sunset",
+  "matches": [
+    {
+      "date": "2026-11-27",
+      "opponent": "AURA",
+      "matchId": "45ac3540-5654-4ff2-8329-0546b9c2a603"
+    },
+    {
+      "date": "2026-11-26",
+      "opponent": "MIR",
+      "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941"
+    }
+  ]
+}

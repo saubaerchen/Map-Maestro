@@ -1,57 +1,57 @@
 {
   "t_side": {
-    "total_rounds": 11,
-    "rounds_won": 7,
-    "pct_rounds_won": 63.6,
-    "won_by_kills": 7,
-    "pct_won_by_kills": 63.6,
-    "won_by_explosion": 0,
-    "pct_won_by_explosion": 0.0,
-    "avg_fk_time": 33.6,
+    "total_rounds": 21,
+    "rounds_won": 15,
+    "pct_rounds_won": 71.4,
+    "won_by_kills": 14,
+    "pct_won_by_kills": 66.7,
+    "won_by_explosion": 1,
+    "pct_won_by_explosion": 4.8,
+    "avg_fk_time": 34.5,
     "sites": {
       "A": {
-        "plant_count": 5,
-        "pct_plant": 62.5,
-        "pct_win": 60.0,
-        "avg_plant_time": 47.7,
+        "plant_count": 7,
+        "pct_plant": 41.2,
+        "pct_win": 57.1,
+        "avg_plant_time": 46.8,
         "min_plant_time": 26.2,
         "max_plant_time": 65.8,
-        "fk_to_plant_avg": 16.6,
-        "fk_to_plant_n": 4
+        "fk_to_plant_avg": 15.8,
+        "fk_to_plant_n": 6
       },
       "B": {
-        "plant_count": 3,
-        "pct_plant": 37.5,
-        "pct_win": 100.0,
-        "avg_plant_time": 64.5,
-        "min_plant_time": 48.0,
+        "plant_count": 10,
+        "pct_plant": 58.8,
+        "pct_win": 90.0,
+        "avg_plant_time": 51.7,
+        "min_plant_time": 32.2,
         "max_plant_time": 95.9,
-        "fk_to_plant_avg": 37.0,
-        "fk_to_plant_n": 3
+        "fk_to_plant_avg": 22.2,
+        "fk_to_plant_n": 8
       }
     }
   },
   "ct_side": {
-    "total_rounds": 12,
-    "rounds_won": 3,
-    "pct_rounds_won": 25.0,
-    "won_by_kills": 2,
-    "pct_won_by_kills": 16.7,
-    "won_by_defuse": 1,
+    "total_rounds": 24,
+    "rounds_won": 8,
+    "pct_rounds_won": 33.3,
+    "won_by_kills": 6,
+    "pct_won_by_kills": 25.0,
+    "won_by_defuse": 2,
     "pct_won_by_defuse": 8.3,
-    "avg_fk_time": 44.1,
+    "avg_fk_time": 40.7,
     "sites": {
       "A": {
-        "plant_count": 6,
-        "defuse_count": 1,
-        "pct_defuse_win": 16.7,
+        "plant_count": 11,
+        "defuse_count": 2,
+        "pct_defuse_win": 18.2,
         "pct_defuse_share": 100.0,
-        "avg_defuse_time": 35.3,
-        "fk_after_plant_avg": 14.1,
-        "fk_after_plant_n": 5
+        "avg_defuse_time": 31.5,
+        "fk_after_plant_avg": 11.9,
+        "fk_after_plant_n": 9
       },
       "B": {
-        "plant_count": 4,
+        "plant_count": 6,
         "defuse_count": 0,
         "pct_defuse_win": 0.0,
         "pct_defuse_share": 0.0,
@@ -64,6 +64,11 @@
   "team": "CGN Esports",
   "map": "Abyss",
   "matches": [
+    {
+      "date": "2026-11-28",
+      "opponent": "F9",
+      "matchId": "4033f267-e7bf-4f61-9004-52c9eca22ae4"
+    },
     {
       "date": "2026-11-27",
       "opponent": "EP",

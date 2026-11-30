@@ -1,0 +1,1193 @@
+{
+  "map": "Abyss",
+  "side": "t",
+  "selectedMaps": [
+    {
+      "date": "2026-11-29",
+      "opponent": "EP",
+      "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+      "score": "13-6"
+    },
+    {
+      "date": "2026-11-28",
+      "opponent": "MSA",
+      "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+      "score": "13-11"
+    }
+  ],
+  "sites": {
+    "A": {
+      "roundCount": 9,
+      "pointCount": 42,
+      "points": [
+        {
+          "site": "A",
+          "player": "starxo",
+          "normX": 52.7135,
+          "normY": 7.5479,
+          "roundNum": 14,
+          "plantRoundTimeMs": 33847,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "Kicks",
+          "normX": 47.1083,
+          "normY": 11.6627,
+          "roundNum": 14,
+          "plantRoundTimeMs": 33847,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "runneR",
+          "normX": 94.4204,
+          "normY": 49.9352,
+          "roundNum": 14,
+          "plantRoundTimeMs": 33847,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "MiniBoo",
+          "normX": 53.8151,
+          "normY": 7.5641,
+          "roundNum": 14,
+          "plantRoundTimeMs": 33847,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "Veqaj",
+          "normX": 40.5797,
+          "normY": 15.4697,
+          "roundNum": 14,
+          "plantRoundTimeMs": 33847,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "starxo",
+          "normX": 47.8211,
+          "normY": 12.2621,
+          "roundNum": 17,
+          "plantRoundTimeMs": 48105,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "Kicks",
+          "normX": 59.3069,
+          "normY": 12.9263,
+          "roundNum": 17,
+          "plantRoundTimeMs": 48105,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "MiniBoo",
+          "normX": 37.5827,
+          "normY": 2.8742,
+          "roundNum": 17,
+          "plantRoundTimeMs": 48105,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "Veqaj",
+          "normX": 49.3439,
+          "normY": 22.0307,
+          "roundNum": 17,
+          "plantRoundTimeMs": 48105,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "runneR",
+          "normX": 54.8681,
+          "normY": 6.1466,
+          "roundNum": 12,
+          "plantRoundTimeMs": 19809,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "Veqaj",
+          "normX": 47.6348,
+          "normY": 13.2584,
+          "roundNum": 12,
+          "plantRoundTimeMs": 19809,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "MiniBoo",
+          "normX": 29.8634,
+          "normY": 50.162,
+          "roundNum": 12,
+          "plantRoundTimeMs": 19809,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "Kicks",
+          "normX": 50.0,
+          "normY": 20.1839,
+          "roundNum": 12,
+          "plantRoundTimeMs": 19809,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "starxo",
+          "normX": 60.6191,
+          "normY": 16.3283,
+          "roundNum": 12,
+          "plantRoundTimeMs": 19809,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "runneR",
+          "normX": 84.0524,
+          "normY": 76.2197,
+          "roundNum": 13,
+          "plantRoundTimeMs": 22257,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "Veqaj",
+          "normX": 47.1083,
+          "normY": 12.3674,
+          "roundNum": 13,
+          "plantRoundTimeMs": 22257,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "MiniBoo",
+          "normX": 52.8674,
+          "normY": 25.6433,
+          "roundNum": 13,
+          "plantRoundTimeMs": 22257,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "Kicks",
+          "normX": 62.2715,
+          "normY": 12.2297,
+          "roundNum": 13,
+          "plantRoundTimeMs": 22257,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "starxo",
+          "normX": 54.293,
+          "normY": 5.3528,
+          "roundNum": 13,
+          "plantRoundTimeMs": 22257,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "runneR",
+          "normX": 95.7731,
+          "normY": 50.4941,
+          "roundNum": 17,
+          "plantRoundTimeMs": 37775,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "Veqaj",
+          "normX": 36.4325,
+          "normY": 13.1369,
+          "roundNum": 17,
+          "plantRoundTimeMs": 37775,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "MiniBoo",
+          "normX": 44.7836,
+          "normY": 4.1783,
+          "roundNum": 17,
+          "plantRoundTimeMs": 37775,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "Kicks",
+          "normX": 48.4691,
+          "normY": 16.871,
+          "roundNum": 17,
+          "plantRoundTimeMs": 37775,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "starxo",
+          "normX": 48.1694,
+          "normY": 12.6185,
+          "roundNum": 17,
+          "plantRoundTimeMs": 37775,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "runneR",
+          "normX": 81.2417,
+          "normY": 22.6625,
+          "roundNum": 20,
+          "plantRoundTimeMs": 67964,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "Veqaj",
+          "normX": 52.0817,
+          "normY": 20.8319,
+          "roundNum": 20,
+          "plantRoundTimeMs": 67964,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "MiniBoo",
+          "normX": 50.8262,
+          "normY": 10.5773,
+          "roundNum": 20,
+          "plantRoundTimeMs": 67964,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "Kicks",
+          "normX": 50.3969,
+          "normY": 16.8386,
+          "roundNum": 20,
+          "plantRoundTimeMs": 67964,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "starxo",
+          "normX": 47.1893,
+          "normY": 11.6627,
+          "roundNum": 20,
+          "plantRoundTimeMs": 67964,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "runneR",
+          "normX": 60.7325,
+          "normY": 13.8659,
+          "roundNum": 21,
+          "plantRoundTimeMs": 65894,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "Veqaj",
+          "normX": 24.1691,
+          "normY": 16.2959,
+          "roundNum": 21,
+          "plantRoundTimeMs": 65894,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "MiniBoo",
+          "normX": 19.4549,
+          "normY": 17.1383,
+          "roundNum": 21,
+          "plantRoundTimeMs": 65894,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "Kicks",
+          "normX": 48.2828,
+          "normY": 3.3602,
+          "roundNum": 21,
+          "plantRoundTimeMs": 65894,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "starxo",
+          "normX": 54.5846,
+          "normY": 6.7622,
+          "roundNum": 21,
+          "plantRoundTimeMs": 65894,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "runneR",
+          "normX": 95.684,
+          "normY": 50.5994,
+          "roundNum": 22,
+          "plantRoundTimeMs": 51343,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "Veqaj",
+          "normX": 21.5852,
+          "normY": 29.345,
+          "roundNum": 22,
+          "plantRoundTimeMs": 51343,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "MiniBoo",
+          "normX": 27.5711,
+          "normY": 6.2843,
+          "roundNum": 22,
+          "plantRoundTimeMs": 51343,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "Kicks",
+          "normX": 47.1083,
+          "normY": 11.6708,
+          "roundNum": 22,
+          "plantRoundTimeMs": 51343,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "starxo",
+          "normX": 47.4161,
+          "normY": 18.896,
+          "roundNum": 22,
+          "plantRoundTimeMs": 51343,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "runneR",
+          "normX": 56.0264,
+          "normY": 13.6715,
+          "roundNum": 23,
+          "plantRoundTimeMs": 52877,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "MiniBoo",
+          "normX": 31.9046,
+          "normY": 8.9168,
+          "roundNum": 23,
+          "plantRoundTimeMs": 52877,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "Kicks",
+          "normX": 47.1083,
+          "normY": 11.6627,
+          "roundNum": 23,
+          "plantRoundTimeMs": 52877,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        }
+      ]
+    },
+    "B": {
+      "roundCount": 7,
+      "pointCount": 22,
+      "points": [
+        {
+          "site": "B",
+          "player": "starxo",
+          "normX": 39.2675,
+          "normY": 96.0161,
+          "roundNum": 12,
+          "plantRoundTimeMs": 32379,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "Kicks",
+          "normX": 50.2916,
+          "normY": 95.3438,
+          "roundNum": 12,
+          "plantRoundTimeMs": 32379,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "MiniBoo",
+          "normX": 60.8621,
+          "normY": 82.4486,
+          "roundNum": 12,
+          "plantRoundTimeMs": 32379,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "starxo",
+          "normX": 43.2851,
+          "normY": 94.0964,
+          "roundNum": 15,
+          "plantRoundTimeMs": 29887,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "Kicks",
+          "normX": 39.8183,
+          "normY": 94.0802,
+          "roundNum": 15,
+          "plantRoundTimeMs": 29887,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "runneR",
+          "normX": 74.7536,
+          "normY": 79.3625,
+          "roundNum": 15,
+          "plantRoundTimeMs": 29887,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "Veqaj",
+          "normX": 41.8271,
+          "normY": 94.0802,
+          "roundNum": 15,
+          "plantRoundTimeMs": 29887,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "starxo",
+          "normX": 44.1761,
+          "normY": 82.5458,
+          "roundNum": 16,
+          "plantRoundTimeMs": 39872,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "runneR",
+          "normX": 61.8827,
+          "normY": 86.0369,
+          "roundNum": 16,
+          "plantRoundTimeMs": 39872,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "MiniBoo",
+          "normX": 61.7936,
+          "normY": 71.2463,
+          "roundNum": 16,
+          "plantRoundTimeMs": 39872,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "Veqaj",
+          "normX": 38.7329,
+          "normY": 96.0809,
+          "roundNum": 16,
+          "plantRoundTimeMs": 39872,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "Kicks",
+          "normX": 40.2152,
+          "normY": 94.2422,
+          "roundNum": 18,
+          "plantRoundTimeMs": 94563,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "runneR",
+          "normX": 37.9391,
+          "normY": 97.6928,
+          "roundNum": 18,
+          "plantRoundTimeMs": 94563,
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "runneR",
+          "normX": 39.308,
+          "normY": 77.4509,
+          "roundNum": 14,
+          "plantRoundTimeMs": 57156,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "Veqaj",
+          "normX": 39.0812,
+          "normY": 96.1295,
+          "roundNum": 14,
+          "plantRoundTimeMs": 57156,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "starxo",
+          "normX": 59.0153,
+          "normY": 97.5794,
+          "roundNum": 14,
+          "plantRoundTimeMs": 57156,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "runneR",
+          "normX": 43.1069,
+          "normY": 77.7263,
+          "roundNum": 15,
+          "plantRoundTimeMs": 24947,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "Kicks",
+          "normX": 40.6607,
+          "normY": 88.2725,
+          "roundNum": 15,
+          "plantRoundTimeMs": 24947,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "runneR",
+          "normX": 58.0919,
+          "normY": 62.8223,
+          "roundNum": 18,
+          "plantRoundTimeMs": 29561,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "MiniBoo",
+          "normX": 34.2455,
+          "normY": 93.8696,
+          "roundNum": 18,
+          "plantRoundTimeMs": 29561,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "Kicks",
+          "normX": 55.9859,
+          "normY": 84.182,
+          "roundNum": 18,
+          "plantRoundTimeMs": 29561,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "starxo",
+          "normX": 39.1055,
+          "normY": 95.7002,
+          "roundNum": 18,
+          "plantRoundTimeMs": 29561,
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "score": "13-11"
+        }
+      ]
+    }
+  },
+  "postPlant10_20": {
+    "A": {
+      "rounds": [
+        {
+          "roundNum": 17,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 18153,
+              "players": [
+                {
+                  "player": "starxo",
+                  "normX": 63.0086,
+                  "normY": 18.1589
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 81.7601,
+                  "normY": 22.9298
+                },
+                {
+                  "player": "Veqaj",
+                  "normX": 48.0884,
+                  "normY": 38.2793
+                }
+              ]
+            }
+          ],
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "score": "13-6"
+        },
+        {
+          "roundNum": 12,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 15639,
+              "players": [
+                {
+                  "player": "runneR",
+                  "normX": 63.9725,
+                  "normY": 9.5891
+                },
+                {
+                  "player": "Veqaj",
+                  "normX": 46.1768,
+                  "normY": 28.4216
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 48.1775,
+                  "normY": 21.6824
+                },
+                {
+                  "player": "starxo",
+                  "normX": 43.2284,
+                  "normY": 13.8983
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 16310,
+              "players": [
+                {
+                  "player": "runneR",
+                  "normX": 65.1713,
+                  "normY": 10.9904
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 48.1856,
+                  "normY": 21.6905
+                },
+                {
+                  "player": "starxo",
+                  "normX": 43.2608,
+                  "normY": 14.1251
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 16350,
+              "players": [
+                {
+                  "player": "runneR",
+                  "normX": 65.1956,
+                  "normY": 11.0633
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 48.1856,
+                  "normY": 21.6905
+                },
+                {
+                  "player": "starxo",
+                  "normX": 43.2608,
+                  "normY": 14.1413
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 16662,
+              "players": [
+                {
+                  "player": "runneR",
+                  "normX": 65.5763,
+                  "normY": 11.8328
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 48.1856,
+                  "normY": 21.6905
+                },
+                {
+                  "player": "starxo",
+                  "normX": 43.2851,
+                  "normY": 14.1899
+                }
+              ]
+            }
+          ],
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "score": "13-11"
+        },
+        {
+          "roundNum": 20,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 17032,
+              "players": [
+                {
+                  "player": "runneR",
+                  "normX": 81.9302,
+                  "normY": 22.9298
+                },
+                {
+                  "player": "Veqaj",
+                  "normX": 52.8917,
+                  "normY": 26.3318
+                },
+                {
+                  "player": "MiniBoo",
+                  "normX": 51.9278,
+                  "normY": 27.4334
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 37.5989,
+                  "normY": 10.715
+                },
+                {
+                  "player": "starxo",
+                  "normX": 60.8945,
+                  "normY": 19.1552
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 19728,
+              "players": [
+                {
+                  "player": "runneR",
+                  "normX": 81.9545,
+                  "normY": 22.9298
+                },
+                {
+                  "player": "MiniBoo",
+                  "normX": 65.2442,
+                  "normY": 16.4012
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 32.9009,
+                  "normY": 5.45
+                },
+                {
+                  "player": "starxo",
+                  "normX": 60.0602,
+                  "normY": 23.8451
+                }
+              ]
+            }
+          ],
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "score": "13-11"
+        },
+        {
+          "roundNum": 21,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 13819,
+              "players": [
+                {
+                  "player": "runneR",
+                  "normX": 61.0727,
+                  "normY": 12.74
+                },
+                {
+                  "player": "Veqaj",
+                  "normX": 18.7745,
+                  "normY": 17.519
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 39.8102,
+                  "normY": 18.6449
+                },
+                {
+                  "player": "starxo",
+                  "normX": 57.8894,
+                  "normY": 13.1693
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 14540,
+              "players": [
+                {
+                  "player": "runneR",
+                  "normX": 59.0639,
+                  "normY": 10.9013
+                },
+                {
+                  "player": "Veqaj",
+                  "normX": 18.977,
+                  "normY": 17.3732
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 39.5672,
+                  "normY": 18.2156
+                },
+                {
+                  "player": "starxo",
+                  "normX": 55.4027,
+                  "normY": 13.7201
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 15410,
+              "players": [
+                {
+                  "player": "runneR",
+                  "normX": 57.8489,
+                  "normY": 10.6259
+                },
+                {
+                  "player": "Veqaj",
+                  "normX": 18.9365,
+                  "normY": 17.2193
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 39.1865,
+                  "normY": 15.9395
+                },
+                {
+                  "player": "starxo",
+                  "normX": 52.4462,
+                  "normY": 13.9874
+                }
+              ]
+            }
+          ],
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "score": "13-11"
+        },
+        {
+          "roundNum": 22,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 13189,
+              "players": [
+                {
+                  "player": "runneR",
+                  "normX": 67.6985,
+                  "normY": 52.8593
+                },
+                {
+                  "player": "Veqaj",
+                  "normX": 14.9189,
+                  "normY": 41.0414
+                },
+                {
+                  "player": "MiniBoo",
+                  "normX": 23.4644,
+                  "normY": 7.3535
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 35.1203,
+                  "normY": 24.3878
+                },
+                {
+                  "player": "starxo",
+                  "normX": 44.2247,
+                  "normY": 31.9856
+                }
+              ]
+            }
+          ],
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "score": "13-11"
+        }
+      ]
+    },
+    "B": {
+      "rounds": [
+        {
+          "roundNum": 14,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 16334,
+              "players": [
+                {
+                  "player": "runneR",
+                  "normX": 44.2814,
+                  "normY": 72.8015
+                },
+                {
+                  "player": "Veqaj",
+                  "normX": 42.5642,
+                  "normY": 73.1822
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 19380,
+              "players": [
+                {
+                  "player": "runneR",
+                  "normX": 46.1039,
+                  "normY": 77.0783
+                },
+                {
+                  "player": "Veqaj",
+                  "normX": 41.2034,
+                  "normY": 66.9047
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 19731,
+              "players": [
+                {
+                  "player": "Veqaj",
+                  "normX": 41.1872,
+                  "normY": 66.9128
+                }
+              ]
+            }
+          ],
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "score": "13-11"
+        },
+        {
+          "roundNum": 18,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 16563,
+              "players": [
+                {
+                  "player": "runneR",
+                  "normX": 39.0083,
+                  "normY": 55.5485
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 47.1407,
+                  "normY": 96.6965
+                }
+              ]
+            }
+          ],
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "score": "13-11"
+        }
+      ]
+    }
+  }
+}

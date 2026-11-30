@@ -3,29 +3,233 @@
   "side": "t",
   "selectedMaps": [
     {
+      "date": "2026-11-26",
+      "opponent": "NVJ",
+      "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656",
+      "score": "8-13"
+    },
+    {
+      "date": "2026-11-25",
+      "opponent": "MDR",
+      "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+      "score": "13-7"
+    },
+    {
       "date": "2026-11-15",
       "opponent": "CGN",
       "matchId": "e1b701c6-fc0c-405e-b29d-76a7028dfbf4",
       "score": "4-13"
-    },
-    {
-      "date": "2026-11-15",
-      "opponent": "WIP",
-      "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-      "score": "15-13"
-    },
-    {
-      "date": "2026-11-14",
-      "opponent": "HONK",
-      "matchId": "0da835cd-450c-474e-8422-9fa2e841c668",
-      "score": "13-3"
     }
   ],
   "sites": {
     "A": {
-      "roundCount": 9,
-      "pointCount": 38,
+      "roundCount": 5,
+      "pointCount": 22,
       "points": [
+        {
+          "site": "A",
+          "player": "MONSTEERR",
+          "normX": 47.3448,
+          "normY": 28.405,
+          "roundNum": 15,
+          "plantRoundTimeMs": 45069,
+          "date": "2026-11-26",
+          "opponent": "NVJ",
+          "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656",
+          "score": "8-13"
+        },
+        {
+          "site": "A",
+          "player": "purp0",
+          "normX": 37.6848,
+          "normY": 28.118,
+          "roundNum": 15,
+          "plantRoundTimeMs": 45069,
+          "date": "2026-11-26",
+          "opponent": "NVJ",
+          "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656",
+          "score": "8-13"
+        },
+        {
+          "site": "A",
+          "player": "Fit1nho",
+          "normX": 36.1168,
+          "normY": 21.349,
+          "roundNum": 15,
+          "plantRoundTimeMs": 45069,
+          "date": "2026-11-26",
+          "opponent": "NVJ",
+          "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656",
+          "score": "8-13"
+        },
+        {
+          "site": "A",
+          "player": "Pa1ze",
+          "normX": 34.8218,
+          "normY": 12.921,
+          "roundNum": 15,
+          "plantRoundTimeMs": 45069,
+          "date": "2026-11-26",
+          "opponent": "NVJ",
+          "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656",
+          "score": "8-13"
+        },
+        {
+          "site": "A",
+          "player": "Proxh",
+          "normX": 38.9938,
+          "normY": 11.451,
+          "roundNum": 17,
+          "plantRoundTimeMs": 72896,
+          "date": "2026-11-26",
+          "opponent": "NVJ",
+          "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656",
+          "score": "8-13"
+        },
+        {
+          "site": "A",
+          "player": "MONSTEERR",
+          "normX": 34.7658,
+          "normY": 15.805,
+          "roundNum": 17,
+          "plantRoundTimeMs": 72896,
+          "date": "2026-11-26",
+          "opponent": "NVJ",
+          "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656",
+          "score": "8-13"
+        },
+        {
+          "site": "A",
+          "player": "purp0",
+          "normX": 55.0028,
+          "normY": 17.989,
+          "roundNum": 17,
+          "plantRoundTimeMs": 72896,
+          "date": "2026-11-26",
+          "opponent": "NVJ",
+          "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656",
+          "score": "8-13"
+        },
+        {
+          "site": "A",
+          "player": "Fit1nho",
+          "normX": 35.9138,
+          "normY": 18.906,
+          "roundNum": 17,
+          "plantRoundTimeMs": 72896,
+          "date": "2026-11-26",
+          "opponent": "NVJ",
+          "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656",
+          "score": "8-13"
+        },
+        {
+          "site": "A",
+          "player": "Pa1ze",
+          "normX": 27.9548,
+          "normY": 14.601,
+          "roundNum": 17,
+          "plantRoundTimeMs": 72896,
+          "date": "2026-11-26",
+          "opponent": "NVJ",
+          "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656",
+          "score": "8-13"
+        },
+        {
+          "site": "A",
+          "player": "Proxh",
+          "normX": 22.3548,
+          "normY": 29.847,
+          "roundNum": 14,
+          "plantRoundTimeMs": 80806,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "A",
+          "player": "MONSTEERR",
+          "normX": 43.7328,
+          "normY": 34.117,
+          "roundNum": 14,
+          "plantRoundTimeMs": 80806,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "A",
+          "player": "purp0",
+          "normX": 36.2218,
+          "normY": 15.091,
+          "roundNum": 14,
+          "plantRoundTimeMs": 80806,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "A",
+          "player": "Proxh",
+          "normX": 40.8208,
+          "normY": 14.601,
+          "roundNum": 19,
+          "plantRoundTimeMs": 57723,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "A",
+          "player": "MONSTEERR",
+          "normX": 39.4908,
+          "normY": 22.42,
+          "roundNum": 19,
+          "plantRoundTimeMs": 57723,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "A",
+          "player": "Pa1ze",
+          "normX": 42.8858,
+          "normY": 15.14,
+          "roundNum": 19,
+          "plantRoundTimeMs": 57723,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "A",
+          "player": "purp0",
+          "normX": 52.6788,
+          "normY": 20.915,
+          "roundNum": 19,
+          "plantRoundTimeMs": 57723,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "A",
+          "player": "Fit1nho",
+          "normX": 38.8118,
+          "normY": 23.806,
+          "roundNum": 19,
+          "plantRoundTimeMs": 57723,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
         {
           "site": "A",
           "player": "Proxh",
@@ -85,636 +289,300 @@
           "opponent": "CGN",
           "matchId": "e1b701c6-fc0c-405e-b29d-76a7028dfbf4",
           "score": "4-13"
-        },
-        {
-          "site": "A",
-          "player": "purp0",
-          "normX": 36.0748,
-          "normY": 18.906,
-          "roundNum": 1,
-          "plantRoundTimeMs": 80462,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "Fit1nho",
-          "normX": 34.8918,
-          "normY": 12.928,
-          "roundNum": 1,
-          "plantRoundTimeMs": 80462,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "Proxh",
-          "normX": 41.7938,
-          "normY": 8.49,
-          "roundNum": 5,
-          "plantRoundTimeMs": 28962,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "Pa1ze",
-          "normX": 34.1008,
-          "normY": 14.44,
-          "roundNum": 5,
-          "plantRoundTimeMs": 28962,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "MONSTEERR",
-          "normX": 36.6978,
-          "normY": 18.143,
-          "roundNum": 5,
-          "plantRoundTimeMs": 28962,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "purp0",
-          "normX": 38.9798,
-          "normY": 25.773,
-          "roundNum": 5,
-          "plantRoundTimeMs": 28962,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "Proxh",
-          "normX": 61.5758,
-          "normY": 15.441,
-          "roundNum": 6,
-          "plantRoundTimeMs": 67714,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "Pa1ze",
-          "normX": 43.3968,
-          "normY": 32.864,
-          "roundNum": 6,
-          "plantRoundTimeMs": 67714,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "MONSTEERR",
-          "normX": 45.0068,
-          "normY": 75.333,
-          "roundNum": 6,
-          "plantRoundTimeMs": 67714,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "purp0",
-          "normX": 42.4588,
-          "normY": 48.558,
-          "roundNum": 6,
-          "plantRoundTimeMs": 67714,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "Fit1nho",
-          "normX": 38.3498,
-          "normY": 23.477,
-          "roundNum": 6,
-          "plantRoundTimeMs": 67714,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "Proxh",
-          "normX": 49.5218,
-          "normY": 32.906,
-          "roundNum": 8,
-          "plantRoundTimeMs": 30281,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "Pa1ze",
-          "normX": 28.6968,
-          "normY": 23.337,
-          "roundNum": 8,
-          "plantRoundTimeMs": 30281,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "MONSTEERR",
-          "normX": 50.3128,
-          "normY": 25.955,
-          "roundNum": 8,
-          "plantRoundTimeMs": 30281,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "purp0",
-          "normX": 54.5408,
-          "normY": 19.207,
-          "roundNum": 8,
-          "plantRoundTimeMs": 30281,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "Fit1nho",
-          "normX": 36.1168,
-          "normY": 21.195,
-          "roundNum": 8,
-          "plantRoundTimeMs": 30281,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "Proxh",
-          "normX": 41.3948,
-          "normY": 11.423,
-          "roundNum": 24,
-          "plantRoundTimeMs": 29640,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "Pa1ze",
-          "normX": 30.2088,
-          "normY": 12.837,
-          "roundNum": 24,
-          "plantRoundTimeMs": 29640,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "MONSTEERR",
-          "normX": 39.4348,
-          "normY": 25.157,
-          "roundNum": 24,
-          "plantRoundTimeMs": 29640,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "purp0",
-          "normX": 37.4258,
-          "normY": 13.285,
-          "roundNum": 24,
-          "plantRoundTimeMs": 29640,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "Fit1nho",
-          "normX": 43.1728,
-          "normY": 23.806,
-          "roundNum": 24,
-          "plantRoundTimeMs": 29640,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "A",
-          "player": "Pa1ze",
-          "normX": 38.1398,
-          "normY": 24.534,
-          "roundNum": 13,
-          "plantRoundTimeMs": 76031,
-          "date": "2026-11-14",
-          "opponent": "HONK",
-          "matchId": "0da835cd-450c-474e-8422-9fa2e841c668",
-          "score": "13-3"
-        },
-        {
-          "site": "A",
-          "player": "Proxh",
-          "normX": 42.8788,
-          "normY": 25.101,
-          "roundNum": 13,
-          "plantRoundTimeMs": 76031,
-          "date": "2026-11-14",
-          "opponent": "HONK",
-          "matchId": "0da835cd-450c-474e-8422-9fa2e841c668",
-          "score": "13-3"
-        },
-        {
-          "site": "A",
-          "player": "MONSTEERR",
-          "normX": 40.6458,
-          "normY": 17.814,
-          "roundNum": 13,
-          "plantRoundTimeMs": 76031,
-          "date": "2026-11-14",
-          "opponent": "HONK",
-          "matchId": "0da835cd-450c-474e-8422-9fa2e841c668",
-          "score": "13-3"
-        },
-        {
-          "site": "A",
-          "player": "purp0",
-          "normX": 48.5628,
-          "normY": 17.009,
-          "roundNum": 13,
-          "plantRoundTimeMs": 76031,
-          "date": "2026-11-14",
-          "opponent": "HONK",
-          "matchId": "0da835cd-450c-474e-8422-9fa2e841c668",
-          "score": "13-3"
-        },
-        {
-          "site": "A",
-          "player": "Fit1nho",
-          "normX": 36.1658,
-          "normY": 20.901,
-          "roundNum": 13,
-          "plantRoundTimeMs": 76031,
-          "date": "2026-11-14",
-          "opponent": "HONK",
-          "matchId": "0da835cd-450c-474e-8422-9fa2e841c668",
-          "score": "13-3"
-        },
-        {
-          "site": "A",
-          "player": "Proxh",
-          "normX": 38.0978,
-          "normY": 15.21,
-          "roundNum": 14,
-          "plantRoundTimeMs": 38234,
-          "date": "2026-11-14",
-          "opponent": "HONK",
-          "matchId": "0da835cd-450c-474e-8422-9fa2e841c668",
-          "score": "13-3"
-        },
-        {
-          "site": "A",
-          "player": "MONSTEERR",
-          "normX": 36.1728,
-          "normY": 25.08,
-          "roundNum": 14,
-          "plantRoundTimeMs": 38234,
-          "date": "2026-11-14",
-          "opponent": "HONK",
-          "matchId": "0da835cd-450c-474e-8422-9fa2e841c668",
-          "score": "13-3"
-        },
-        {
-          "site": "A",
-          "player": "Fit1nho",
-          "normX": 36.1728,
-          "normY": 18.906,
-          "roundNum": 14,
-          "plantRoundTimeMs": 38234,
-          "date": "2026-11-14",
-          "opponent": "HONK",
-          "matchId": "0da835cd-450c-474e-8422-9fa2e841c668",
-          "score": "13-3"
-        },
-        {
-          "site": "A",
-          "player": "Pa1ze",
-          "normX": 31.0908,
-          "normY": 12.991,
-          "roundNum": 15,
-          "plantRoundTimeMs": 29441,
-          "date": "2026-11-14",
-          "opponent": "HONK",
-          "matchId": "0da835cd-450c-474e-8422-9fa2e841c668",
-          "score": "13-3"
-        },
-        {
-          "site": "A",
-          "player": "Proxh",
-          "normX": 48.9758,
-          "normY": 8.413,
-          "roundNum": 15,
-          "plantRoundTimeMs": 29441,
-          "date": "2026-11-14",
-          "opponent": "HONK",
-          "matchId": "0da835cd-450c-474e-8422-9fa2e841c668",
-          "score": "13-3"
-        },
-        {
-          "site": "A",
-          "player": "MONSTEERR",
-          "normX": 43.1728,
-          "normY": 19.144,
-          "roundNum": 15,
-          "plantRoundTimeMs": 29441,
-          "date": "2026-11-14",
-          "opponent": "HONK",
-          "matchId": "0da835cd-450c-474e-8422-9fa2e841c668",
-          "score": "13-3"
-        },
-        {
-          "site": "A",
-          "player": "Fit1nho",
-          "normX": 43.1728,
-          "normY": 23.806,
-          "roundNum": 15,
-          "plantRoundTimeMs": 29441,
-          "date": "2026-11-14",
-          "opponent": "HONK",
-          "matchId": "0da835cd-450c-474e-8422-9fa2e841c668",
-          "score": "13-3"
         }
       ]
     },
     "B": {
-      "roundCount": 5,
-      "pointCount": 19,
+      "roundCount": 6,
+      "pointCount": 24,
       "points": [
         {
           "site": "B",
           "player": "Proxh",
-          "normX": 28.2908,
-          "normY": 85.882,
-          "roundNum": 0,
-          "plantRoundTimeMs": 60613,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "B",
-          "player": "Pa1ze",
-          "normX": 45.9938,
-          "normY": 73.002,
-          "roundNum": 0,
-          "plantRoundTimeMs": 60613,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "B",
-          "player": "MONSTEERR",
-          "normX": 27.0728,
-          "normY": 90.103,
-          "roundNum": 0,
-          "plantRoundTimeMs": 60613,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "B",
-          "player": "purp0",
-          "normX": 29.4248,
-          "normY": 86.694,
-          "roundNum": 0,
-          "plantRoundTimeMs": 60613,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "B",
-          "player": "Fit1nho",
-          "normX": 38.5178,
-          "normY": 73.674,
-          "roundNum": 0,
-          "plantRoundTimeMs": 60613,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "B",
-          "player": "Pa1ze",
-          "normX": 38.5878,
-          "normY": 69.894,
-          "roundNum": 3,
-          "plantRoundTimeMs": 54536,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "B",
-          "player": "MONSTEERR",
-          "normX": 15.0888,
-          "normY": 75.62,
-          "roundNum": 3,
-          "plantRoundTimeMs": 54536,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "B",
-          "player": "Fit1nho",
-          "normX": 43.9078,
-          "normY": 80.324,
-          "roundNum": 3,
-          "plantRoundTimeMs": 54536,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "B",
-          "player": "Proxh",
-          "normX": 28.7038,
-          "normY": 91.062,
-          "roundNum": 9,
-          "plantRoundTimeMs": 44199,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "B",
-          "player": "Pa1ze",
-          "normX": 28.9768,
-          "normY": 86.743,
-          "roundNum": 9,
-          "plantRoundTimeMs": 44199,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "B",
-          "player": "MONSTEERR",
-          "normX": 50.6138,
-          "normY": 70.342,
-          "roundNum": 9,
-          "plantRoundTimeMs": 44199,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "B",
-          "player": "purp0",
-          "normX": 43.1168,
-          "normY": 69.138,
-          "roundNum": 9,
-          "plantRoundTimeMs": 44199,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "B",
-          "player": "Fit1nho",
-          "normX": 38.5248,
-          "normY": 73.506,
-          "roundNum": 9,
-          "plantRoundTimeMs": 44199,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
-        },
-        {
-          "site": "B",
-          "player": "Proxh",
           "normX": 41.7168,
-          "normY": 80.324,
-          "roundNum": 26,
-          "plantRoundTimeMs": 35938,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
+          "normY": 80.009,
+          "roundNum": 14,
+          "plantRoundTimeMs": 97768,
+          "date": "2026-11-26",
+          "opponent": "NVJ",
+          "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656",
+          "score": "8-13"
+        },
+        {
+          "site": "B",
+          "player": "purp0",
+          "normX": 41.1848,
+          "normY": 74.934,
+          "roundNum": 14,
+          "plantRoundTimeMs": 97768,
+          "date": "2026-11-26",
+          "opponent": "NVJ",
+          "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656",
+          "score": "8-13"
+        },
+        {
+          "site": "B",
+          "player": "Proxh",
+          "normX": 45.9098,
+          "normY": 75.333,
+          "roundNum": 16,
+          "plantRoundTimeMs": 27341,
+          "date": "2026-11-26",
+          "opponent": "NVJ",
+          "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656",
+          "score": "8-13"
         },
         {
           "site": "B",
           "player": "MONSTEERR",
-          "normX": 46.4418,
-          "normY": 67.885,
-          "roundNum": 26,
-          "plantRoundTimeMs": 35938,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
+          "normX": 43.9428,
+          "normY": 67.262,
+          "roundNum": 16,
+          "plantRoundTimeMs": 27341,
+          "date": "2026-11-26",
+          "opponent": "NVJ",
+          "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656",
+          "score": "8-13"
+        },
+        {
+          "site": "B",
+          "player": "purp0",
+          "normX": 39.2458,
+          "normY": 78.504,
+          "roundNum": 16,
+          "plantRoundTimeMs": 27341,
+          "date": "2026-11-26",
+          "opponent": "NVJ",
+          "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656",
+          "score": "8-13"
+        },
+        {
+          "site": "B",
+          "player": "Fit1nho",
+          "normX": 42.8928,
+          "normY": 75.809,
+          "roundNum": 16,
+          "plantRoundTimeMs": 27341,
+          "date": "2026-11-26",
+          "opponent": "NVJ",
+          "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656",
+          "score": "8-13"
+        },
+        {
+          "site": "B",
+          "player": "Pa1ze",
+          "normX": 39.8408,
+          "normY": 69.019,
+          "roundNum": 16,
+          "plantRoundTimeMs": 27341,
+          "date": "2026-11-26",
+          "opponent": "NVJ",
+          "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656",
+          "score": "8-13"
+        },
+        {
+          "site": "B",
+          "player": "Proxh",
+          "normX": 27.8218,
+          "normY": 84.23,
+          "roundNum": 12,
+          "plantRoundTimeMs": 32511,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "B",
+          "player": "MONSTEERR",
+          "normX": 40.7368,
+          "normY": 71.952,
+          "roundNum": 12,
+          "plantRoundTimeMs": 32511,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "B",
+          "player": "Pa1ze",
+          "normX": 45.2868,
+          "normY": 76.474,
+          "roundNum": 12,
+          "plantRoundTimeMs": 32511,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
         },
         {
           "site": "B",
           "player": "purp0",
           "normX": 50.4528,
-          "normY": 79.204,
-          "roundNum": 26,
-          "plantRoundTimeMs": 35938,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
+          "normY": 79.729,
+          "roundNum": 12,
+          "plantRoundTimeMs": 32511,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
         },
         {
           "site": "B",
           "player": "Fit1nho",
-          "normX": 48.1428,
-          "normY": 82.235,
-          "roundNum": 26,
-          "plantRoundTimeMs": 35938,
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "score": "15-13"
+          "normX": 43.1448,
+          "normY": 74.43,
+          "roundNum": 12,
+          "plantRoundTimeMs": 32511,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
         },
         {
           "site": "B",
           "player": "Proxh",
-          "normX": 33.8628,
-          "normY": 83.068,
-          "roundNum": 12,
-          "plantRoundTimeMs": 32732,
-          "date": "2026-11-14",
-          "opponent": "HONK",
-          "matchId": "0da835cd-450c-474e-8422-9fa2e841c668",
-          "score": "13-3"
+          "normX": 47.8488,
+          "normY": 80.667,
+          "roundNum": 13,
+          "plantRoundTimeMs": 32339,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "B",
+          "player": "MONSTEERR",
+          "normX": 45.1258,
+          "normY": 33.655,
+          "roundNum": 13,
+          "plantRoundTimeMs": 32339,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "B",
+          "player": "Pa1ze",
+          "normX": 44.2858,
+          "normY": 73.212,
+          "roundNum": 13,
+          "plantRoundTimeMs": 32339,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "B",
+          "player": "Fit1nho",
+          "normX": 41.7168,
+          "normY": 80.324,
+          "roundNum": 13,
+          "plantRoundTimeMs": 32339,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "B",
+          "player": "Proxh",
+          "normX": 39.8058,
+          "normY": 73.926,
+          "roundNum": 15,
+          "plantRoundTimeMs": 85287,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "B",
+          "player": "MONSTEERR",
+          "normX": 44.5168,
+          "normY": 55.299,
+          "roundNum": 15,
+          "plantRoundTimeMs": 85287,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "B",
+          "player": "Pa1ze",
+          "normX": 46.0428,
+          "normY": 73.8,
+          "roundNum": 15,
+          "plantRoundTimeMs": 85287,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
         },
         {
           "site": "B",
           "player": "purp0",
-          "normX": 39.6448,
-          "normY": 73.667,
-          "roundNum": 12,
-          "plantRoundTimeMs": 32732,
-          "date": "2026-11-14",
-          "opponent": "HONK",
-          "matchId": "0da835cd-450c-474e-8422-9fa2e841c668",
-          "score": "13-3"
+          "normX": 50.2708,
+          "normY": 73.492,
+          "roundNum": 15,
+          "plantRoundTimeMs": 85287,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "B",
+          "player": "Fit1nho",
+          "normX": 43.1448,
+          "normY": 73.149,
+          "roundNum": 15,
+          "plantRoundTimeMs": 85287,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "B",
+          "player": "Proxh",
+          "normX": 45.2658,
+          "normY": 84.993,
+          "roundNum": 18,
+          "plantRoundTimeMs": 63044,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "B",
+          "player": "MONSTEERR",
+          "normX": 41.7168,
+          "normY": 80.324,
+          "roundNum": 18,
+          "plantRoundTimeMs": 63044,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
+        },
+        {
+          "site": "B",
+          "player": "purp0",
+          "normX": 42.1718,
+          "normY": 68.795,
+          "roundNum": 18,
+          "plantRoundTimeMs": 63044,
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "score": "13-7"
         }
       ]
     }
@@ -723,470 +591,279 @@
     "B": {
       "rounds": [
         {
-          "roundNum": 0,
+          "roundNum": 16,
           "snapshots": [
             {
-              "timeSincePlantMs": 12712,
+              "timeSincePlantMs": 10316,
               "players": [
                 {
                   "player": "Proxh",
-                  "normX": 29.4108,
-                  "normY": 76.264
-                },
-                {
-                  "player": "Pa1ze",
-                  "normX": 41.4438,
-                  "normY": 72.099
+                  "normX": 40.2748,
+                  "normY": 67.43
                 },
                 {
                   "player": "MONSTEERR",
-                  "normX": 20.2618,
-                  "normY": 70.839
+                  "normX": 41.9548,
+                  "normY": 71.413
                 },
                 {
                   "player": "purp0",
-                  "normX": 36.1028,
-                  "normY": 84.678
+                  "normX": 41.8498,
+                  "normY": 72.001
                 },
                 {
-                  "player": "Fit1nho",
-                  "normX": 38.3498,
+                  "player": "Pa1ze",
+                  "normX": 33.3168,
+                  "normY": 72.19
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 11706,
+              "players": [
+                {
+                  "player": "MONSTEERR",
+                  "normX": 44.9578,
+                  "normY": 72.974
+                },
+                {
+                  "player": "purp0",
+                  "normX": 43.4458,
+                  "normY": 72.099
+                },
+                {
+                  "player": "Pa1ze",
+                  "normX": 36.0398,
+                  "normY": 70.335
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 12586,
+              "players": [
+                {
+                  "player": "MONSTEERR",
+                  "normX": 43.6558,
+                  "normY": 74.325
+                },
+                {
+                  "player": "purp0",
+                  "normX": 43.1448,
+                  "normY": 74.031
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 14572,
+              "players": [
+                {
+                  "player": "MONSTEERR",
+                  "normX": 39.6518,
                   "normY": 73.968
                 }
               ]
             },
             {
-              "timeSincePlantMs": 15376,
+              "timeSincePlantMs": 15088,
               "players": [
                 {
-                  "player": "Proxh",
-                  "normX": 30.2298,
-                  "normY": 72.925
-                },
-                {
-                  "player": "Pa1ze",
-                  "normX": 42.6128,
-                  "normY": 72.029
-                },
-                {
                   "player": "MONSTEERR",
-                  "normX": 21.2488,
-                  "normY": 63.664
-                },
-                {
-                  "player": "purp0",
-                  "normX": 34.4648,
-                  "normY": 80.625
-                },
-                {
-                  "player": "Fit1nho",
-                  "normX": 38.3568,
-                  "normY": 74.136
+                  "normX": 39.7358,
+                  "normY": 73.66
                 }
               ]
             }
           ],
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "score": "15-13"
+          "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656",
+          "date": "2026-11-26",
+          "opponent": "NVJ",
+          "score": "8-13"
         },
         {
-          "roundNum": 3,
+          "roundNum": 13,
           "snapshots": [
             {
-              "timeSincePlantMs": 16627,
+              "timeSincePlantMs": 13179,
               "players": [
                 {
-                  "player": "Pa1ze",
-                  "normX": 33.5898,
-                  "normY": 77.664
+                  "player": "Proxh",
+                  "normX": 51.0828,
+                  "normY": 85.882
                 },
                 {
                   "player": "MONSTEERR",
-                  "normX": 30.0478,
-                  "normY": 74.871
+                  "normX": 40.0368,
+                  "normY": 49.195
+                },
+                {
+                  "player": "Pa1ze",
+                  "normX": 38.0978,
+                  "normY": 72.071
                 },
                 {
                   "player": "Fit1nho",
-                  "normX": 36.1028,
-                  "normY": 78.616
+                  "normX": 41.0728,
+                  "normY": 73.842
                 }
               ]
             },
             {
-              "timeSincePlantMs": 18402,
+              "timeSincePlantMs": 16498,
               "players": [
+                {
+                  "player": "Proxh",
+                  "normX": 54.7578,
+                  "normY": 86.001
+                },
+                {
+                  "player": "MONSTEERR",
+                  "normX": 32.1688,
+                  "normY": 52.044
+                },
                 {
                   "player": "Pa1ze",
-                  "normX": 33.5898,
-                  "normY": 77.503
-                },
-                {
-                  "player": "MONSTEERR",
-                  "normX": 29.8378,
-                  "normY": 74.08
-                },
-                {
-                  "player": "Fit1nho",
-                  "normX": 36.1378,
-                  "normY": 77.776
+                  "normX": 38.2798,
+                  "normY": 71.707
                 }
               ]
             }
           ],
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "score": "15-13"
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "score": "13-7"
         },
         {
-          "roundNum": 26,
+          "roundNum": 15,
           "snapshots": [
             {
-              "timeSincePlantMs": 17359,
+              "timeSincePlantMs": 15692,
               "players": [
                 {
                   "player": "Proxh",
-                  "normX": 41.6258,
-                  "normY": 73.87
+                  "normX": 40.8768,
+                  "normY": 73.667
                 },
                 {
                   "player": "MONSTEERR",
-                  "normX": 46.6518,
-                  "normY": 68.039
+                  "normX": 44.5168,
+                  "normY": 55.299
+                },
+                {
+                  "player": "Pa1ze",
+                  "normX": 38.4968,
+                  "normY": 71.749
                 },
                 {
                   "player": "purp0",
-                  "normX": 50.6488,
-                  "normY": 79.498
+                  "normX": 50.1308,
+                  "normY": 72.561
                 },
                 {
                   "player": "Fit1nho",
-                  "normX": 48.3598,
-                  "normY": 79.435
+                  "normX": 37.0758,
+                  "normY": 63.664
                 }
               ]
-            }
-          ],
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "score": "15-13"
-        },
-        {
-          "roundNum": 12,
-          "snapshots": [
+            },
             {
-              "timeSincePlantMs": 17174,
+              "timeSincePlantMs": 18074,
               "players": [
                 {
                   "player": "Proxh",
-                  "normX": 30.0128,
-                  "normY": 72.603
+                  "normX": 39.5258,
+                  "normY": 73.548
+                },
+                {
+                  "player": "MONSTEERR",
+                  "normX": 44.8808,
+                  "normY": 51.47
+                },
+                {
+                  "player": "Pa1ze",
+                  "normX": 38.2028,
+                  "normY": 71.595
                 },
                 {
                   "player": "purp0",
-                  "normX": 41.4508,
-                  "normY": 81.311
+                  "normX": 50.1658,
+                  "normY": 72.799
+                },
+                {
+                  "player": "Fit1nho",
+                  "normX": 37.6568,
+                  "normY": 63.657
                 }
               ]
             }
           ],
-          "matchId": "0da835cd-450c-474e-8422-9fa2e841c668",
-          "date": "2026-11-14",
-          "opponent": "HONK",
-          "score": "13-3"
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "score": "13-7"
         }
       ]
     },
     "A": {
       "rounds": [
         {
-          "roundNum": 1,
+          "roundNum": 19,
           "snapshots": [
             {
-              "timeSincePlantMs": 10327,
+              "timeSincePlantMs": 13688,
               "players": [
                 {
+                  "player": "Proxh",
+                  "normX": 32.5328,
+                  "normY": 12.676
+                },
+                {
+                  "player": "MONSTEERR",
+                  "normX": 36.6838,
+                  "normY": 28.622
+                },
+                {
+                  "player": "Pa1ze",
+                  "normX": 35.3468,
+                  "normY": 17.254
+                },
+                {
                   "player": "Fit1nho",
-                  "normX": 44.6078,
-                  "normY": 20.194
+                  "normX": 38.6858,
+                  "normY": 21.44
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 14594,
+              "players": [
+                {
+                  "player": "Proxh",
+                  "normX": 29.5228,
+                  "normY": 13.124
+                },
+                {
+                  "player": "MONSTEERR",
+                  "normX": 36.9778,
+                  "normY": 28.419
+                },
+                {
+                  "player": "Pa1ze",
+                  "normX": 33.7998,
+                  "normY": 17.765
+                },
+                {
+                  "player": "Fit1nho",
+                  "normX": 38.3988,
+                  "normY": 20.103
                 }
               ]
             }
           ],
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "score": "15-13"
-        },
-        {
-          "roundNum": 8,
-          "snapshots": [
-            {
-              "timeSincePlantMs": 10639,
-              "players": [
-                {
-                  "player": "Proxh",
-                  "normX": 48.5068,
-                  "normY": 29.749
-                },
-                {
-                  "player": "Pa1ze",
-                  "normX": 27.7168,
-                  "normY": 19.942
-                },
-                {
-                  "player": "MONSTEERR",
-                  "normX": 47.1348,
-                  "normY": 23.561
-                },
-                {
-                  "player": "purp0",
-                  "normX": 51.0268,
-                  "normY": 18.752
-                },
-                {
-                  "player": "Fit1nho",
-                  "normX": 32.7288,
-                  "normY": 12.186
-                }
-              ]
-            },
-            {
-              "timeSincePlantMs": 13613,
-              "players": [
-                {
-                  "player": "Proxh",
-                  "normX": 49.4798,
-                  "normY": 32.36
-                },
-                {
-                  "player": "Pa1ze",
-                  "normX": 27.8918,
-                  "normY": 20.215
-                },
-                {
-                  "player": "MONSTEERR",
-                  "normX": 42.2768,
-                  "normY": 25.388
-                },
-                {
-                  "player": "purp0",
-                  "normX": 45.3148,
-                  "normY": 14.237
-                },
-                {
-                  "player": "Fit1nho",
-                  "normX": 31.4618,
-                  "normY": 13.201
-                }
-              ]
-            },
-            {
-              "timeSincePlantMs": 15793,
-              "players": [
-                {
-                  "player": "Pa1ze",
-                  "normX": 27.7728,
-                  "normY": 19.914
-                },
-                {
-                  "player": "MONSTEERR",
-                  "normX": 37.8948,
-                  "normY": 23.659
-                },
-                {
-                  "player": "purp0",
-                  "normX": 36.7328,
-                  "normY": 11.584
-                },
-                {
-                  "player": "Fit1nho",
-                  "normX": 32.0428,
-                  "normY": 13.341
-                }
-              ]
-            },
-            {
-              "timeSincePlantMs": 17652,
-              "players": [
-                {
-                  "player": "Pa1ze",
-                  "normX": 35.0038,
-                  "normY": 16.897
-                },
-                {
-                  "player": "MONSTEERR",
-                  "normX": 37.7688,
-                  "normY": 24.065
-                },
-                {
-                  "player": "purp0",
-                  "normX": 39.1408,
-                  "normY": 11.262
-                },
-                {
-                  "player": "Fit1nho",
-                  "normX": 33.9958,
-                  "normY": 13.509
-                }
-              ]
-            }
-          ],
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "score": "15-13"
-        },
-        {
-          "roundNum": 24,
-          "snapshots": [
-            {
-              "timeSincePlantMs": 13011,
-              "players": [
-                {
-                  "player": "Proxh",
-                  "normX": 40.5058,
-                  "normY": 12.984
-                },
-                {
-                  "player": "MONSTEERR",
-                  "normX": 38.5178,
-                  "normY": 25.731
-                },
-                {
-                  "player": "purp0",
-                  "normX": 37.6218,
-                  "normY": 13.285
-                },
-                {
-                  "player": "Fit1nho",
-                  "normX": 40.3658,
-                  "normY": 22.763
-                }
-              ]
-            },
-            {
-              "timeSincePlantMs": 13683,
-              "players": [
-                {
-                  "player": "Proxh",
-                  "normX": 40.0508,
-                  "normY": 12.053
-                },
-                {
-                  "player": "MONSTEERR",
-                  "normX": 37.3348,
-                  "normY": 24.884
-                },
-                {
-                  "player": "purp0",
-                  "normX": 37.6218,
-                  "normY": 13.285
-                },
-                {
-                  "player": "Fit1nho",
-                  "normX": 39.9388,
-                  "normY": 23.057
-                }
-              ]
-            },
-            {
-              "timeSincePlantMs": 15200,
-              "players": [
-                {
-                  "player": "Proxh",
-                  "normX": 36.4668,
-                  "normY": 8.301
-                },
-                {
-                  "player": "purp0",
-                  "normX": 37.5588,
-                  "normY": 12.858
-                },
-                {
-                  "player": "Fit1nho",
-                  "normX": 39.8128,
-                  "normY": 23.092
-                }
-              ]
-            },
-            {
-              "timeSincePlantMs": 15368,
-              "players": [
-                {
-                  "player": "Proxh",
-                  "normX": 35.8718,
-                  "normY": 8.301
-                },
-                {
-                  "player": "purp0",
-                  "normX": 37.2158,
-                  "normY": 12.669
-                },
-                {
-                  "player": "Fit1nho",
-                  "normX": 40.3378,
-                  "normY": 22.672
-                }
-              ]
-            }
-          ],
-          "matchId": "7cdefd29-a015-4322-9f98-1a0504c576de",
-          "date": "2026-11-15",
-          "opponent": "WIP",
-          "score": "15-13"
-        },
-        {
-          "roundNum": 15,
-          "snapshots": [
-            {
-              "timeSincePlantMs": 10708,
-              "players": [
-                {
-                  "player": "Pa1ze",
-                  "normX": 36.1728,
-                  "normY": 25.164
-                },
-                {
-                  "player": "Proxh",
-                  "normX": 44.6498,
-                  "normY": 9.246
-                },
-                {
-                  "player": "Fit1nho",
-                  "normX": 42.0038,
-                  "normY": 21.734
-                }
-              ]
-            },
-            {
-              "timeSincePlantMs": 13309,
-              "players": [
-                {
-                  "player": "Pa1ze",
-                  "normX": 36.1168,
-                  "normY": 25.507
-                },
-                {
-                  "player": "Proxh",
-                  "normX": 38.1538,
-                  "normY": 8.301
-                },
-                {
-                  "player": "Fit1nho",
-                  "normX": 40.8768,
-                  "normY": 22.441
-                }
-              ]
-            }
-          ],
-          "matchId": "0da835cd-450c-474e-8422-9fa2e841c668",
-          "date": "2026-11-14",
-          "opponent": "HONK",
-          "score": "13-3"
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "date": "2026-11-25",
+          "opponent": "MDR",
+          "score": "13-7"
         }
       ]
     }

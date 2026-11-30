@@ -1,0 +1,78 @@
+{
+  "t_side": {
+    "total_rounds": 24,
+    "rounds_won": 15,
+    "pct_rounds_won": 62.5,
+    "won_by_kills": 10,
+    "pct_won_by_kills": 41.7,
+    "won_by_explosion": 5,
+    "pct_won_by_explosion": 20.8,
+    "avg_fk_time": 28.3,
+    "sites": {
+      "A": {
+        "plant_count": 9,
+        "pct_plant": 50.0,
+        "pct_win": 88.9,
+        "avg_plant_time": 54.4,
+        "min_plant_time": 24.8,
+        "max_plant_time": 91.2,
+        "fk_to_plant_avg": 35.5,
+        "fk_to_plant_n": 9
+      },
+      "B": {
+        "plant_count": 9,
+        "pct_plant": 50.0,
+        "pct_win": 66.7,
+        "avg_plant_time": 64.6,
+        "min_plant_time": 40.3,
+        "max_plant_time": 97.2,
+        "fk_to_plant_avg": 35.4,
+        "fk_to_plant_n": 8
+      }
+    }
+  },
+  "ct_side": {
+    "total_rounds": 20,
+    "rounds_won": 11,
+    "pct_rounds_won": 55.0,
+    "won_by_kills": 3,
+    "pct_won_by_kills": 15.0,
+    "won_by_defuse": 8,
+    "pct_won_by_defuse": 40.0,
+    "avg_fk_time": 18.7,
+    "sites": {
+      "A": {
+        "plant_count": 5,
+        "defuse_count": 3,
+        "pct_defuse_win": 60.0,
+        "pct_defuse_share": 37.5,
+        "avg_defuse_time": 28.0,
+        "fk_after_plant_avg": 11.7,
+        "fk_after_plant_n": 4
+      },
+      "B": {
+        "plant_count": 12,
+        "defuse_count": 5,
+        "pct_defuse_win": 41.7,
+        "pct_defuse_share": 62.5,
+        "avg_defuse_time": 34.4,
+        "fk_after_plant_avg": 18.3,
+        "fk_after_plant_n": 6
+      }
+    }
+  },
+  "team": "UCAM Esports Club",
+  "map": "Corrode",
+  "matches": [
+    {
+      "date": "2026-11-28",
+      "opponent": "WIP",
+      "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081"
+    },
+    {
+      "date": "2026-11-26",
+      "opponent": "EP",
+      "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431"
+    }
+  ]
+}

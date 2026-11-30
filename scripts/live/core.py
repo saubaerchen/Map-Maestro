@@ -52,10 +52,11 @@ def core_info(prefix):
     core = [n for n, _ in names.most_common(5)] if oq else ROSTER_CORE.get(prefix)
     source = "Kickoff Open Qualifier" if oq else ("Liquipedia Kickoff roster" if core else None)
     by_game = {}
+    core_l = {n.lower() for n in core} if core else set()   # case-insensitive: roster 'BULD' = VLR 'Buld'
     for m in vlr["matches"]:
         for mp in m["maps"]:
             own = [p["name"] for p in mp["players"] if p["teamTag"] == tag]
-            by_game[mp["gameId"]] = sum(n in core for n in own) if core else None
+            by_game[mp["gameId"]] = sum(n.lower() in core_l for n in own) if core else None
     return {"tag": tag, "core": core, "coreSource": source, "coreMaps": len(oq), "byGame": by_game}
 
 

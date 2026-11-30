@@ -1,0 +1,83 @@
+{
+  "t_side": {
+    "total_rounds": 29,
+    "rounds_won": 12,
+    "pct_rounds_won": 41.4,
+    "won_by_kills": 12,
+    "pct_won_by_kills": 41.4,
+    "won_by_explosion": 0,
+    "pct_won_by_explosion": 0.0,
+    "avg_fk_time": 35.3,
+    "sites": {
+      "A": {
+        "plant_count": 8,
+        "pct_plant": 44.4,
+        "pct_win": 62.5,
+        "avg_plant_time": 56.1,
+        "min_plant_time": 17.0,
+        "max_plant_time": 81.4,
+        "fk_to_plant_avg": 30.9,
+        "fk_to_plant_n": 7
+      },
+      "B": {
+        "plant_count": 10,
+        "pct_plant": 55.6,
+        "pct_win": 50.0,
+        "avg_plant_time": 63.5,
+        "min_plant_time": 21.0,
+        "max_plant_time": 98.7,
+        "fk_to_plant_avg": 31.2,
+        "fk_to_plant_n": 7
+      }
+    }
+  },
+  "ct_side": {
+    "total_rounds": 32,
+    "rounds_won": 16,
+    "pct_rounds_won": 50.0,
+    "won_by_kills": 13,
+    "pct_won_by_kills": 40.6,
+    "won_by_defuse": 3,
+    "pct_won_by_defuse": 9.4,
+    "avg_fk_time": 33.7,
+    "sites": {
+      "A": {
+        "plant_count": 10,
+        "defuse_count": 2,
+        "pct_defuse_win": 20.0,
+        "pct_defuse_share": 66.7,
+        "avg_defuse_time": 22.5,
+        "fk_after_plant_avg": 13.4,
+        "fk_after_plant_n": 7
+      },
+      "B": {
+        "plant_count": 6,
+        "defuse_count": 1,
+        "pct_defuse_win": 16.7,
+        "pct_defuse_share": 33.3,
+        "avg_defuse_time": 29.9,
+        "fk_after_plant_avg": 3.4,
+        "fk_after_plant_n": 4
+      }
+    }
+  },
+  "team": "UCAM Esports Club",
+  "map": "Sunset",
+  "matches": [
+    {
+      "date": "2026-11-28",
+      "opponent": "WIP",
+      "matchId": "c1a2c75f-4ed1-4342-9d21-1cf96dfec32d"
+    },
+    {
+      "date": "2026-11-27",
+      "opponent": "SGE",
+      "matchId": "421e5b9d-a598-45cd-9afd-7b5218f8bb20"
+    },
+    {
+      "date": "2026-11-25",
+      "opponent": "CGN",
+      "matchId": "4ad74586-38fc-458b-b054-882f33ac24dd"
+    }
+  ]
+}

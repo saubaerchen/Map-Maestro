@@ -1,0 +1,78 @@
+{
+  "t_side": {
+    "total_rounds": 24,
+    "rounds_won": 18,
+    "pct_rounds_won": 75.0,
+    "won_by_kills": 12,
+    "pct_won_by_kills": 50.0,
+    "won_by_explosion": 6,
+    "pct_won_by_explosion": 25.0,
+    "avg_fk_time": 31.1,
+    "sites": {
+      "A": {
+        "plant_count": 7,
+        "pct_plant": 38.9,
+        "pct_win": 85.7,
+        "avg_plant_time": 57.7,
+        "min_plant_time": 34.9,
+        "max_plant_time": 82.7,
+        "fk_to_plant_avg": 25.0,
+        "fk_to_plant_n": 7
+      },
+      "B": {
+        "plant_count": 11,
+        "pct_plant": 61.1,
+        "pct_win": 90.9,
+        "avg_plant_time": 55.0,
+        "min_plant_time": 25.1,
+        "max_plant_time": 89.6,
+        "fk_to_plant_avg": 21.4,
+        "fk_to_plant_n": 11
+      }
+    }
+  },
+  "ct_side": {
+    "total_rounds": 10,
+    "rounds_won": 8,
+    "pct_rounds_won": 80.0,
+    "won_by_kills": 6,
+    "pct_won_by_kills": 60.0,
+    "won_by_defuse": 2,
+    "pct_won_by_defuse": 20.0,
+    "avg_fk_time": 39.3,
+    "sites": {
+      "A": {
+        "plant_count": 2,
+        "defuse_count": 2,
+        "pct_defuse_win": 100.0,
+        "pct_defuse_share": 100.0,
+        "avg_defuse_time": 31.1,
+        "fk_after_plant_avg": 9.4,
+        "fk_after_plant_n": 2
+      },
+      "B": {
+        "plant_count": 1,
+        "defuse_count": 0,
+        "pct_defuse_win": 0.0,
+        "pct_defuse_share": 0.0,
+        "avg_defuse_time": null,
+        "fk_after_plant_avg": 33.7,
+        "fk_after_plant_n": 1
+      }
+    }
+  },
+  "team": "Eintracht Frankfurt",
+  "map": "Sunset",
+  "matches": [
+    {
+      "date": "2026-11-27",
+      "opponent": "UCAM",
+      "matchId": "421e5b9d-a598-45cd-9afd-7b5218f8bb20"
+    },
+    {
+      "date": "2026-11-25",
+      "opponent": "F9",
+      "matchId": "27875275-fd30-426b-a54e-c3130bfa66c0"
+    }
+  ]
+}

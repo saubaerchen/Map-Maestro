@@ -1,88 +1,98 @@
 {
   "t_side": {
-    "total_rounds": 31,
-    "rounds_won": 18,
-    "pct_rounds_won": 58.1,
-    "won_by_kills": 15,
-    "pct_won_by_kills": 48.4,
-    "won_by_explosion": 3,
-    "pct_won_by_explosion": 9.7,
-    "avg_fk_time": 37.3,
+    "total_rounds": 56,
+    "rounds_won": 32,
+    "pct_rounds_won": 57.1,
+    "won_by_kills": 24,
+    "pct_won_by_kills": 42.9,
+    "won_by_explosion": 8,
+    "pct_won_by_explosion": 14.3,
+    "avg_fk_time": 37.6,
     "sites": {
       "A": {
-        "plant_count": 13,
-        "pct_plant": 56.5,
-        "pct_win": 69.2,
-        "avg_plant_time": 53.3,
-        "min_plant_time": 28.6,
+        "plant_count": 24,
+        "pct_plant": 58.5,
+        "pct_win": 66.7,
+        "avg_plant_time": 56.2,
+        "min_plant_time": 20.4,
         "max_plant_time": 86.4,
-        "fk_to_plant_avg": 29.6,
-        "fk_to_plant_n": 11
+        "fk_to_plant_avg": 27.1,
+        "fk_to_plant_n": 20
       },
       "B": {
-        "plant_count": 7,
-        "pct_plant": 30.4,
+        "plant_count": 11,
+        "pct_plant": 26.8,
         "pct_win": 100.0,
-        "avg_plant_time": 75.0,
-        "min_plant_time": 53.1,
+        "avg_plant_time": 69.3,
+        "min_plant_time": 25.0,
         "max_plant_time": 93.8,
-        "fk_to_plant_avg": 43.2,
-        "fk_to_plant_n": 6
+        "fk_to_plant_avg": 38.1,
+        "fk_to_plant_n": 10
       },
       "C": {
-        "plant_count": 3,
-        "pct_plant": 13.0,
+        "plant_count": 6,
+        "pct_plant": 14.6,
         "pct_win": 66.7,
-        "avg_plant_time": 66.5,
+        "avg_plant_time": 75.6,
         "min_plant_time": 54.9,
-        "max_plant_time": 75.5,
-        "fk_to_plant_avg": 20.0,
-        "fk_to_plant_n": 3
+        "max_plant_time": 94.4,
+        "fk_to_plant_avg": 22.6,
+        "fk_to_plant_n": 6
       }
     }
   },
   "ct_side": {
-    "total_rounds": 36,
-    "rounds_won": 19,
-    "pct_rounds_won": 52.8,
-    "won_by_kills": 14,
-    "pct_won_by_kills": 38.9,
-    "won_by_defuse": 5,
-    "pct_won_by_defuse": 13.9,
-    "avg_fk_time": 28.9,
+    "total_rounds": 56,
+    "rounds_won": 30,
+    "pct_rounds_won": 53.6,
+    "won_by_kills": 18,
+    "pct_won_by_kills": 32.1,
+    "won_by_defuse": 12,
+    "pct_won_by_defuse": 21.4,
+    "avg_fk_time": 33.0,
     "sites": {
       "A": {
-        "plant_count": 11,
-        "defuse_count": 3,
-        "pct_defuse_win": 27.3,
-        "pct_defuse_share": 60.0,
-        "avg_defuse_time": 34.4,
-        "fk_after_plant_avg": 18.8,
-        "fk_after_plant_n": 11
+        "plant_count": 17,
+        "defuse_count": 6,
+        "pct_defuse_win": 35.3,
+        "pct_defuse_share": 50.0,
+        "avg_defuse_time": 31.5,
+        "fk_after_plant_avg": 15.8,
+        "fk_after_plant_n": 16
       },
       "B": {
-        "plant_count": 5,
-        "defuse_count": 1,
-        "pct_defuse_win": 20.0,
-        "pct_defuse_share": 20.0,
-        "avg_defuse_time": 27.2,
-        "fk_after_plant_avg": 9.3,
-        "fk_after_plant_n": 2
+        "plant_count": 8,
+        "defuse_count": 2,
+        "pct_defuse_win": 25.0,
+        "pct_defuse_share": 16.7,
+        "avg_defuse_time": 32.9,
+        "fk_after_plant_avg": 11.4,
+        "fk_after_plant_n": 4
       },
       "C": {
-        "plant_count": 5,
-        "defuse_count": 1,
-        "pct_defuse_win": 20.0,
-        "pct_defuse_share": 20.0,
-        "avg_defuse_time": 34.9,
-        "fk_after_plant_avg": 11.6,
-        "fk_after_plant_n": 5
+        "plant_count": 11,
+        "defuse_count": 4,
+        "pct_defuse_win": 36.4,
+        "pct_defuse_share": 33.3,
+        "avg_defuse_time": 31.5,
+        "fk_after_plant_avg": 11.1,
+        "fk_after_plant_n": 10
       }
     }
   },
   "team": "Eintracht Frankfurt",
   "map": "Lotus",
   "matches": [
+    {
+      "date": "2026-11-26",
+      "opponent": "GX",
+      "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b"
+    },
+    {
+      "date": "2026-11-25",
+      "opponent": "F9",
+      "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab"
+    },
     {
       "date": "2026-10-22",
       "opponent": "CGN",

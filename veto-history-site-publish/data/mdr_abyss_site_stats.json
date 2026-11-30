@@ -1,0 +1,78 @@
+{
+  "t_side": {
+    "total_rounds": 19,
+    "rounds_won": 11,
+    "pct_rounds_won": 57.9,
+    "won_by_kills": 9,
+    "pct_won_by_kills": 47.4,
+    "won_by_explosion": 2,
+    "pct_won_by_explosion": 10.5,
+    "avg_fk_time": 34.6,
+    "sites": {
+      "A": {
+        "plant_count": 9,
+        "pct_plant": 56.2,
+        "pct_win": 88.9,
+        "avg_plant_time": 44.4,
+        "min_plant_time": 19.8,
+        "max_plant_time": 68.0,
+        "fk_to_plant_avg": 20.9,
+        "fk_to_plant_n": 5
+      },
+      "B": {
+        "plant_count": 7,
+        "pct_plant": 43.8,
+        "pct_win": 42.9,
+        "avg_plant_time": 44.1,
+        "min_plant_time": 24.9,
+        "max_plant_time": 94.6,
+        "fk_to_plant_avg": 12.6,
+        "fk_to_plant_n": 7
+      }
+    }
+  },
+  "ct_side": {
+    "total_rounds": 24,
+    "rounds_won": 13,
+    "pct_rounds_won": 54.2,
+    "won_by_kills": 9,
+    "pct_won_by_kills": 37.5,
+    "won_by_defuse": 4,
+    "pct_won_by_defuse": 16.7,
+    "avg_fk_time": 30.8,
+    "sites": {
+      "A": {
+        "plant_count": 3,
+        "defuse_count": 0,
+        "pct_defuse_win": 0.0,
+        "pct_defuse_share": 0.0,
+        "avg_defuse_time": null,
+        "fk_after_plant_avg": 5.4,
+        "fk_after_plant_n": 2
+      },
+      "B": {
+        "plant_count": 9,
+        "defuse_count": 4,
+        "pct_defuse_win": 44.4,
+        "pct_defuse_share": 100.0,
+        "avg_defuse_time": 28.4,
+        "fk_after_plant_avg": 14.9,
+        "fk_after_plant_n": 9
+      }
+    }
+  },
+  "team": "Mandatory",
+  "map": "Abyss",
+  "matches": [
+    {
+      "date": "2026-11-29",
+      "opponent": "EP",
+      "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610"
+    },
+    {
+      "date": "2026-11-28",
+      "opponent": "MSA",
+      "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd"
+    }
+  ]
+}

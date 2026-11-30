@@ -1,0 +1,102 @@
+{
+  "t_side": {
+    "total_rounds": 28,
+    "rounds_won": 16,
+    "pct_rounds_won": 57.1,
+    "won_by_kills": 8,
+    "pct_won_by_kills": 28.6,
+    "won_by_explosion": 8,
+    "pct_won_by_explosion": 28.6,
+    "avg_fk_time": 29.6,
+    "sites": {
+      "A": {
+        "plant_count": 10,
+        "pct_plant": 52.6,
+        "pct_win": 60.0,
+        "avg_plant_time": 60.6,
+        "min_plant_time": 26.4,
+        "max_plant_time": 88.2,
+        "fk_to_plant_avg": 39.3,
+        "fk_to_plant_n": 7
+      },
+      "B": {
+        "plant_count": 3,
+        "pct_plant": 15.8,
+        "pct_win": 100.0,
+        "avg_plant_time": 67.0,
+        "min_plant_time": 56.8,
+        "max_plant_time": 80.7,
+        "fk_to_plant_avg": 61.3,
+        "fk_to_plant_n": 1
+      },
+      "C": {
+        "plant_count": 6,
+        "pct_plant": 31.6,
+        "pct_win": 100.0,
+        "avg_plant_time": 50.5,
+        "min_plant_time": 26.9,
+        "max_plant_time": 76.9,
+        "fk_to_plant_avg": 41.3,
+        "fk_to_plant_n": 5
+      }
+    }
+  },
+  "ct_side": {
+    "total_rounds": 31,
+    "rounds_won": 15,
+    "pct_rounds_won": 48.4,
+    "won_by_kills": 11,
+    "pct_won_by_kills": 35.5,
+    "won_by_defuse": 4,
+    "pct_won_by_defuse": 12.9,
+    "avg_fk_time": 28.0,
+    "sites": {
+      "A": {
+        "plant_count": 9,
+        "defuse_count": 1,
+        "pct_defuse_win": 11.1,
+        "pct_defuse_share": 25.0,
+        "avg_defuse_time": 43.0,
+        "fk_after_plant_avg": 20.2,
+        "fk_after_plant_n": 5
+      },
+      "B": {
+        "plant_count": 4,
+        "defuse_count": 1,
+        "pct_defuse_win": 25.0,
+        "pct_defuse_share": 25.0,
+        "avg_defuse_time": 37.2,
+        "fk_after_plant_avg": 9.8,
+        "fk_after_plant_n": 3
+      },
+      "C": {
+        "plant_count": 4,
+        "defuse_count": 2,
+        "pct_defuse_win": 50.0,
+        "pct_defuse_share": 50.0,
+        "avg_defuse_time": 34.9,
+        "fk_after_plant_avg": 22.7,
+        "fk_after_plant_n": 3
+      }
+    }
+  },
+  "team": "Mandatory",
+  "map": "Lotus",
+  "matches": [
+    {
+      "date": "2026-11-29",
+      "opponent": "EP",
+      "matchId": "59f7e0c0-0377-4deb-9d82-5b66b00c5f3d"
+    },
+    {
+      "date": "2026-11-28",
+      "opponent": "MSA",
+      "matchId": "695506b8-882d-47ea-8e97-afcaa9f61303"
+    },
+    {
+      "date": "2026-11-25",
+      "opponent": "BAR",
+      "matchId": "694124e6-1894-4dcc-aa91-9af3876d6fe8"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "t_side": {
+    "total_rounds": 8,
+    "rounds_won": 2,
+    "pct_rounds_won": 25.0,
+    "won_by_kills": 1,
+    "pct_won_by_kills": 12.5,
+    "won_by_explosion": 1,
+    "pct_won_by_explosion": 12.5,
+    "avg_fk_time": 33.9,
+    "sites": {
+      "A": {
+        "plant_count": 2,
+        "pct_plant": 33.3,
+        "pct_win": 0.0,
+        "avg_plant_time": 78.5,
+        "min_plant_time": 69.1,
+        "max_plant_time": 88.0,
+        "fk_to_plant_avg": 35.5,
+        "fk_to_plant_n": 2
+      },
+      "B": {
+        "plant_count": 2,
+        "pct_plant": 33.3,
+        "pct_win": 100.0,
+        "avg_plant_time": 72.9,
+        "min_plant_time": 66.8,
+        "max_plant_time": 78.9,
+        "fk_to_plant_avg": 13.5,
+        "fk_to_plant_n": 2
+      },
+      "C": {
+        "plant_count": 2,
+        "pct_plant": 33.3,
+        "pct_win": 0.0,
+        "avg_plant_time": 56.5,
+        "min_plant_time": 52.4,
+        "max_plant_time": 60.6,
+        "fk_to_plant_avg": 35.3,
+        "fk_to_plant_n": 2
+      }
+    }
+  },
+  "ct_side": {
+    "total_rounds": 12,
+    "rounds_won": 5,
+    "pct_rounds_won": 41.7,
+    "won_by_kills": 2,
+    "pct_won_by_kills": 16.7,
+    "won_by_defuse": 3,
+    "pct_won_by_defuse": 25.0,
+    "avg_fk_time": 31.5,
+    "sites": {
+      "A": {
+        "plant_count": 4,
+        "defuse_count": 0,
+        "pct_defuse_win": 0.0,
+        "pct_defuse_share": 0.0,
+        "avg_defuse_time": null,
+        "fk_after_plant_avg": 1.1,
+        "fk_after_plant_n": 1
+      },
+      "B": {
+        "plant_count": 3,
+        "defuse_count": 2,
+        "pct_defuse_win": 66.7,
+        "pct_defuse_share": 66.7,
+        "avg_defuse_time": 28.0,
+        "fk_after_plant_avg": 4.7,
+        "fk_after_plant_n": 3
+      },
+      "C": {
+        "plant_count": 1,
+        "defuse_count": 1,
+        "pct_defuse_win": 100.0,
+        "pct_defuse_share": 33.3,
+        "avg_defuse_time": 37.0,
+        "fk_after_plant_avg": 2.0,
+        "fk_after_plant_n": 1
+      }
+    }
+  },
+  "team": "UCAM Esports Club",
+  "map": "Haven",
+  "matches": [
+    {
+      "date": "2026-11-28",
+      "opponent": "WIP",
+      "matchId": "8f604d25-16fc-4443-abf5-13a14da2965b"
+    }
+  ]
+}

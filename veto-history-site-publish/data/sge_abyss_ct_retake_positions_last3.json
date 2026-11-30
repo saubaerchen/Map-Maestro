@@ -3,6 +3,12 @@
   "side": "ct",
   "selectedMaps": [
     {
+      "date": "2026-11-27",
+      "opponent": "UCAM",
+      "matchId": "66704705-111c-4ebd-9568-32385e781258",
+      "score": "13-3"
+    },
+    {
       "date": "2026-10-22",
       "opponent": "JL",
       "matchId": "38df80f5-2690-48d0-b5af-bf43b4e048b3",
@@ -11,9 +17,117 @@
   ],
   "sites": {
     "A": {
-      "roundCount": 4,
-      "pointCount": 7,
+      "roundCount": 8,
+      "pointCount": 16,
       "points": [
+        {
+          "site": "A",
+          "player": "azury",
+          "normX": 33.0791,
+          "normY": 35.8493,
+          "roundNum": 3,
+          "plantRoundTimeMs": 39361,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "13-3"
+        },
+        {
+          "site": "A",
+          "player": "foe",
+          "normX": 32.2043,
+          "normY": 23.3591,
+          "roundNum": 3,
+          "plantRoundTimeMs": 39361,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "13-3"
+        },
+        {
+          "site": "A",
+          "player": "azury",
+          "normX": 34.3994,
+          "normY": 54.212,
+          "roundNum": 4,
+          "plantRoundTimeMs": 47071,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "13-3"
+        },
+        {
+          "site": "A",
+          "player": "Fizzy",
+          "normX": 33.9215,
+          "normY": 24.9467,
+          "roundNum": 4,
+          "plantRoundTimeMs": 47071,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "13-3"
+        },
+        {
+          "site": "A",
+          "player": "azury",
+          "normX": 26.6234,
+          "normY": 27.8141,
+          "roundNum": 7,
+          "plantRoundTimeMs": 34818,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "13-3"
+        },
+        {
+          "site": "A",
+          "player": "azury",
+          "normX": 34.7477,
+          "normY": 65.2118,
+          "roundNum": 11,
+          "plantRoundTimeMs": 40765,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "13-3"
+        },
+        {
+          "site": "A",
+          "player": "foe",
+          "normX": 28.2839,
+          "normY": 22.3304,
+          "roundNum": 11,
+          "plantRoundTimeMs": 40765,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "13-3"
+        },
+        {
+          "site": "A",
+          "player": "bipo",
+          "normX": 51.4742,
+          "normY": 25.0763,
+          "roundNum": 11,
+          "plantRoundTimeMs": 40765,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "13-3"
+        },
+        {
+          "site": "A",
+          "player": "musashi",
+          "normX": 14.5625,
+          "normY": 33.6947,
+          "roundNum": 11,
+          "plantRoundTimeMs": 40765,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "13-3"
+        },
         {
           "site": "A",
           "player": "azury",
@@ -101,9 +215,117 @@
       ]
     },
     "B": {
-      "roundCount": 3,
-      "pointCount": 4,
+      "roundCount": 5,
+      "pointCount": 13,
       "points": [
+        {
+          "site": "B",
+          "player": "azury",
+          "normX": 28.0085,
+          "normY": 15.1376,
+          "roundNum": 1,
+          "plantRoundTimeMs": 19590,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "13-3"
+        },
+        {
+          "site": "B",
+          "player": "foe",
+          "normX": 40.8146,
+          "normY": 76.3007,
+          "roundNum": 1,
+          "plantRoundTimeMs": 19590,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "13-3"
+        },
+        {
+          "site": "B",
+          "player": "bipo",
+          "normX": 42.5318,
+          "normY": 68.5976,
+          "roundNum": 1,
+          "plantRoundTimeMs": 19590,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "13-3"
+        },
+        {
+          "site": "B",
+          "player": "Fizzy",
+          "normX": 28.4216,
+          "normY": 78.4796,
+          "roundNum": 1,
+          "plantRoundTimeMs": 19590,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "13-3"
+        },
+        {
+          "site": "B",
+          "player": "musashi",
+          "normX": 48.461,
+          "normY": 38.2226,
+          "roundNum": 1,
+          "plantRoundTimeMs": 19590,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "13-3"
+        },
+        {
+          "site": "B",
+          "player": "azury",
+          "normX": 58.1486,
+          "normY": 55.1273,
+          "roundNum": 6,
+          "plantRoundTimeMs": 80807,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "13-3"
+        },
+        {
+          "site": "B",
+          "player": "foe",
+          "normX": 32.5364,
+          "normY": 77.8802,
+          "roundNum": 6,
+          "plantRoundTimeMs": 80807,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "13-3"
+        },
+        {
+          "site": "B",
+          "player": "bipo",
+          "normX": 31.0622,
+          "normY": 80.6099,
+          "roundNum": 6,
+          "plantRoundTimeMs": 80807,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "13-3"
+        },
+        {
+          "site": "B",
+          "player": "musashi",
+          "normX": 31.7183,
+          "normY": 84.6923,
+          "roundNum": 6,
+          "plantRoundTimeMs": 80807,
+          "date": "2026-11-27",
+          "opponent": "UCAM",
+          "matchId": "66704705-111c-4ebd-9568-32385e781258",
+          "score": "13-3"
+        },
         {
           "site": "B",
           "player": "musashi",

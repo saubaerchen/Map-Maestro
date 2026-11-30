@@ -1,0 +1,303 @@
+{
+  "team": "Mandatory",
+  "Corrode": [
+    {
+      "agents": [
+        "Hush",
+        "KAY/O",
+        "Sova",
+        "Omen",
+        "Sage"
+      ],
+      "agent_ids": [
+        "ddd5a15c-4fbe-42fa-3789-11a55ca5ee04",
+        "601dbbe7-43ce-be57-2a40-4abd24953621",
+        "320b2a48-4d9b-a075-30f1-1f93a9b638fa",
+        "8e253930-4c05-31dd-1b6c-968525494517",
+        "569fdd95-4d10-43ab-ca70-79becc718b46"
+      ],
+      "games": [
+        {
+          "date": "2026-11-26",
+          "opponent": "MIR",
+          "matchId": "96a321d5-9c41-4be8-b35f-c56985a9a498",
+          "players": [
+            "MDR MiniBoo",
+            "MDR Veqaj",
+            "MDR starxo",
+            "MDR Kicks",
+            "MDR runneR"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "opponent": "BAR",
+          "matchId": "48e837ff-7934-4738-9e18-57a60a78304b",
+          "players": [
+            "MDR MiniBoo",
+            "MDR Veqaj",
+            "MDR starxo",
+            "MDR Kicks",
+            "MDR runneR"
+          ]
+        }
+      ]
+    }
+  ],
+  "Lotus": [
+    {
+      "agents": [
+        "Raze",
+        "Fade",
+        "Omen",
+        "Viper",
+        "Chamber"
+      ],
+      "agent_ids": [
+        "f94c3b30-42be-e959-889c-5aa313dba261",
+        "dade69b4-4f5a-8528-247b-219e5a1facd6",
+        "8e253930-4c05-31dd-1b6c-968525494517",
+        "707eab51-4836-f488-046a-cda6bf494859",
+        "22697a3d-45bf-8dd7-4fec-84a9e28c69d7"
+      ],
+      "games": [
+        {
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "59f7e0c0-0377-4deb-9d82-5b66b00c5f3d",
+          "players": [
+            "MDR MiniBoo",
+            "MDR starxo",
+            "MDR Kicks",
+            "MDR runneR",
+            "MDR Veqaj"
+          ]
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "695506b8-882d-47ea-8e97-afcaa9f61303",
+          "players": [
+            "MDR MiniBoo",
+            "MDR starxo",
+            "MDR Kicks",
+            "MDR runneR",
+            "MDR Veqaj"
+          ]
+        }
+      ]
+    },
+    {
+      "agents": [
+        "Hush",
+        "Neon",
+        "Fade",
+        "Omen",
+        "Vyse"
+      ],
+      "agent_ids": [
+        "ddd5a15c-4fbe-42fa-3789-11a55ca5ee04",
+        "bb2a4828-46eb-8cd1-e765-15848195d751",
+        "dade69b4-4f5a-8528-247b-219e5a1facd6",
+        "8e253930-4c05-31dd-1b6c-968525494517",
+        "efba5359-4016-a1e5-7626-b1ae76895940"
+      ],
+      "games": [
+        {
+          "date": "2026-11-25",
+          "opponent": "BAR",
+          "matchId": "694124e6-1894-4dcc-aa91-9af3876d6fe8",
+          "players": [
+            "MDR MiniBoo",
+            "MDR Veqaj",
+            "MDR starxo",
+            "MDR Kicks",
+            "MDR runneR"
+          ]
+        }
+      ]
+    }
+  ],
+  "Sunset": [
+    {
+      "agents": [
+        "Neon",
+        "Fade",
+        "KAY/O",
+        "Omen",
+        "Cypher"
+      ],
+      "agent_ids": [
+        "bb2a4828-46eb-8cd1-e765-15848195d751",
+        "dade69b4-4f5a-8528-247b-219e5a1facd6",
+        "601dbbe7-43ce-be57-2a40-4abd24953621",
+        "8e253930-4c05-31dd-1b6c-968525494517",
+        "117ed9e3-49f3-6512-3ccf-0cada7e3823b"
+      ],
+      "games": [
+        {
+          "date": "2026-11-27",
+          "opponent": "AURA",
+          "matchId": "45ac3540-5654-4ff2-8329-0546b9c2a603",
+          "players": [
+            "MDR MiniBoo",
+            "MDR starxo",
+            "MDR Veqaj",
+            "MDR Kicks",
+            "MDR runneR"
+          ]
+        }
+      ]
+    },
+    {
+      "agents": [
+        "Neon",
+        "KAY/O",
+        "Sova",
+        "Omen",
+        "Cypher"
+      ],
+      "agent_ids": [
+        "bb2a4828-46eb-8cd1-e765-15848195d751",
+        "601dbbe7-43ce-be57-2a40-4abd24953621",
+        "320b2a48-4d9b-a075-30f1-1f93a9b638fa",
+        "8e253930-4c05-31dd-1b6c-968525494517",
+        "117ed9e3-49f3-6512-3ccf-0cada7e3823b"
+      ],
+      "games": [
+        {
+          "date": "2026-11-26",
+          "opponent": "MIR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "players": [
+            "MDR MiniBoo",
+            "MDR Veqaj",
+            "MDR starxo",
+            "MDR Kicks",
+            "MDR runneR"
+          ]
+        }
+      ]
+    }
+  ],
+  "Bind": [
+    {
+      "agents": [
+        "Raze",
+        "Yoru",
+        "Fade",
+        "Brimstone",
+        "Viper"
+      ],
+      "agent_ids": [
+        "f94c3b30-42be-e959-889c-5aa313dba261",
+        "7f94d92c-4234-0a36-9646-3a87eb8b5c89",
+        "dade69b4-4f5a-8528-247b-219e5a1facd6",
+        "9f0d8ba9-4140-b941-57d3-a7ad57c6b417",
+        "707eab51-4836-f488-046a-cda6bf494859"
+      ],
+      "games": [
+        {
+          "date": "2026-11-27",
+          "opponent": "AURA",
+          "matchId": "8e5f7776-34a5-49d0-821a-c974a7b19c4b",
+          "players": [
+            "MDR MiniBoo",
+            "MDR Veqaj",
+            "MDR starxo",
+            "MDR Kicks",
+            "MDR runneR"
+          ]
+        }
+      ]
+    }
+  ],
+  "Haven": [
+    {
+      "agents": [
+        "Jett",
+        "Neon",
+        "Sova",
+        "Omen",
+        "Cypher"
+      ],
+      "agent_ids": [
+        "add6443a-41bd-e414-f6ad-e58d267f4e95",
+        "bb2a4828-46eb-8cd1-e765-15848195d751",
+        "320b2a48-4d9b-a075-30f1-1f93a9b638fa",
+        "8e253930-4c05-31dd-1b6c-968525494517",
+        "117ed9e3-49f3-6512-3ccf-0cada7e3823b"
+      ],
+      "games": [
+        {
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7ef91be8-e235-4928-a177-3fbb4c5e54bb",
+          "players": [
+            "MDR MiniBoo",
+            "MDR Veqaj",
+            "MDR starxo",
+            "MDR Kicks",
+            "MDR runneR"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "opponent": "AURA",
+          "matchId": "8a64449c-398e-4113-b093-22ee87c033d1",
+          "players": [
+            "MDR MiniBoo",
+            "MDR Veqaj",
+            "MDR starxo",
+            "MDR Kicks",
+            "MDR runneR"
+          ]
+        }
+      ]
+    }
+  ],
+  "Abyss": [
+    {
+      "agents": [
+        "Waylay",
+        "Yoru",
+        "Sova",
+        "Astra",
+        "Harbor"
+      ],
+      "agent_ids": [
+        "df1cb487-4902-002e-5c17-d28e83e78588",
+        "7f94d92c-4234-0a36-9646-3a87eb8b5c89",
+        "320b2a48-4d9b-a075-30f1-1f93a9b638fa",
+        "41fb69c1-4189-7b37-f117-bcaf1e96f1bf",
+        "95b78ed7-4637-86d9-7e41-71ba8c293152"
+      ],
+      "games": [
+        {
+          "date": "2026-11-29",
+          "opponent": "EP",
+          "matchId": "7aa6e77d-1157-45f8-be0c-d5ab98392610",
+          "players": [
+            "MDR Veqaj",
+            "MDR MiniBoo",
+            "MDR starxo",
+            "MDR runneR",
+            "MDR Kicks"
+          ]
+        },
+        {
+          "date": "2026-11-28",
+          "opponent": "MSA",
+          "matchId": "30c302f2-798f-4b38-b9b6-93406ccbb4cd",
+          "players": [
+            "MDR Veqaj",
+            "MDR MiniBoo",
+            "MDR starxo",
+            "MDR runneR",
+            "MDR Kicks"
+          ]
+        }
+      ]
+    }
+  ]
+}

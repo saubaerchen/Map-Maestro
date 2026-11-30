@@ -1,69 +1,79 @@
 {
   "t_side": {
-    "total_rounds": 67,
-    "rounds_won": 49,
-    "pct_rounds_won": 73.1,
-    "won_by_kills": 46,
-    "pct_won_by_kills": 68.7,
-    "won_by_explosion": 3,
-    "pct_won_by_explosion": 4.5,
-    "avg_fk_time": 23.5,
+    "total_rounds": 84,
+    "rounds_won": 58,
+    "pct_rounds_won": 69.0,
+    "won_by_kills": 53,
+    "pct_won_by_kills": 63.1,
+    "won_by_explosion": 5,
+    "pct_won_by_explosion": 6.0,
+    "avg_fk_time": 24.1,
     "sites": {
       "A": {
-        "plant_count": 29,
-        "pct_plant": 55.8,
-        "pct_win": 93.1,
-        "avg_plant_time": 47.1,
+        "plant_count": 33,
+        "pct_plant": 53.2,
+        "pct_win": 93.9,
+        "avg_plant_time": 49.2,
         "min_plant_time": 25.5,
         "max_plant_time": 92.1,
-        "fk_to_plant_avg": 26.8,
-        "fk_to_plant_n": 25
+        "fk_to_plant_avg": 30.1,
+        "fk_to_plant_n": 29
       },
       "B": {
-        "plant_count": 23,
-        "pct_plant": 44.2,
-        "pct_win": 91.3,
-        "avg_plant_time": 48.8,
+        "plant_count": 29,
+        "pct_plant": 46.8,
+        "pct_win": 89.7,
+        "avg_plant_time": 50.3,
         "min_plant_time": 17.7,
-        "max_plant_time": 95.2,
-        "fk_to_plant_avg": 28.6,
-        "fk_to_plant_n": 22
+        "max_plant_time": 97.8,
+        "fk_to_plant_avg": 27.6,
+        "fk_to_plant_n": 28
       }
     }
   },
   "ct_side": {
-    "total_rounds": 78,
-    "rounds_won": 43,
-    "pct_rounds_won": 55.1,
-    "won_by_kills": 34,
-    "pct_won_by_kills": 43.6,
-    "won_by_defuse": 9,
-    "pct_won_by_defuse": 11.5,
-    "avg_fk_time": 25.0,
+    "total_rounds": 102,
+    "rounds_won": 53,
+    "pct_rounds_won": 52.0,
+    "won_by_kills": 40,
+    "pct_won_by_kills": 39.2,
+    "won_by_defuse": 13,
+    "pct_won_by_defuse": 12.7,
+    "avg_fk_time": 24.5,
     "sites": {
       "A": {
-        "plant_count": 12,
-        "defuse_count": 4,
-        "pct_defuse_win": 33.3,
-        "pct_defuse_share": 44.4,
-        "avg_defuse_time": 21.0,
-        "fk_after_plant_avg": 10.9,
-        "fk_after_plant_n": 7
+        "plant_count": 16,
+        "defuse_count": 5,
+        "pct_defuse_win": 31.2,
+        "pct_defuse_share": 38.5,
+        "avg_defuse_time": 24.3,
+        "fk_after_plant_avg": 14.6,
+        "fk_after_plant_n": 9
       },
       "B": {
-        "plant_count": 29,
-        "defuse_count": 5,
-        "pct_defuse_win": 17.2,
-        "pct_defuse_share": 55.6,
-        "avg_defuse_time": 33.1,
-        "fk_after_plant_avg": 13.2,
-        "fk_after_plant_n": 15
+        "plant_count": 40,
+        "defuse_count": 8,
+        "pct_defuse_win": 20.0,
+        "pct_defuse_share": 61.5,
+        "avg_defuse_time": 31.3,
+        "fk_after_plant_avg": 12.7,
+        "fk_after_plant_n": 21
       }
     }
   },
   "team": "Bar\u00e7a eSports",
   "map": "Corrode",
   "matches": [
+    {
+      "date": "2026-11-26",
+      "opponent": "NVJ",
+      "matchId": "8a5d90b4-f5df-4345-ae80-8f5162dcb656"
+    },
+    {
+      "date": "2026-11-25",
+      "opponent": "MDR",
+      "matchId": "48e837ff-7934-4738-9e18-57a60a78304b"
+    },
     {
       "date": "2026-11-15",
       "opponent": "WIP",

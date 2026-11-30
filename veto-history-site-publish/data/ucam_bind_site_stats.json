@@ -1,0 +1,78 @@
+{
+  "t_side": {
+    "total_rounds": 19,
+    "rounds_won": 14,
+    "pct_rounds_won": 73.7,
+    "won_by_kills": 8,
+    "pct_won_by_kills": 42.1,
+    "won_by_explosion": 6,
+    "pct_won_by_explosion": 31.6,
+    "avg_fk_time": 40.6,
+    "sites": {
+      "A": {
+        "plant_count": 9,
+        "pct_plant": 60.0,
+        "pct_win": 77.8,
+        "avg_plant_time": 66.6,
+        "min_plant_time": 41.6,
+        "max_plant_time": 89.6,
+        "fk_to_plant_avg": 31.9,
+        "fk_to_plant_n": 7
+      },
+      "B": {
+        "plant_count": 6,
+        "pct_plant": 40.0,
+        "pct_win": 100.0,
+        "avg_plant_time": 67.6,
+        "min_plant_time": 51.0,
+        "max_plant_time": 90.7,
+        "fk_to_plant_avg": 39.7,
+        "fk_to_plant_n": 5
+      }
+    }
+  },
+  "ct_side": {
+    "total_rounds": 22,
+    "rounds_won": 11,
+    "pct_rounds_won": 50.0,
+    "won_by_kills": 10,
+    "pct_won_by_kills": 45.5,
+    "won_by_defuse": 1,
+    "pct_won_by_defuse": 4.5,
+    "avg_fk_time": 29.7,
+    "sites": {
+      "A": {
+        "plant_count": 5,
+        "defuse_count": 1,
+        "pct_defuse_win": 20.0,
+        "pct_defuse_share": 100.0,
+        "avg_defuse_time": 26.4,
+        "fk_after_plant_avg": 1.5,
+        "fk_after_plant_n": 2
+      },
+      "B": {
+        "plant_count": 6,
+        "defuse_count": 0,
+        "pct_defuse_win": 0.0,
+        "pct_defuse_share": 0.0,
+        "avg_defuse_time": null,
+        "fk_after_plant_avg": 23.3,
+        "fk_after_plant_n": 5
+      }
+    }
+  },
+  "team": "UCAM Esports Club",
+  "map": "Bind",
+  "matches": [
+    {
+      "date": "2026-11-26",
+      "opponent": "EP",
+      "matchId": "4013a671-544b-4486-a1f4-054787d8dee0"
+    },
+    {
+      "date": "2026-11-25",
+      "opponent": "CGN",
+      "matchId": "f2e2db34-505d-4c2a-bbd4-9ea91e0a1c03"
+    }
+  ]
+}

@@ -1,0 +1,1031 @@
+{
+  "map": "Corrode",
+  "side": "ct",
+  "selectedMaps": [
+    {
+      "date": "2026-11-28",
+      "opponent": "WIP",
+      "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+      "score": "13-8"
+    },
+    {
+      "date": "2026-11-26",
+      "opponent": "EP",
+      "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+      "score": "13-10"
+    }
+  ],
+  "sites": {
+    "A": {
+      "roundCount": 5,
+      "pointCount": 14,
+      "points": [
+        {
+          "site": "A",
+          "player": "waddle",
+          "normX": 20.0518,
+          "normY": 70.321,
+          "roundNum": 16,
+          "plantRoundTimeMs": 57688,
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "score": "13-8"
+        },
+        {
+          "site": "A",
+          "player": "kamyk",
+          "normX": 53.3368,
+          "normY": 73.541,
+          "roundNum": 16,
+          "plantRoundTimeMs": 57688,
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "score": "13-8"
+        },
+        {
+          "site": "A",
+          "player": "Flickless",
+          "normX": 50.9988,
+          "normY": 70.181,
+          "roundNum": 16,
+          "plantRoundTimeMs": 57688,
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "score": "13-8"
+        },
+        {
+          "site": "A",
+          "player": "waddle",
+          "normX": 50.6418,
+          "normY": 44.141,
+          "roundNum": 17,
+          "plantRoundTimeMs": 74084,
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "score": "13-8"
+        },
+        {
+          "site": "A",
+          "player": "kamyk",
+          "normX": 50.6838,
+          "normY": 45.772,
+          "roundNum": 17,
+          "plantRoundTimeMs": 74084,
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "score": "13-8"
+        },
+        {
+          "site": "A",
+          "player": "BULD",
+          "normX": 70.4798,
+          "normY": 33.907,
+          "roundNum": 17,
+          "plantRoundTimeMs": 86782,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "A",
+          "player": "waddle",
+          "normX": 23.0688,
+          "normY": 29.469,
+          "roundNum": 17,
+          "plantRoundTimeMs": 86782,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "A",
+          "player": "BULD",
+          "normX": 68.2398,
+          "normY": 65.778,
+          "roundNum": 18,
+          "plantRoundTimeMs": 93065,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "A",
+          "player": "Flickless",
+          "normX": 29.0118,
+          "normY": 17.611,
+          "roundNum": 18,
+          "plantRoundTimeMs": 93065,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "A",
+          "player": "Filu",
+          "normX": 45.1258,
+          "normY": 27.747,
+          "roundNum": 19,
+          "plantRoundTimeMs": 55738,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "A",
+          "player": "kamyk",
+          "normX": 49.7178,
+          "normY": 18.801,
+          "roundNum": 19,
+          "plantRoundTimeMs": 55738,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "A",
+          "player": "BULD",
+          "normX": 53.3858,
+          "normY": 45.037,
+          "roundNum": 19,
+          "plantRoundTimeMs": 55738,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "A",
+          "player": "waddle",
+          "normX": 45.1258,
+          "normY": 33.193,
+          "roundNum": 19,
+          "plantRoundTimeMs": 55738,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "A",
+          "player": "Flickless",
+          "normX": 47.3588,
+          "normY": 10.457,
+          "roundNum": 19,
+          "plantRoundTimeMs": 55738,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        }
+      ]
+    },
+    "B": {
+      "roundCount": 10,
+      "pointCount": 35,
+      "points": [
+        {
+          "site": "B",
+          "player": "waddle",
+          "normX": 28.9558,
+          "normY": 56.587,
+          "roundNum": 13,
+          "plantRoundTimeMs": 17500,
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "score": "13-8"
+        },
+        {
+          "site": "B",
+          "player": "Filu",
+          "normX": 17.2028,
+          "normY": 66.121,
+          "roundNum": 13,
+          "plantRoundTimeMs": 17500,
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "score": "13-8"
+        },
+        {
+          "site": "B",
+          "player": "kamyk",
+          "normX": 45.2098,
+          "normY": 52.611,
+          "roundNum": 13,
+          "plantRoundTimeMs": 17500,
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "score": "13-8"
+        },
+        {
+          "site": "B",
+          "player": "Flickless",
+          "normX": 19.0788,
+          "normY": 33.641,
+          "roundNum": 13,
+          "plantRoundTimeMs": 17500,
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "score": "13-8"
+        },
+        {
+          "site": "B",
+          "player": "BULD",
+          "normX": 16.6988,
+          "normY": 67.269,
+          "roundNum": 13,
+          "plantRoundTimeMs": 17500,
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "score": "13-8"
+        },
+        {
+          "site": "B",
+          "player": "Filu",
+          "normX": 74.2668,
+          "normY": 59.037,
+          "roundNum": 14,
+          "plantRoundTimeMs": 40345,
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "score": "13-8"
+        },
+        {
+          "site": "B",
+          "player": "kamyk",
+          "normX": 66.0908,
+          "normY": 41.978,
+          "roundNum": 14,
+          "plantRoundTimeMs": 40345,
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "score": "13-8"
+        },
+        {
+          "site": "B",
+          "player": "Flickless",
+          "normX": 56.1088,
+          "normY": 50.308,
+          "roundNum": 14,
+          "plantRoundTimeMs": 40345,
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "score": "13-8"
+        },
+        {
+          "site": "B",
+          "player": "waddle",
+          "normX": 20.4368,
+          "normY": 60.213,
+          "roundNum": 20,
+          "plantRoundTimeMs": 34174,
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "score": "13-8"
+        },
+        {
+          "site": "B",
+          "player": "Filu",
+          "normX": 41.9198,
+          "normY": 61.942,
+          "roundNum": 20,
+          "plantRoundTimeMs": 34174,
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "score": "13-8"
+        },
+        {
+          "site": "B",
+          "player": "kamyk",
+          "normX": 37.9928,
+          "normY": 57.063,
+          "roundNum": 20,
+          "plantRoundTimeMs": 34174,
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "score": "13-8"
+        },
+        {
+          "site": "B",
+          "player": "Filu",
+          "normX": 42.3888,
+          "normY": 48.831,
+          "roundNum": 12,
+          "plantRoundTimeMs": 21194,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "kamyk",
+          "normX": 48.5978,
+          "normY": 51.211,
+          "roundNum": 12,
+          "plantRoundTimeMs": 21194,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "BULD",
+          "normX": 30.6218,
+          "normY": 91.699,
+          "roundNum": 12,
+          "plantRoundTimeMs": 21194,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "waddle",
+          "normX": 50.6698,
+          "normY": 43.756,
+          "roundNum": 12,
+          "plantRoundTimeMs": 21194,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "Flickless",
+          "normX": 25.2738,
+          "normY": 82.046,
+          "roundNum": 12,
+          "plantRoundTimeMs": 21194,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "kamyk",
+          "normX": 39.4068,
+          "normY": 55.068,
+          "roundNum": 13,
+          "plantRoundTimeMs": 80273,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "BULD",
+          "normX": 45.2238,
+          "normY": 50.651,
+          "roundNum": 13,
+          "plantRoundTimeMs": 80273,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "waddle",
+          "normX": 50.3618,
+          "normY": 47.354,
+          "roundNum": 13,
+          "plantRoundTimeMs": 80273,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "Flickless",
+          "normX": 43.6908,
+          "normY": 50.791,
+          "roundNum": 13,
+          "plantRoundTimeMs": 80273,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "Filu",
+          "normX": 50.1938,
+          "normY": 40.137,
+          "roundNum": 15,
+          "plantRoundTimeMs": 74120,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "kamyk",
+          "normX": 44.6218,
+          "normY": 25.059,
+          "roundNum": 15,
+          "plantRoundTimeMs": 74120,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "BULD",
+          "normX": 20.2828,
+          "normY": 32.339,
+          "roundNum": 15,
+          "plantRoundTimeMs": 74120,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "Flickless",
+          "normX": 49.2278,
+          "normY": 41.173,
+          "roundNum": 15,
+          "plantRoundTimeMs": 74120,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "Filu",
+          "normX": 20.9688,
+          "normY": 63.923,
+          "roundNum": 16,
+          "plantRoundTimeMs": 34896,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "kamyk",
+          "normX": 48.0728,
+          "normY": 39.269,
+          "roundNum": 16,
+          "plantRoundTimeMs": 34896,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "BULD",
+          "normX": 18.0078,
+          "normY": 79.092,
+          "roundNum": 16,
+          "plantRoundTimeMs": 34896,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "waddle",
+          "normX": 43.2218,
+          "normY": 63.699,
+          "roundNum": 16,
+          "plantRoundTimeMs": 34896,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "Flickless",
+          "normX": 38.4618,
+          "normY": 54.893,
+          "roundNum": 16,
+          "plantRoundTimeMs": 34896,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "kamyk",
+          "normX": 40.6808,
+          "normY": 61.018,
+          "roundNum": 20,
+          "plantRoundTimeMs": 75207,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "kamyk",
+          "normX": 26.2398,
+          "normY": 27.53,
+          "roundNum": 21,
+          "plantRoundTimeMs": 23909,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "BULD",
+          "normX": 65.6078,
+          "normY": 28.531,
+          "roundNum": 21,
+          "plantRoundTimeMs": 23909,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "Flickless",
+          "normX": 35.1088,
+          "normY": 49.741,
+          "roundNum": 21,
+          "plantRoundTimeMs": 23909,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "BULD",
+          "normX": 61.8628,
+          "normY": 49.489,
+          "roundNum": 22,
+          "plantRoundTimeMs": 41569,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        },
+        {
+          "site": "B",
+          "player": "waddle",
+          "normX": 9.4608,
+          "normY": 51.841,
+          "roundNum": 22,
+          "plantRoundTimeMs": 41569,
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "score": "13-10"
+        }
+      ]
+    }
+  },
+  "postPlant10_20": {
+    "B": {
+      "rounds": [
+        {
+          "roundNum": 13,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 13830,
+              "players": [
+                {
+                  "player": "waddle",
+                  "normX": 19.8768,
+                  "normY": 74.227
+                },
+                {
+                  "player": "Filu",
+                  "normX": 16.6708,
+                  "normY": 77.195
+                },
+                {
+                  "player": "kamyk",
+                  "normX": 43.7678,
+                  "normY": 51.61
+                },
+                {
+                  "player": "Flickless",
+                  "normX": 20.1008,
+                  "normY": 73.569
+                },
+                {
+                  "player": "BULD",
+                  "normX": 21.5218,
+                  "normY": 72.498
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 14422,
+              "players": [
+                {
+                  "player": "waddle",
+                  "normX": 19.6878,
+                  "normY": 74.374
+                },
+                {
+                  "player": "Filu",
+                  "normX": 14.4028,
+                  "normY": 78.854
+                },
+                {
+                  "player": "kamyk",
+                  "normX": 42.7738,
+                  "normY": 51.414
+                },
+                {
+                  "player": "Flickless",
+                  "normX": 20.0238,
+                  "normY": 73.618
+                },
+                {
+                  "player": "BULD",
+                  "normX": 21.5218,
+                  "normY": 71.917
+                }
+              ]
+            }
+          ],
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "score": "13-8"
+        },
+        {
+          "roundNum": 14,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 18748,
+              "players": [
+                {
+                  "player": "Filu",
+                  "normX": 53.0918,
+                  "normY": 69.656
+                },
+                {
+                  "player": "Flickless",
+                  "normX": 36.8168,
+                  "normY": 61.837
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 19348,
+              "players": [
+                {
+                  "player": "Flickless",
+                  "normX": 36.8168,
+                  "normY": 61.837
+                }
+              ]
+            }
+          ],
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "score": "13-8"
+        },
+        {
+          "roundNum": 12,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 16398,
+              "players": [
+                {
+                  "player": "Filu",
+                  "normX": 35.6828,
+                  "normY": 88.619
+                },
+                {
+                  "player": "waddle",
+                  "normX": 44.3488,
+                  "normY": 51.078
+                },
+                {
+                  "player": "Flickless",
+                  "normX": 37.2648,
+                  "normY": 87.023
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 17445,
+              "players": [
+                {
+                  "player": "Filu",
+                  "normX": 37.6288,
+                  "normY": 84.895
+                },
+                {
+                  "player": "waddle",
+                  "normX": 40.8698,
+                  "normY": 51.813
+                },
+                {
+                  "player": "Flickless",
+                  "normX": 35.9698,
+                  "normY": 84.762
+                }
+              ]
+            }
+          ],
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "score": "13-10"
+        },
+        {
+          "roundNum": 13,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 19807,
+              "players": [
+                {
+                  "player": "BULD",
+                  "normX": 39.4558,
+                  "normY": 76.145
+                },
+                {
+                  "player": "waddle",
+                  "normX": 33.3168,
+                  "normY": 72.624
+                },
+                {
+                  "player": "Flickless",
+                  "normX": 38.3148,
+                  "normY": 74.416
+                }
+              ]
+            }
+          ],
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "score": "13-10"
+        },
+        {
+          "roundNum": 15,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 15676,
+              "players": [
+                {
+                  "player": "Filu",
+                  "normX": 70.5288,
+                  "normY": 55.418
+                },
+                {
+                  "player": "kamyk",
+                  "normX": 43.0188,
+                  "normY": 38.569
+                },
+                {
+                  "player": "BULD",
+                  "normX": 23.3698,
+                  "normY": 63.643
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 16238,
+              "players": [
+                {
+                  "player": "kamyk",
+                  "normX": 43.0188,
+                  "normY": 38.569
+                },
+                {
+                  "player": "BULD",
+                  "normX": 23.3698,
+                  "normY": 63.643
+                }
+              ]
+            }
+          ],
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "score": "13-10"
+        },
+        {
+          "roundNum": 16,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 14343,
+              "players": [
+                {
+                  "player": "Filu",
+                  "normX": 26.1348,
+                  "normY": 79.82
+                },
+                {
+                  "player": "kamyk",
+                  "normX": 40.5268,
+                  "normY": 52.562
+                },
+                {
+                  "player": "BULD",
+                  "normX": 25.2458,
+                  "normY": 78.301
+                },
+                {
+                  "player": "Flickless",
+                  "normX": 39.1408,
+                  "normY": 56.391
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 15452,
+              "players": [
+                {
+                  "player": "Filu",
+                  "normX": 27.5348,
+                  "normY": 79.253
+                },
+                {
+                  "player": "kamyk",
+                  "normX": 38.9098,
+                  "normY": 53.815
+                },
+                {
+                  "player": "BULD",
+                  "normX": 26.7928,
+                  "normY": 81.556
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 17601,
+              "players": [
+                {
+                  "player": "Filu",
+                  "normX": 31.2658,
+                  "normY": 74.899
+                },
+                {
+                  "player": "kamyk",
+                  "normX": 39.0078,
+                  "normY": 56.286
+                },
+                {
+                  "player": "BULD",
+                  "normX": 29.9988,
+                  "normY": 87.065
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 18600,
+              "players": [
+                {
+                  "player": "Filu",
+                  "normX": 30.9858,
+                  "normY": 74.668
+                },
+                {
+                  "player": "kamyk",
+                  "normX": 39.5888,
+                  "normY": 56.405
+                },
+                {
+                  "player": "BULD",
+                  "normX": 32.5328,
+                  "normY": 87.541
+                }
+              ]
+            }
+          ],
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "score": "13-10"
+        }
+      ]
+    },
+    "A": {
+      "rounds": [
+        {
+          "roundNum": 16,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 18782,
+              "players": [
+                {
+                  "player": "waddle",
+                  "normX": 25.0708,
+                  "normY": 31.142
+                },
+                {
+                  "player": "Flickless",
+                  "normX": 53.2038,
+                  "normY": 45.842
+                }
+              ]
+            }
+          ],
+          "matchId": "bb0b661f-b507-4f3c-885a-1371e17f4081",
+          "date": "2026-11-28",
+          "opponent": "WIP",
+          "score": "13-8"
+        },
+        {
+          "roundNum": 17,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 11770,
+              "players": [
+                {
+                  "player": "BULD",
+                  "normX": 55.7308,
+                  "normY": 17.037
+                },
+                {
+                  "player": "waddle",
+                  "normX": 37.5448,
+                  "normY": 18.255
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 13753,
+              "players": [
+                {
+                  "player": "BULD",
+                  "normX": 51.8108,
+                  "normY": 19.487
+                }
+              ]
+            }
+          ],
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "score": "13-10"
+        },
+        {
+          "roundNum": 18,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 15310,
+              "players": [
+                {
+                  "player": "BULD",
+                  "normX": 45.6088,
+                  "normY": 32.521
+                },
+                {
+                  "player": "Flickless",
+                  "normX": 42.8858,
+                  "normY": 21.188
+                }
+              ]
+            }
+          ],
+          "matchId": "9d7e51f4-eac6-4b20-9cea-577555fce431",
+          "date": "2026-11-26",
+          "opponent": "EP",
+          "score": "13-10"
+        }
+      ]
+    }
+  }
+}

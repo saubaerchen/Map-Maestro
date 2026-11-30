@@ -1,0 +1,357 @@
+{
+  "map": "Corrode",
+  "side": "t",
+  "selectedMaps": [
+    {
+      "date": "2026-11-28",
+      "opponent": "F9",
+      "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+      "score": "13-6"
+    }
+  ],
+  "sites": {
+    "A": {
+      "roundCount": 3,
+      "pointCount": 8,
+      "points": [
+        {
+          "site": "A",
+          "player": "Serial",
+          "normX": 37.6568,
+          "normY": 25.122,
+          "roundNum": 15,
+          "plantRoundTimeMs": 62150,
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "Vince",
+          "normX": 36.9428,
+          "normY": 22.455,
+          "roundNum": 15,
+          "plantRoundTimeMs": 62150,
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "Serial",
+          "normX": 42.5708,
+          "normY": 22.294,
+          "roundNum": 16,
+          "plantRoundTimeMs": 93330,
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "Vince",
+          "normX": 36.1168,
+          "normY": 20.901,
+          "roundNum": 16,
+          "plantRoundTimeMs": 93330,
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "samed",
+          "normX": 38.7348,
+          "normY": 23.302,
+          "roundNum": 16,
+          "plantRoundTimeMs": 93330,
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "Serial",
+          "normX": 37.6218,
+          "normY": 12.585,
+          "roundNum": 17,
+          "plantRoundTimeMs": 41191,
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "Vince",
+          "normX": 39.8688,
+          "normY": 23.652,
+          "roundNum": 17,
+          "plantRoundTimeMs": 41191,
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "samed",
+          "normX": 36.1168,
+          "normY": 21.279,
+          "roundNum": 17,
+          "plantRoundTimeMs": 41191,
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "score": "13-6"
+        }
+      ]
+    },
+    "B": {
+      "roundCount": 2,
+      "pointCount": 9,
+      "points": [
+        {
+          "site": "B",
+          "player": "Serial",
+          "normX": 46.7218,
+          "normY": 73.401,
+          "roundNum": 14,
+          "plantRoundTimeMs": 43671,
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "shinnok",
+          "normX": 35.2838,
+          "normY": 76.943,
+          "roundNum": 14,
+          "plantRoundTimeMs": 43671,
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "Vince",
+          "normX": 50.2918,
+          "normY": 73.212,
+          "roundNum": 14,
+          "plantRoundTimeMs": 43671,
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "samed",
+          "normX": 28.3818,
+          "normY": 69.908,
+          "roundNum": 14,
+          "plantRoundTimeMs": 43671,
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "Wolfen",
+          "normX": 39.6868,
+          "normY": 77.573,
+          "roundNum": 14,
+          "plantRoundTimeMs": 43671,
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "Serial",
+          "normX": 47.7578,
+          "normY": 79.904,
+          "roundNum": 18,
+          "plantRoundTimeMs": 25442,
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "shinnok",
+          "normX": 24.9168,
+          "normY": 84.524,
+          "roundNum": 18,
+          "plantRoundTimeMs": 25442,
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "Vince",
+          "normX": 41.7168,
+          "normY": 80.233,
+          "roundNum": 18,
+          "plantRoundTimeMs": 25442,
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "samed",
+          "normX": 48.3948,
+          "normY": 81.899,
+          "roundNum": 18,
+          "plantRoundTimeMs": 25442,
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "score": "13-6"
+        }
+      ]
+    }
+  },
+  "postPlant10_20": {
+    "A": {
+      "rounds": [
+        {
+          "roundNum": 16,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 10179,
+              "players": [
+                {
+                  "player": "Serial",
+                  "normX": 33.2118,
+                  "normY": 14.447
+                },
+                {
+                  "player": "Vince",
+                  "normX": 40.9258,
+                  "normY": 19.921
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 17598,
+              "players": [
+                {
+                  "player": "Serial",
+                  "normX": 29.2148,
+                  "normY": 12.837
+                },
+                {
+                  "player": "Vince",
+                  "normX": 41.8218,
+                  "normY": 21.958
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 19207,
+              "players": [
+                {
+                  "player": "Serial",
+                  "normX": 32.2108,
+                  "normY": 12.669
+                },
+                {
+                  "player": "Vince",
+                  "normX": 42.4658,
+                  "normY": 20.18
+                }
+              ]
+            }
+          ],
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "score": "13-6"
+        },
+        {
+          "roundNum": 17,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 15304,
+              "players": [
+                {
+                  "player": "Serial",
+                  "normX": 33.9678,
+                  "normY": 15.644
+                },
+                {
+                  "player": "Vince",
+                  "normX": 37.9158,
+                  "normY": 22.903
+                },
+                {
+                  "player": "samed",
+                  "normX": 36.2148,
+                  "normY": 28.776
+                }
+              ]
+            }
+          ],
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "score": "13-6"
+        }
+      ]
+    },
+    "B": {
+      "rounds": [
+        {
+          "roundNum": 18,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 17469,
+              "players": [
+                {
+                  "player": "Serial",
+                  "normX": 66.4478,
+                  "normY": 74.899
+                },
+                {
+                  "player": "shinnok",
+                  "normX": 26.5898,
+                  "normY": 85.168
+                },
+                {
+                  "player": "Vince",
+                  "normX": 33.9678,
+                  "normY": 87.835
+                },
+                {
+                  "player": "samed",
+                  "normX": 43.2008,
+                  "normY": 71.098
+                }
+              ]
+            }
+          ],
+          "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735",
+          "date": "2026-11-28",
+          "opponent": "F9",
+          "score": "13-6"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "t_side": {
+    "total_rounds": 7,
+    "rounds_won": 5,
+    "pct_rounds_won": 71.4,
+    "won_by_kills": 4,
+    "pct_won_by_kills": 57.1,
+    "won_by_explosion": 1,
+    "pct_won_by_explosion": 14.3,
+    "avg_fk_time": 47.7,
+    "sites": {
+      "A": {
+        "plant_count": 3,
+        "pct_plant": 60.0,
+        "pct_win": 100.0,
+        "avg_plant_time": 65.6,
+        "min_plant_time": 41.2,
+        "max_plant_time": 93.3,
+        "fk_to_plant_avg": 17.2,
+        "fk_to_plant_n": 3
+      },
+      "B": {
+        "plant_count": 2,
+        "pct_plant": 40.0,
+        "pct_win": 100.0,
+        "avg_plant_time": 34.6,
+        "min_plant_time": 25.4,
+        "max_plant_time": 43.7,
+        "fk_to_plant_avg": 11.3,
+        "fk_to_plant_n": 2
+      }
+    }
+  },
+  "ct_side": {
+    "total_rounds": 12,
+    "rounds_won": 8,
+    "pct_rounds_won": 66.7,
+    "won_by_kills": 5,
+    "pct_won_by_kills": 41.7,
+    "won_by_defuse": 3,
+    "pct_won_by_defuse": 25.0,
+    "avg_fk_time": 26.8,
+    "sites": {
+      "A": {
+        "plant_count": 2,
+        "defuse_count": 0,
+        "pct_defuse_win": 0.0,
+        "pct_defuse_share": 0.0,
+        "avg_defuse_time": null,
+        "fk_after_plant_avg": 7.0,
+        "fk_after_plant_n": 2
+      },
+      "B": {
+        "plant_count": 5,
+        "defuse_count": 3,
+        "pct_defuse_win": 60.0,
+        "pct_defuse_share": 100.0,
+        "avg_defuse_time": 15.8,
+        "fk_after_plant_avg": 2.6,
+        "fk_after_plant_n": 3
+      }
+    }
+  },
+  "team": "CGN Esports",
+  "map": "Corrode",
+  "matches": [
+    {
+      "date": "2026-11-28",
+      "opponent": "F9",
+      "matchId": "e4564ff6-c6c8-43a4-bda9-e5ebeea8b735"
+    }
+  ]
+}

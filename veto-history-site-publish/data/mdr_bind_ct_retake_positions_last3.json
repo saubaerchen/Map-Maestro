@@ -1,0 +1,192 @@
+{
+  "map": "Bind",
+  "side": "ct",
+  "selectedMaps": [
+    {
+      "date": "2026-11-27",
+      "opponent": "AURA",
+      "matchId": "8e5f7776-34a5-49d0-821a-c974a7b19c4b",
+      "score": "16-14"
+    }
+  ],
+  "sites": {
+    "A": {
+      "roundCount": 3,
+      "pointCount": 5,
+      "points": [
+        {
+          "site": "A",
+          "player": "MiniBoo",
+          "normX": 60.6028,
+          "normY": 33.7682,
+          "roundNum": 6,
+          "plantRoundTimeMs": 67852,
+          "date": "2026-11-27",
+          "opponent": "AURA",
+          "matchId": "8e5f7776-34a5-49d0-821a-c974a7b19c4b",
+          "score": "16-14"
+        },
+        {
+          "site": "A",
+          "player": "runneR",
+          "normX": 23.3738,
+          "normY": 39.6918,
+          "roundNum": 7,
+          "plantRoundTimeMs": 56417,
+          "date": "2026-11-27",
+          "opponent": "AURA",
+          "matchId": "8e5f7776-34a5-49d0-821a-c974a7b19c4b",
+          "score": "16-14"
+        },
+        {
+          "site": "A",
+          "player": "Veqaj",
+          "normX": 23.8753,
+          "normY": 39.1962,
+          "roundNum": 7,
+          "plantRoundTimeMs": 56417,
+          "date": "2026-11-27",
+          "opponent": "AURA",
+          "matchId": "8e5f7776-34a5-49d0-821a-c974a7b19c4b",
+          "score": "16-14"
+        },
+        {
+          "site": "A",
+          "player": "runneR",
+          "normX": 34.5602,
+          "normY": 22.2809,
+          "roundNum": 10,
+          "plantRoundTimeMs": 29834,
+          "date": "2026-11-27",
+          "opponent": "AURA",
+          "matchId": "8e5f7776-34a5-49d0-821a-c974a7b19c4b",
+          "score": "16-14"
+        },
+        {
+          "site": "A",
+          "player": "Kicks",
+          "normX": 60.9627,
+          "normY": 23.2485,
+          "roundNum": 10,
+          "plantRoundTimeMs": 29834,
+          "date": "2026-11-27",
+          "opponent": "AURA",
+          "matchId": "8e5f7776-34a5-49d0-821a-c974a7b19c4b",
+          "score": "16-14"
+        }
+      ]
+    },
+    "B": {
+      "roundCount": 2,
+      "pointCount": 4,
+      "points": [
+        {
+          "site": "B",
+          "player": "Veqaj",
+          "normX": 29.3682,
+          "normY": 29.1426,
+          "roundNum": 4,
+          "plantRoundTimeMs": 98620,
+          "date": "2026-11-27",
+          "opponent": "AURA",
+          "matchId": "8e5f7776-34a5-49d0-821a-c974a7b19c4b",
+          "score": "16-14"
+        },
+        {
+          "site": "B",
+          "player": "MiniBoo",
+          "normX": 44.2067,
+          "normY": 19.5787,
+          "roundNum": 4,
+          "plantRoundTimeMs": 98620,
+          "date": "2026-11-27",
+          "opponent": "AURA",
+          "matchId": "8e5f7776-34a5-49d0-821a-c974a7b19c4b",
+          "score": "16-14"
+        },
+        {
+          "site": "B",
+          "player": "runneR",
+          "normX": 36.814,
+          "normY": 21.3192,
+          "roundNum": 11,
+          "plantRoundTimeMs": 34831,
+          "date": "2026-11-27",
+          "opponent": "AURA",
+          "matchId": "8e5f7776-34a5-49d0-821a-c974a7b19c4b",
+          "score": "16-14"
+        },
+        {
+          "site": "B",
+          "player": "Veqaj",
+          "normX": 20.7601,
+          "normY": 44.7186,
+          "roundNum": 11,
+          "plantRoundTimeMs": 34831,
+          "date": "2026-11-27",
+          "opponent": "AURA",
+          "matchId": "8e5f7776-34a5-49d0-821a-c974a7b19c4b",
+          "score": "16-14"
+        }
+      ]
+    }
+  },
+  "postPlant10_20": {
+    "A": {
+      "rounds": [
+        {
+          "roundNum": 10,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 14971,
+              "players": [
+                {
+                  "player": "runneR",
+                  "normX": 67.0574,
+                  "normY": 29.8152
+                }
+              ]
+            }
+          ],
+          "matchId": "8e5f7776-34a5-49d0-821a-c974a7b19c4b",
+          "date": "2026-11-27",
+          "opponent": "AURA",
+          "score": "16-14"
+        }
+      ]
+    },
+    "B": {
+      "rounds": [
+        {
+          "roundNum": 11,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 15316,
+              "players": [
+                {
+                  "player": "Veqaj",
+                  "normX": 25.8105,
+                  "normY": 39.8334
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 17429,
+              "players": [
+                {
+                  "player": "Veqaj",
+                  "normX": 22.595,
+                  "normY": 37.9218
+                }
+              ]
+            }
+          ],
+          "matchId": "8e5f7776-34a5-49d0-821a-c974a7b19c4b",
+          "date": "2026-11-27",
+          "opponent": "AURA",
+          "score": "16-14"
+        }
+      ]
+    }
+  }
+}

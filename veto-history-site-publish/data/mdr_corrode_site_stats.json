@@ -1,0 +1,78 @@
+{
+  "t_side": {
+    "total_rounds": 18,
+    "rounds_won": 6,
+    "pct_rounds_won": 33.3,
+    "won_by_kills": 3,
+    "pct_won_by_kills": 16.7,
+    "won_by_explosion": 3,
+    "pct_won_by_explosion": 16.7,
+    "avg_fk_time": 34.4,
+    "sites": {
+      "A": {
+        "plant_count": 6,
+        "pct_plant": 50.0,
+        "pct_win": 50.0,
+        "avg_plant_time": 42.9,
+        "min_plant_time": 24.7,
+        "max_plant_time": 72.7,
+        "fk_to_plant_avg": 13.0,
+        "fk_to_plant_n": 6
+      },
+      "B": {
+        "plant_count": 6,
+        "pct_plant": 50.0,
+        "pct_win": 50.0,
+        "avg_plant_time": 45.0,
+        "min_plant_time": 25.9,
+        "max_plant_time": 79.8,
+        "fk_to_plant_avg": 20.6,
+        "fk_to_plant_n": 4
+      }
+    }
+  },
+  "ct_side": {
+    "total_rounds": 20,
+    "rounds_won": 4,
+    "pct_rounds_won": 20.0,
+    "won_by_kills": 2,
+    "pct_won_by_kills": 10.0,
+    "won_by_defuse": 2,
+    "pct_won_by_defuse": 10.0,
+    "avg_fk_time": 45.6,
+    "sites": {
+      "A": {
+        "plant_count": 6,
+        "defuse_count": 2,
+        "pct_defuse_win": 33.3,
+        "pct_defuse_share": 100.0,
+        "avg_defuse_time": 33.6,
+        "fk_after_plant_avg": 16.3,
+        "fk_after_plant_n": 5
+      },
+      "B": {
+        "plant_count": 10,
+        "defuse_count": 0,
+        "pct_defuse_win": 0.0,
+        "pct_defuse_share": 0.0,
+        "avg_defuse_time": null,
+        "fk_after_plant_avg": 15.3,
+        "fk_after_plant_n": 7
+      }
+    }
+  },
+  "team": "Mandatory",
+  "map": "Corrode",
+  "matches": [
+    {
+      "date": "2026-11-26",
+      "opponent": "MIR",
+      "matchId": "96a321d5-9c41-4be8-b35f-c56985a9a498"
+    },
+    {
+      "date": "2026-11-25",
+      "opponent": "BAR",
+      "matchId": "48e837ff-7934-4738-9e18-57a60a78304b"
+    }
+  ]
+}

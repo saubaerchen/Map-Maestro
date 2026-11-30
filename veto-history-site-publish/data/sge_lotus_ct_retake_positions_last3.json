@@ -3,29 +3,269 @@
   "side": "ct",
   "selectedMaps": [
     {
+      "date": "2026-11-26",
+      "opponent": "GX",
+      "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+      "score": "13-6"
+    },
+    {
+      "date": "2026-11-25",
+      "opponent": "F9",
+      "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+      "score": "12-14"
+    },
+    {
       "date": "2026-10-22",
       "opponent": "JL",
       "matchId": "6affbdfe-6af4-4d72-9022-6db76a204b86",
       "score": "13-11"
-    },
-    {
-      "date": "2026-10-22",
-      "opponent": "CGN",
-      "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-      "score": "11-13"
-    },
-    {
-      "date": "2026-10-21",
-      "opponent": "HABO",
-      "matchId": "6e97185e-87e4-4d33-abc6-4b8f72cab480",
-      "score": "13-6"
     }
   ],
   "sites": {
     "A": {
-      "roundCount": 11,
-      "pointCount": 39,
+      "roundCount": 10,
+      "pointCount": 35,
       "points": [
+        {
+          "site": "A",
+          "player": "azury",
+          "normX": 56.9773,
+          "normY": 36.2056,
+          "roundNum": 13,
+          "plantRoundTimeMs": 40335,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "foe",
+          "normX": 70.0093,
+          "normY": 41.9008,
+          "roundNum": 13,
+          "plantRoundTimeMs": 40335,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "musashi",
+          "normX": 78.5989,
+          "normY": 40.3384,
+          "roundNum": 13,
+          "plantRoundTimeMs": 40335,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "Fizzy",
+          "normX": 41.4253,
+          "normY": 27.9616,
+          "roundNum": 13,
+          "plantRoundTimeMs": 40335,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "bipo",
+          "normX": 76.9861,
+          "normY": 21.7192,
+          "roundNum": 13,
+          "plantRoundTimeMs": 40335,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "azury",
+          "normX": 40.8205,
+          "normY": 84.1936,
+          "roundNum": 16,
+          "plantRoundTimeMs": 79195,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "foe",
+          "normX": 49.1077,
+          "normY": 18.3136,
+          "roundNum": 16,
+          "plantRoundTimeMs": 79195,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "Fizzy",
+          "normX": 47.5309,
+          "normY": 45.3568,
+          "roundNum": 16,
+          "plantRoundTimeMs": 79195,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "bipo",
+          "normX": 72.6085,
+          "normY": 35.4856,
+          "roundNum": 16,
+          "plantRoundTimeMs": 79195,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "azury",
+          "normX": 65.8837,
+          "normY": 68.8216,
+          "roundNum": 17,
+          "plantRoundTimeMs": 58039,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "foe",
+          "normX": 64.9477,
+          "normY": 68.3032,
+          "roundNum": 17,
+          "plantRoundTimeMs": 58039,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "musashi",
+          "normX": 57.8053,
+          "normY": 14.2744,
+          "roundNum": 17,
+          "plantRoundTimeMs": 58039,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "Fizzy",
+          "normX": 69.9229,
+          "normY": 69.664,
+          "roundNum": 17,
+          "plantRoundTimeMs": 58039,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "azury",
+          "normX": 57.8917,
+          "normY": 75.8344,
+          "roundNum": 3,
+          "plantRoundTimeMs": 57816,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "A",
+          "player": "foe",
+          "normX": 59.3749,
+          "normY": 74.0992,
+          "roundNum": 3,
+          "plantRoundTimeMs": 57816,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "A",
+          "player": "Fizzy",
+          "normX": 52.1173,
+          "normY": 20.6608,
+          "roundNum": 3,
+          "plantRoundTimeMs": 57816,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "A",
+          "player": "musashi",
+          "normX": 63.8461,
+          "normY": 48.2512,
+          "roundNum": 3,
+          "plantRoundTimeMs": 57816,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "A",
+          "player": "bipo",
+          "normX": 84.9205,
+          "normY": 24.9088,
+          "roundNum": 3,
+          "plantRoundTimeMs": 57816,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "A",
+          "player": "musashi",
+          "normX": 77.5909,
+          "normY": 41.8576,
+          "roundNum": 9,
+          "plantRoundTimeMs": 80862,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "A",
+          "player": "azury",
+          "normX": 60.9229,
+          "normY": 16.9744,
+          "roundNum": 11,
+          "plantRoundTimeMs": 43145,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
         {
           "site": "A",
           "player": "Fizzy",
@@ -205,301 +445,85 @@
           "opponent": "JL",
           "matchId": "6affbdfe-6af4-4d72-9022-6db76a204b86",
           "score": "13-11"
-        },
-        {
-          "site": "A",
-          "player": "musashi",
-          "normX": 73.3861,
-          "normY": 33.9664,
-          "roundNum": 0,
-          "plantRoundTimeMs": 36038,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "A",
-          "player": "Fizzy",
-          "normX": 72.8605,
-          "normY": 30.1288,
-          "roundNum": 0,
-          "plantRoundTimeMs": 36038,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "A",
-          "player": "azury",
-          "normX": 51.4837,
-          "normY": 17.1616,
-          "roundNum": 0,
-          "plantRoundTimeMs": 36038,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "A",
-          "player": "foe",
-          "normX": 75.7045,
-          "normY": 37.3648,
-          "roundNum": 0,
-          "plantRoundTimeMs": 36038,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "A",
-          "player": "H1ber",
-          "normX": 76.1077,
-          "normY": 45.94,
-          "roundNum": 0,
-          "plantRoundTimeMs": 36038,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "A",
-          "player": "musashi",
-          "normX": 62.1613,
-          "normY": 29.8768,
-          "roundNum": 1,
-          "plantRoundTimeMs": 34309,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "A",
-          "player": "Fizzy",
-          "normX": 50.3245,
-          "normY": 65.7472,
-          "roundNum": 1,
-          "plantRoundTimeMs": 34309,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "A",
-          "player": "azury",
-          "normX": 24.9805,
-          "normY": 65.6968,
-          "roundNum": 1,
-          "plantRoundTimeMs": 34309,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "A",
-          "player": "foe",
-          "normX": 51.3541,
-          "normY": 69.808,
-          "roundNum": 1,
-          "plantRoundTimeMs": 34309,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "A",
-          "player": "musashi",
-          "normX": 71.0965,
-          "normY": 17.104,
-          "roundNum": 6,
-          "plantRoundTimeMs": 32750,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "A",
-          "player": "Fizzy",
-          "normX": 68.7925,
-          "normY": 72.0616,
-          "roundNum": 6,
-          "plantRoundTimeMs": 32750,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "A",
-          "player": "azury",
-          "normX": 50.9149,
-          "normY": 72.8032,
-          "roundNum": 6,
-          "plantRoundTimeMs": 32750,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "A",
-          "player": "H1ber",
-          "normX": 50.2453,
-          "normY": 67.3096,
-          "roundNum": 6,
-          "plantRoundTimeMs": 32750,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "A",
-          "player": "Fizzy",
-          "normX": 88.3405,
-          "normY": 21.712,
-          "roundNum": 8,
-          "plantRoundTimeMs": 52288,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "A",
-          "player": "azury",
-          "normX": 81.2413,
-          "normY": 25.4776,
-          "roundNum": 8,
-          "plantRoundTimeMs": 52288,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "A",
-          "player": "foe",
-          "normX": 79.0165,
-          "normY": 26.6584,
-          "roundNum": 8,
-          "plantRoundTimeMs": 52288,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "A",
-          "player": "musashi",
-          "normX": 79.5853,
-          "normY": 26.3416,
-          "roundNum": 10,
-          "plantRoundTimeMs": 66672,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "A",
-          "player": "azury",
-          "normX": 78.2389,
-          "normY": 48.1864,
-          "roundNum": 10,
-          "plantRoundTimeMs": 66672,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "A",
-          "player": "Fizzy",
-          "normX": 53.6221,
-          "normY": 41.3032,
-          "roundNum": 4,
-          "plantRoundTimeMs": 51106,
-          "date": "2026-10-21",
-          "opponent": "HABO",
-          "matchId": "6e97185e-87e4-4d33-abc6-4b8f72cab480",
-          "score": "13-6"
-        },
-        {
-          "site": "A",
-          "player": "azury",
-          "normX": 47.0125,
-          "normY": 20.3944,
-          "roundNum": 4,
-          "plantRoundTimeMs": 51106,
-          "date": "2026-10-21",
-          "opponent": "HABO",
-          "matchId": "6e97185e-87e4-4d33-abc6-4b8f72cab480",
-          "score": "13-6"
-        },
-        {
-          "site": "A",
-          "player": "H1ber",
-          "normX": 72.6733,
-          "normY": 24.988,
-          "roundNum": 4,
-          "plantRoundTimeMs": 51106,
-          "date": "2026-10-21",
-          "opponent": "HABO",
-          "matchId": "6e97185e-87e4-4d33-abc6-4b8f72cab480",
-          "score": "13-6"
-        },
-        {
-          "site": "A",
-          "player": "Fizzy",
-          "normX": 63.6157,
-          "normY": 46.1848,
-          "roundNum": 11,
-          "plantRoundTimeMs": 58130,
-          "date": "2026-10-21",
-          "opponent": "HABO",
-          "matchId": "6e97185e-87e4-4d33-abc6-4b8f72cab480",
-          "score": "13-6"
-        },
-        {
-          "site": "A",
-          "player": "azury",
-          "normX": 61.3765,
-          "normY": 25.312,
-          "roundNum": 11,
-          "plantRoundTimeMs": 58130,
-          "date": "2026-10-21",
-          "opponent": "HABO",
-          "matchId": "6e97185e-87e4-4d33-abc6-4b8f72cab480",
-          "score": "13-6"
-        },
-        {
-          "site": "A",
-          "player": "foe",
-          "normX": 88.3189,
-          "normY": 24.2752,
-          "roundNum": 11,
-          "plantRoundTimeMs": 58130,
-          "date": "2026-10-21",
-          "opponent": "HABO",
-          "matchId": "6e97185e-87e4-4d33-abc6-4b8f72cab480",
-          "score": "13-6"
         }
       ]
     },
     "B": {
       "roundCount": 4,
-      "pointCount": 9,
+      "pointCount": 8,
       "points": [
+        {
+          "site": "B",
+          "player": "azury",
+          "normX": 39.3949,
+          "normY": 75.3304,
+          "roundNum": 15,
+          "plantRoundTimeMs": 93604,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "musashi",
+          "normX": 74.3149,
+          "normY": 43.5064,
+          "roundNum": 15,
+          "plantRoundTimeMs": 93604,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "Fizzy",
+          "normX": 66.1069,
+          "normY": 45.6376,
+          "roundNum": 15,
+          "plantRoundTimeMs": 93604,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "Fizzy",
+          "normX": 37.8829,
+          "normY": 55.1488,
+          "roundNum": 4,
+          "plantRoundTimeMs": 73133,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "B",
+          "player": "azury",
+          "normX": 33.2101,
+          "normY": 40.0216,
+          "roundNum": 24,
+          "plantRoundTimeMs": 88400,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "B",
+          "player": "foe",
+          "normX": 50.1085,
+          "normY": 34.4992,
+          "roundNum": 24,
+          "plantRoundTimeMs": 88400,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
         {
           "site": "B",
           "player": "H1ber",
@@ -523,97 +547,265 @@
           "opponent": "JL",
           "matchId": "6affbdfe-6af4-4d72-9022-6db76a204b86",
           "score": "13-11"
-        },
-        {
-          "site": "B",
-          "player": "musashi",
-          "normX": 36.5509,
-          "normY": 57.4744,
-          "roundNum": 5,
-          "plantRoundTimeMs": 86640,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "B",
-          "player": "Fizzy",
-          "normX": 70.5709,
-          "normY": 20.7328,
-          "roundNum": 7,
-          "plantRoundTimeMs": 39646,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "B",
-          "player": "azury",
-          "normX": 39.8989,
-          "normY": 29.6824,
-          "roundNum": 7,
-          "plantRoundTimeMs": 39646,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "B",
-          "player": "foe",
-          "normX": 17.5069,
-          "normY": 51.6064,
-          "roundNum": 7,
-          "plantRoundTimeMs": 39646,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "B",
-          "player": "H1ber",
-          "normX": 92.0053,
-          "normY": 35.8312,
-          "roundNum": 7,
-          "plantRoundTimeMs": 39646,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "B",
-          "player": "musashi",
-          "normX": 50.0437,
-          "normY": 72.7384,
-          "roundNum": 9,
-          "plantRoundTimeMs": 75497,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
-        },
-        {
-          "site": "B",
-          "player": "foe",
-          "normX": 52.8085,
-          "normY": 68.224,
-          "roundNum": 9,
-          "plantRoundTimeMs": 75497,
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "score": "11-13"
         }
       ]
     },
     "C": {
-      "roundCount": 5,
-      "pointCount": 17,
+      "roundCount": 8,
+      "pointCount": 28,
       "points": [
+        {
+          "site": "C",
+          "player": "azury",
+          "normX": 24.3037,
+          "normY": 26.9752,
+          "roundNum": 12,
+          "plantRoundTimeMs": 55459,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "C",
+          "player": "foe",
+          "normX": 36.1693,
+          "normY": 37.732,
+          "roundNum": 12,
+          "plantRoundTimeMs": 55459,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "C",
+          "player": "musashi",
+          "normX": 34.5853,
+          "normY": 27.5008,
+          "roundNum": 12,
+          "plantRoundTimeMs": 55459,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "C",
+          "player": "Fizzy",
+          "normX": 69.4189,
+          "normY": 46.372,
+          "roundNum": 12,
+          "plantRoundTimeMs": 55459,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "C",
+          "player": "bipo",
+          "normX": 28.3429,
+          "normY": 48.9496,
+          "roundNum": 12,
+          "plantRoundTimeMs": 55459,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "C",
+          "player": "foe",
+          "normX": 23.2813,
+          "normY": 47.5168,
+          "roundNum": 14,
+          "plantRoundTimeMs": 88384,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "C",
+          "player": "musashi",
+          "normX": 13.2517,
+          "normY": 40.6984,
+          "roundNum": 14,
+          "plantRoundTimeMs": 88384,
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "score": "13-6"
+        },
+        {
+          "site": "C",
+          "player": "azury",
+          "normX": 84.8125,
+          "normY": 24.8008,
+          "roundNum": 1,
+          "plantRoundTimeMs": 69369,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "C",
+          "player": "foe",
+          "normX": 84.2005,
+          "normY": 32.296,
+          "roundNum": 1,
+          "plantRoundTimeMs": 69369,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "C",
+          "player": "Fizzy",
+          "normX": 86.4613,
+          "normY": 37.3648,
+          "roundNum": 1,
+          "plantRoundTimeMs": 69369,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "C",
+          "player": "bipo",
+          "normX": 77.9581,
+          "normY": 30.4384,
+          "roundNum": 1,
+          "plantRoundTimeMs": 69369,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "C",
+          "player": "azury",
+          "normX": 24.3469,
+          "normY": 29.1928,
+          "roundNum": 2,
+          "plantRoundTimeMs": 47185,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "C",
+          "player": "Fizzy",
+          "normX": 12.2437,
+          "normY": 34.9888,
+          "roundNum": 2,
+          "plantRoundTimeMs": 47185,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "C",
+          "player": "musashi",
+          "normX": 73.2925,
+          "normY": 31.4248,
+          "roundNum": 2,
+          "plantRoundTimeMs": 47185,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "C",
+          "player": "bipo",
+          "normX": 40.5253,
+          "normY": 24.052,
+          "roundNum": 2,
+          "plantRoundTimeMs": 47185,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "C",
+          "player": "azury",
+          "normX": 38.7109,
+          "normY": 33.2392,
+          "roundNum": 5,
+          "plantRoundTimeMs": 46662,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "C",
+          "player": "azury",
+          "normX": 25.8373,
+          "normY": 32.1232,
+          "roundNum": 10,
+          "plantRoundTimeMs": 41178,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "C",
+          "player": "foe",
+          "normX": 26.1541,
+          "normY": 29.02,
+          "roundNum": 10,
+          "plantRoundTimeMs": 41178,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "C",
+          "player": "Fizzy",
+          "normX": 73.4581,
+          "normY": 31.7344,
+          "roundNum": 10,
+          "plantRoundTimeMs": 41178,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "C",
+          "player": "musashi",
+          "normX": 42.1237,
+          "normY": 36.472,
+          "roundNum": 10,
+          "plantRoundTimeMs": 41178,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
+        {
+          "site": "C",
+          "player": "bipo",
+          "normX": 59.0941,
+          "normY": 22.6912,
+          "roundNum": 10,
+          "plantRoundTimeMs": 41178,
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "score": "12-14"
+        },
         {
           "site": "C",
           "player": "H1ber",
@@ -697,133 +889,261 @@
           "opponent": "JL",
           "matchId": "6affbdfe-6af4-4d72-9022-6db76a204b86",
           "score": "13-11"
-        },
-        {
-          "site": "C",
-          "player": "Fizzy",
-          "normX": 46.1341,
-          "normY": 82.2208,
-          "roundNum": 6,
-          "plantRoundTimeMs": 28070,
-          "date": "2026-10-21",
-          "opponent": "HABO",
-          "matchId": "6e97185e-87e4-4d33-abc6-4b8f72cab480",
-          "score": "13-6"
-        },
-        {
-          "site": "C",
-          "player": "musashi",
-          "normX": 26.6725,
-          "normY": 60.016,
-          "roundNum": 6,
-          "plantRoundTimeMs": 28070,
-          "date": "2026-10-21",
-          "opponent": "HABO",
-          "matchId": "6e97185e-87e4-4d33-abc6-4b8f72cab480",
-          "score": "13-6"
-        },
-        {
-          "site": "C",
-          "player": "H1ber",
-          "normX": 19.3357,
-          "normY": 52.6288,
-          "roundNum": 6,
-          "plantRoundTimeMs": 28070,
-          "date": "2026-10-21",
-          "opponent": "HABO",
-          "matchId": "6e97185e-87e4-4d33-abc6-4b8f72cab480",
-          "score": "13-6"
-        },
-        {
-          "site": "C",
-          "player": "Fizzy",
-          "normX": 84.5821,
-          "normY": 61.2256,
-          "roundNum": 7,
-          "plantRoundTimeMs": 34479,
-          "date": "2026-10-21",
-          "opponent": "HABO",
-          "matchId": "6e97185e-87e4-4d33-abc6-4b8f72cab480",
-          "score": "13-6"
-        },
-        {
-          "site": "C",
-          "player": "azury",
-          "normX": 33.2317,
-          "normY": 43.492,
-          "roundNum": 7,
-          "plantRoundTimeMs": 34479,
-          "date": "2026-10-21",
-          "opponent": "HABO",
-          "matchId": "6e97185e-87e4-4d33-abc6-4b8f72cab480",
-          "score": "13-6"
-        },
-        {
-          "site": "C",
-          "player": "musashi",
-          "normX": 27.9397,
-          "normY": 27.76,
-          "roundNum": 7,
-          "plantRoundTimeMs": 34479,
-          "date": "2026-10-21",
-          "opponent": "HABO",
-          "matchId": "6e97185e-87e4-4d33-abc6-4b8f72cab480",
-          "score": "13-6"
-        },
-        {
-          "site": "C",
-          "player": "H1ber",
-          "normX": 30.6973,
-          "normY": 27.0472,
-          "roundNum": 7,
-          "plantRoundTimeMs": 34479,
-          "date": "2026-10-21",
-          "opponent": "HABO",
-          "matchId": "6e97185e-87e4-4d33-abc6-4b8f72cab480",
-          "score": "13-6"
-        },
-        {
-          "site": "C",
-          "player": "foe",
-          "normX": 27.1117,
-          "normY": 25.2472,
-          "roundNum": 7,
-          "plantRoundTimeMs": 34479,
-          "date": "2026-10-21",
-          "opponent": "HABO",
-          "matchId": "6e97185e-87e4-4d33-abc6-4b8f72cab480",
-          "score": "13-6"
-        },
-        {
-          "site": "C",
-          "player": "Fizzy",
-          "normX": 11.5741,
-          "normY": 35.9752,
-          "roundNum": 9,
-          "plantRoundTimeMs": 55912,
-          "date": "2026-10-21",
-          "opponent": "HABO",
-          "matchId": "6e97185e-87e4-4d33-abc6-4b8f72cab480",
-          "score": "13-6"
-        },
-        {
-          "site": "C",
-          "player": "H1ber",
-          "normX": 21.2365,
-          "normY": 47.5096,
-          "roundNum": 9,
-          "plantRoundTimeMs": 55912,
-          "date": "2026-10-21",
-          "opponent": "HABO",
-          "matchId": "6e97185e-87e4-4d33-abc6-4b8f72cab480",
-          "score": "13-6"
         }
       ]
     }
   },
   "postPlant10_20": {
+    "C": {
+      "rounds": [
+        {
+          "roundNum": 12,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 17287,
+              "players": [
+                {
+                  "player": "azury",
+                  "normX": 31.9933,
+                  "normY": 43.8664
+                },
+                {
+                  "player": "Fizzy",
+                  "normX": 30.0709,
+                  "normY": 43.7872
+                },
+                {
+                  "player": "bipo",
+                  "normX": 9.4141,
+                  "normY": 54.2776
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 17318,
+              "players": [
+                {
+                  "player": "azury",
+                  "normX": 31.9933,
+                  "normY": 43.8664
+                },
+                {
+                  "player": "Fizzy",
+                  "normX": 30.0853,
+                  "normY": 43.888
+                },
+                {
+                  "player": "bipo",
+                  "normX": 9.4141,
+                  "normY": 54.2776
+                }
+              ]
+            }
+          ],
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "score": "13-6"
+        },
+        {
+          "roundNum": 2,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 13372,
+              "players": [
+                {
+                  "player": "azury",
+                  "normX": 15.0589,
+                  "normY": 32.7136
+                },
+                {
+                  "player": "Fizzy",
+                  "normX": 18.3349,
+                  "normY": 35.7232
+                },
+                {
+                  "player": "musashi",
+                  "normX": 40.1149,
+                  "normY": 31.8424
+                },
+                {
+                  "player": "bipo",
+                  "normX": 12.9997,
+                  "normY": 31.4104
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 17600,
+              "players": [
+                {
+                  "player": "azury",
+                  "normX": 12.5317,
+                  "normY": 35.1472
+                },
+                {
+                  "player": "Fizzy",
+                  "normX": 16.4917,
+                  "normY": 35.3848
+                },
+                {
+                  "player": "bipo",
+                  "normX": 13.4749,
+                  "normY": 35.284
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 19811,
+              "players": [
+                {
+                  "player": "azury",
+                  "normX": 12.1933,
+                  "normY": 39.5032
+                },
+                {
+                  "player": "Fizzy",
+                  "normX": 15.7357,
+                  "normY": 35.86
+                }
+              ]
+            }
+          ],
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "score": "12-14"
+        }
+      ]
+    },
+    "B": {
+      "rounds": [
+        {
+          "roundNum": 15,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 19303,
+              "players": [
+                {
+                  "player": "azury",
+                  "normX": 42.3253,
+                  "normY": 53.3776
+                },
+                {
+                  "player": "musashi",
+                  "normX": 57.2149,
+                  "normY": 48.6112
+                },
+                {
+                  "player": "Fizzy",
+                  "normX": 55.4293,
+                  "normY": 50.4256
+                }
+              ]
+            }
+          ],
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "score": "13-6"
+        }
+      ]
+    },
     "A": {
       "rounds": [
+        {
+          "roundNum": 17,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 12802,
+              "players": [
+                {
+                  "player": "azury",
+                  "normX": 80.5645,
+                  "normY": 55.912
+                },
+                {
+                  "player": "musashi",
+                  "normX": 64.6957,
+                  "normY": 23.9152
+                },
+                {
+                  "player": "Fizzy",
+                  "normX": 84.7981,
+                  "normY": 54.8104
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 15875,
+              "players": [
+                {
+                  "player": "azury",
+                  "normX": 74.4373,
+                  "normY": 54.976
+                },
+                {
+                  "player": "musashi",
+                  "normX": 67.8061,
+                  "normY": 27.4144
+                },
+                {
+                  "player": "Fizzy",
+                  "normX": 79.6357,
+                  "normY": 51.376
+                }
+              ]
+            }
+          ],
+          "matchId": "3e7cdcb7-c601-4f17-a566-38b6303e7e1b",
+          "date": "2026-11-26",
+          "opponent": "GX",
+          "score": "13-6"
+        },
+        {
+          "roundNum": 3,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 11295,
+              "players": [
+                {
+                  "player": "Fizzy",
+                  "normX": 77.4757,
+                  "normY": 24.1816
+                },
+                {
+                  "player": "musashi",
+                  "normX": 64.8253,
+                  "normY": 45.8752
+                },
+                {
+                  "player": "bipo",
+                  "normX": 80.4853,
+                  "normY": 25.7224
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 11356,
+              "players": [
+                {
+                  "player": "musashi",
+                  "normX": 64.8253,
+                  "normY": 45.8752
+                },
+                {
+                  "player": "bipo",
+                  "normX": 80.5069,
+                  "normY": 25.708
+                }
+              ]
+            }
+          ],
+          "matchId": "270af6c5-288d-42fd-87e0-269b4816f2ab",
+          "date": "2026-11-25",
+          "opponent": "F9",
+          "score": "12-14"
+        },
         {
           "roundNum": 2,
           "snapshots": [
@@ -876,176 +1196,6 @@
           "date": "2026-10-22",
           "opponent": "JL",
           "score": "13-11"
-        },
-        {
-          "roundNum": 0,
-          "snapshots": [
-            {
-              "timeSincePlantMs": 11434,
-              "players": [
-                {
-                  "player": "musashi",
-                  "normX": 76.1005,
-                  "normY": 34.456
-                },
-                {
-                  "player": "Fizzy",
-                  "normX": 76.5973,
-                  "normY": 36.76
-                },
-                {
-                  "player": "azury",
-                  "normX": 65.8477,
-                  "normY": 18.04
-                },
-                {
-                  "player": "H1ber",
-                  "normX": 82.1701,
-                  "normY": 41.6344
-                }
-              ]
-            },
-            {
-              "timeSincePlantMs": 12659,
-              "players": [
-                {
-                  "player": "musashi",
-                  "normX": 73.4725,
-                  "normY": 36.3136
-                },
-                {
-                  "player": "Fizzy",
-                  "normX": 76.3741,
-                  "normY": 37.0552
-                },
-                {
-                  "player": "azury",
-                  "normX": 67.9501,
-                  "normY": 15.5128
-                }
-              ]
-            },
-            {
-              "timeSincePlantMs": 15929,
-              "players": [
-                {
-                  "player": "musashi",
-                  "normX": 76.1797,
-                  "normY": 41.5552
-                },
-                {
-                  "player": "Fizzy",
-                  "normX": 79.6645,
-                  "normY": 34.6792
-                }
-              ]
-            }
-          ],
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "score": "11-13"
-        },
-        {
-          "roundNum": 10,
-          "snapshots": [
-            {
-              "timeSincePlantMs": 19013,
-              "players": [
-                {
-                  "player": "azury",
-                  "normX": 79.6213,
-                  "normY": 41.9008
-                }
-              ]
-            }
-          ],
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "score": "11-13"
-        },
-        {
-          "roundNum": 11,
-          "snapshots": [
-            {
-              "timeSincePlantMs": 13181,
-              "players": [
-                {
-                  "player": "Fizzy",
-                  "normX": 75.7981,
-                  "normY": 42.4696
-                },
-                {
-                  "player": "azury",
-                  "normX": 81.2989,
-                  "normY": 32.0728
-                },
-                {
-                  "player": "foe",
-                  "normX": 92.3725,
-                  "normY": 32.8648
-                }
-              ]
-            },
-            {
-              "timeSincePlantMs": 15105,
-              "players": [
-                {
-                  "player": "Fizzy",
-                  "normX": 76.5829,
-                  "normY": 44.5936
-                },
-                {
-                  "player": "azury",
-                  "normX": 82.0045,
-                  "normY": 34.096
-                }
-              ]
-            }
-          ],
-          "matchId": "6e97185e-87e4-4d33-abc6-4b8f72cab480",
-          "date": "2026-10-21",
-          "opponent": "HABO",
-          "score": "13-6"
-        }
-      ]
-    },
-    "B": {
-      "rounds": [
-        {
-          "roundNum": 7,
-          "snapshots": [
-            {
-              "timeSincePlantMs": 16641,
-              "players": [
-                {
-                  "player": "Fizzy",
-                  "normX": 57.4381,
-                  "normY": 36.1408
-                },
-                {
-                  "player": "azury",
-                  "normX": 38.7685,
-                  "normY": 38.8264
-                },
-                {
-                  "player": "foe",
-                  "normX": 38.8621,
-                  "normY": 37.984
-                },
-                {
-                  "player": "H1ber",
-                  "normX": 56.1565,
-                  "normY": 38.4088
-                }
-              ]
-            }
-          ],
-          "matchId": "fa7c94f5-69ff-4a9a-a1c8-0848abb4e1c2",
-          "date": "2026-10-22",
-          "opponent": "CGN",
-          "score": "11-13"
         }
       ]
     }

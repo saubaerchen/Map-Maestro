@@ -1,0 +1,73 @@
+{
+  "t_side": {
+    "total_rounds": 12,
+    "rounds_won": 3,
+    "pct_rounds_won": 25.0,
+    "won_by_kills": 2,
+    "pct_won_by_kills": 16.7,
+    "won_by_explosion": 1,
+    "pct_won_by_explosion": 8.3,
+    "avg_fk_time": 27.2,
+    "sites": {
+      "A": {
+        "plant_count": 4,
+        "pct_plant": 66.7,
+        "pct_win": 75.0,
+        "avg_plant_time": 40.5,
+        "min_plant_time": 34.8,
+        "max_plant_time": 47.1,
+        "fk_to_plant_avg": 15.8,
+        "fk_to_plant_n": 4
+      },
+      "B": {
+        "plant_count": 2,
+        "pct_plant": 33.3,
+        "pct_win": 0.0,
+        "avg_plant_time": 50.2,
+        "min_plant_time": 19.6,
+        "max_plant_time": 80.8,
+        "fk_to_plant_avg": 50.3,
+        "fk_to_plant_n": 1
+      }
+    }
+  },
+  "ct_side": {
+    "total_rounds": 4,
+    "rounds_won": 0,
+    "pct_rounds_won": 0.0,
+    "won_by_kills": 0,
+    "pct_won_by_kills": 0.0,
+    "won_by_defuse": 0,
+    "pct_won_by_defuse": 0.0,
+    "avg_fk_time": 21.7,
+    "sites": {
+      "A": {
+        "plant_count": 1,
+        "defuse_count": 0,
+        "pct_defuse_win": 0.0,
+        "pct_defuse_share": null,
+        "avg_defuse_time": null,
+        "fk_after_plant_avg": 16.5,
+        "fk_after_plant_n": 1
+      },
+      "B": {
+        "plant_count": 2,
+        "defuse_count": 0,
+        "pct_defuse_win": 0.0,
+        "pct_defuse_share": null,
+        "avg_defuse_time": null,
+        "fk_after_plant_avg": null,
+        "fk_after_plant_n": 0
+      }
+    }
+  },
+  "team": "UCAM Esports Club",
+  "map": "Abyss",
+  "matches": [
+    {
+      "date": "2026-11-27",
+      "opponent": "SGE",
+      "matchId": "66704705-111c-4ebd-9568-32385e781258"
+    }
+  ]
+}
