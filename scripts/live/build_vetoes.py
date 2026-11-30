@@ -268,6 +268,22 @@ def merge_manual(team, extra):
     team["rows"].sort(key=lambda r: r["date"], reverse=True)
 
 
+def link_vlr(team, prefix):
+    """Point each row's source link to its VLR match page (same date + opponent name or tag), if VLR has it."""
+    path = os.path.join(VLR_DIR, f"{prefix}.json")
+    if not os.path.exists(path):
+        return
+    by_name, by_tag = {}, {}
+    for m in json.load(open(path, encoding="utf-8"))["matches"]:
+        by_name[(m["listDate"], norm(m["listTeams"][1]))] = m["url"]
+        if len(m.get("listTags", [])) > 1:
+            by_tag.setdefault((m["listDate"], norm(m["listTags"][1])), m["url"])
+    for r in team["rows"]:
+        url = by_name.get((r["date"], norm(r["opponent"]))) or by_tag.get((r["date"], norm(r["opponentAbbr"])))
+        if url:
+            r["source"], r["sourceLabel"] = "https://www.vlr.gg" + url, "vlr.gg"
+
+
 def main():
     data = {}
     for key, cfg in TEAMS.items():
@@ -282,6 +298,11 @@ def main():
             data[key]["rows"] = [r for r in data[key]["rows"] if r["date"] >= cfg["veto_since"]]
         if cfg.get("veto_last"):   # newest N series only (rows are sorted newest first by merge_manual)
             data[key]["rows"] = data[key]["rows"][:cfg["veto_last"]]
+        link_vlr(data[key], cfg["prefix"])
+        for r in data[key]["rows"]:   # rows without a pool (manual / VLR): a full Bo3 veto names all 7 pool maps
+            pool = {r[s]["map"] for s in SLOTS if r.get(s)} | {r["decider"]}
+            if not r.get("mapPool") and len(pool) == 7:
+                r["mapPool"] = sorted(pool)
         print(f"{key:10} vetoes: {len(data[key]['rows'])}" + (f"  skipped: {skipped}" if skipped else ""))
     open(os.path.join(PUBLISH_DIR, "data.js"), "w", encoding="utf-8").write(
         "const vetoHistoryData = " + json.dumps(data, indent=2, ensure_ascii=False) + ";\n")

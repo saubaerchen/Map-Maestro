@@ -9,8 +9,8 @@ const vetoHistoryData = {
         "opponent": "UCAM Esports Club",
         "opponentAbbr": "UCAM",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_DoAjFfS0vM_0001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/795003/eintracht-frankfurt-vs-ucam-esports-club-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r3-2-0",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Swiss Stage",
         "decider": "Bind",
         "deciderScore": "",
@@ -57,15 +57,24 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "SGE",
           "ownerKind": "team"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-26",
         "opponent": "GIANTX",
         "opponentAbbr": "GX",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_SfWcgeE2Hf_0003",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794456/eintracht-frankfurt-vs-giantx-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r2-1-0",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Swiss Stage",
         "decider": "Bind",
         "deciderScore": "",
@@ -112,15 +121,24 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "GX",
           "ownerKind": "opp"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-25",
         "opponent": "F9 EICAR",
         "opponentAbbr": "F9",
         "score": "2 - 1",
-        "source": "https://liquipedia.net/valorant/Match:ID_vxROdQ0rom_0005",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794020/eintracht-frankfurt-vs-f9-eicar-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r1-0-0",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Swiss Stage",
         "decider": "Sunset",
         "deciderScore": "13:4",
@@ -167,7 +185,16 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "F9",
           "ownerKind": "opp"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-10-24",
@@ -221,7 +248,17 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "SGE",
           "ownerKind": "team"
-        }
+        },
+        "sourceLabel": "vlr.gg",
+        "mapPool": [
+          "Abyss",
+          "Ascent",
+          "Haven",
+          "Lotus",
+          "Split",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-10-23",
@@ -275,7 +312,17 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "EF",
           "ownerKind": "opp"
-        }
+        },
+        "sourceLabel": "vlr.gg",
+        "mapPool": [
+          "Abyss",
+          "Ascent",
+          "Haven",
+          "Lotus",
+          "Split",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-10-22",
@@ -329,7 +376,17 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "JL",
           "ownerKind": "opp"
-        }
+        },
+        "sourceLabel": "vlr.gg",
+        "mapPool": [
+          "Abyss",
+          "Ascent",
+          "Haven",
+          "Lotus",
+          "Split",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-10-22",
@@ -383,7 +440,17 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "SGE",
           "ownerKind": "team"
-        }
+        },
+        "sourceLabel": "vlr.gg",
+        "mapPool": [
+          "Abyss",
+          "Ascent",
+          "Haven",
+          "Lotus",
+          "Split",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-10-21",
@@ -437,7 +504,17 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "SGE",
           "ownerKind": "team"
-        }
+        },
+        "sourceLabel": "vlr.gg",
+        "mapPool": [
+          "Abyss",
+          "Ascent",
+          "Haven",
+          "Lotus",
+          "Split",
+          "Summit",
+          "Sunset"
+        ]
       }
     ]
   },
@@ -451,8 +528,8 @@ const vetoHistoryData = {
         "opponent": "Joblife",
         "opponentAbbr": "JL",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_5ioHBKv7xU_0003",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/795585/joblife-vs-mir-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r5-2-2",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Swiss Stage",
         "decider": "Lotus",
         "deciderScore": "",
@@ -499,15 +576,24 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "MIR",
           "ownerKind": "team"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-28",
         "opponent": "Pixel Lumina",
         "opponentAbbr": "PXL",
         "score": "2 - 1",
-        "source": "https://liquipedia.net/valorant/Match:ID_rBoOS0SoAe_0003",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/795391/mir-vs-pixel-lumina-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r4-1-2",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Low (1-2)",
         "format": "Bo3",
         "mapPool": [
@@ -579,8 +665,8 @@ const vetoHistoryData = {
         "opponent": "F9 EICAR",
         "opponentAbbr": "F9",
         "score": "1 - 2",
-        "source": "https://liquipedia.net/valorant/Match:ID_RmxcsCgYth_0002",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794999/mir-vs-f9-eicar-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r3-1-1",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Mid (1-1)",
         "format": "Bo3",
         "mapPool": [
@@ -652,8 +738,8 @@ const vetoHistoryData = {
         "opponent": "Mandatory",
         "opponentAbbr": "MDR",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_RS8cj2quBQ_0004",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794461/mandatory-vs-mir-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r2-0-1",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Low (0-1)",
         "format": "Bo3",
         "mapPool": [
@@ -724,8 +810,8 @@ const vetoHistoryData = {
         "opponent": "La Masia",
         "opponentAbbr": "MSA",
         "score": "1 - 2",
-        "source": "https://liquipedia.net/valorant/Match:ID_vxROdQ0rom_0007",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794022/mir-vs-la-masia-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r1-0-0",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Round 1 (0-0)",
         "format": "Bo3",
         "mapPool": [
@@ -797,8 +883,8 @@ const vetoHistoryData = {
         "opponent": "Questionmarks",
         "opponentAbbr": "QM",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_bzLJgYAIzo_0004",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/777087/questionmarks-vs-mir-spike-series-2026-convergence-emea-ibit-r5",
+        "sourceLabel": "vlr.gg",
         "event": "Spike Series: IBIT - Playday 5",
         "format": "Bo3",
         "mapPool": [
@@ -869,8 +955,8 @@ const vetoHistoryData = {
         "opponent": "Locked Esports",
         "opponentAbbr": "LCK",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_siv5JEQRsr_0004",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/777079/mir-vs-locked-esports-spike-series-2026-convergence-emea-ibit-r4",
+        "sourceLabel": "vlr.gg",
         "event": "Spike Series: IBIT - Playday 4",
         "format": "Bo3",
         "mapPool": [
@@ -941,8 +1027,8 @@ const vetoHistoryData = {
         "opponent": "IVPITER",
         "opponentAbbr": "IPT",
         "score": "1 - 2",
-        "source": "https://liquipedia.net/valorant/Match:ID_ZehziAPTrL_0003",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/777070/mir-vs-ivpiter-spike-series-2026-convergence-emea-ibit-r3",
+        "sourceLabel": "vlr.gg",
         "event": "Spike Series: IBIT - Playday 3",
         "format": "Bo3",
         "mapPool": [
@@ -1014,8 +1100,8 @@ const vetoHistoryData = {
         "opponent": "Team George",
         "opponentAbbr": "TGG",
         "score": "2 - 1",
-        "source": "https://liquipedia.net/valorant/Match:ID_JQUJBzVpDz_0002",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/777060/mir-vs-team-george-spike-series-2026-convergence-emea-ibit-r2",
+        "sourceLabel": "vlr.gg",
         "event": "Spike Series: IBIT - Playday 2",
         "format": "Bo3",
         "mapPool": [
@@ -1087,8 +1173,8 @@ const vetoHistoryData = {
         "opponent": "THE ONE",
         "opponentAbbr": "ONE",
         "score": "2 - 1",
-        "source": "https://liquipedia.net/valorant/Match:ID_wK4tZQ4u2k_0001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/777051/the-one-vs-mir-spike-series-2026-convergence-emea-ibit-r1",
+        "sourceLabel": "vlr.gg",
         "event": "Spike Series: IBIT - Playday 1",
         "format": "Bo3",
         "mapPool": [
@@ -1215,7 +1301,16 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "MIR",
           "ownerKind": "opp"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-28",
@@ -1270,7 +1365,16 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "BAR",
           "ownerKind": "opp"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-10-22",
@@ -1324,7 +1428,17 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "JL",
           "ownerKind": "team"
-        }
+        },
+        "sourceLabel": "vlr.gg",
+        "mapPool": [
+          "Abyss",
+          "Ascent",
+          "Haven",
+          "Lotus",
+          "Split",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-10-22",
@@ -1378,7 +1492,17 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "JL",
           "ownerKind": "team"
-        }
+        },
+        "sourceLabel": "vlr.gg",
+        "mapPool": [
+          "Abyss",
+          "Ascent",
+          "Haven",
+          "Lotus",
+          "Split",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-10-21",
@@ -1432,7 +1556,17 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "JL",
           "ownerKind": "team"
-        }
+        },
+        "sourceLabel": "vlr.gg",
+        "mapPool": [
+          "Abyss",
+          "Ascent",
+          "Haven",
+          "Lotus",
+          "Split",
+          "Summit",
+          "Sunset"
+        ]
       }
     ]
   },
@@ -1493,7 +1627,17 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "CGN",
           "ownerKind": "opp"
-        }
+        },
+        "sourceLabel": "vlr.gg",
+        "mapPool": [
+          "Abyss",
+          "Ascent",
+          "Haven",
+          "Lotus",
+          "Split",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-10-22",
@@ -1547,7 +1691,17 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "BLZ",
           "ownerKind": "opp"
-        }
+        },
+        "sourceLabel": "vlr.gg",
+        "mapPool": [
+          "Abyss",
+          "Ascent",
+          "Haven",
+          "Lotus",
+          "Split",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-10-22",
@@ -1601,7 +1755,17 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "EF",
           "ownerKind": "opp"
-        }
+        },
+        "sourceLabel": "vlr.gg",
+        "mapPool": [
+          "Abyss",
+          "Ascent",
+          "Haven",
+          "Lotus",
+          "Split",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-10-21",
@@ -1655,7 +1819,17 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "GRG",
           "ownerKind": "opp"
-        }
+        },
+        "sourceLabel": "vlr.gg",
+        "mapPool": [
+          "Abyss",
+          "Ascent",
+          "Haven",
+          "Lotus",
+          "Split",
+          "Summit",
+          "Sunset"
+        ]
       }
     ]
   },
@@ -1669,8 +1843,8 @@ const vetoHistoryData = {
         "opponent": "Joblife",
         "opponentAbbr": "JL",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_rPCOPcqvGt_0003",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/795389/bar-a-esports-vs-joblife-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r4-2-1",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Swiss Stage",
         "decider": "Summit",
         "deciderScore": "",
@@ -1717,15 +1891,24 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "BAR",
           "ownerKind": "team"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-27",
         "opponent": "La Masia",
         "opponentAbbr": "MSA",
         "score": "2 - 1",
-        "source": "https://liquipedia.net/valorant/Match:ID_RmxcsCgYth_0003",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794996/bar-a-esports-vs-la-masia-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r3-1-1",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Mid (1-1)",
         "format": "Bo3",
         "mapPool": [
@@ -1797,8 +1980,8 @@ const vetoHistoryData = {
         "opponent": "Natus Vincere Junior",
         "opponentAbbr": "NAVI.J",
         "score": "1 - 2",
-        "source": "https://liquipedia.net/valorant/Match:ID_SfWcgeE2Hf_0002",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794455/natus-vincere-junior-vs-bar-a-esports-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r2-1-0",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - High (1-0)",
         "format": "Bo3",
         "mapPool": [
@@ -1870,8 +2053,8 @@ const vetoHistoryData = {
         "opponent": "Mandatory",
         "opponentAbbr": "MDR",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_vxROdQ0rom_0003",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794018/mandatory-vs-bar-a-esports-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r1-0-0",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Round 1 (0-0)",
         "format": "Bo3",
         "mapPool": [
@@ -1942,8 +2125,8 @@ const vetoHistoryData = {
         "opponent": "CGN Esports",
         "opponentAbbr": "CGN",
         "score": "0 - 2",
-        "source": "https://liquipedia.net/valorant/Match:ID_Tsv3qlOiGR_R06-M001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/790757/bar-a-esports-vs-cgn-esports-vct-2027-emea-kickoff-europe-qualifier-qualifier-2-gf",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - OQ #2",
         "format": "Bo3",
         "mapPool": [
@@ -2014,8 +2197,8 @@ const vetoHistoryData = {
         "opponent": "WIP Esports",
         "opponentAbbr": "WIP",
         "score": "2 - 1",
-        "source": "https://liquipedia.net/valorant/Match:ID_Tsv3qlOiGR_R05-M001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/790755/bar-a-esports-vs-wip-esports-vct-2027-emea-kickoff-europe-qualifier-qualifier-2-sf",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - OQ #2",
         "format": "Bo3",
         "mapPool": [
@@ -2087,8 +2270,8 @@ const vetoHistoryData = {
         "opponent": "HONK (European team)",
         "opponentAbbr": "HONK",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_Tsv3qlOiGR_R04-M001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/789174/bar-a-esports-vs-honk-vct-2027-emea-kickoff-europe-qualifier-qualifier-2-ro8",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - OQ #2",
         "format": "Bo3",
         "mapPool": [
@@ -2159,8 +2342,8 @@ const vetoHistoryData = {
         "opponent": "Bacon and eggs",
         "opponentAbbr": "BAE",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_Tsv3qlOiGR_R03-M001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/789166/bar-a-esports-vs-bacon-and-eggs-vct-2027-emea-kickoff-europe-qualifier-qualifier-2-ro16",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - OQ #2",
         "format": "Bo3",
         "mapPool": [
@@ -2231,8 +2414,8 @@ const vetoHistoryData = {
         "opponent": "Frankfurt Bahnhofsviertel",
         "opponentAbbr": "FBV",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_Tsv3qlOiGR_R02-M001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/789150/bar-a-esports-vs-frankfurt-bahnhofsviertel-vct-2027-emea-kickoff-europe-qualifier-qualifier-2-ro32",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - OQ #2",
         "format": "Bo3",
         "mapPool": [
@@ -2303,8 +2486,8 @@ const vetoHistoryData = {
         "opponent": "Szach Mat",
         "opponentAbbr": "SM",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_Tsv3qlOiGR_R01-M001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/789118/szach-mat-vs-bar-a-esports-vct-2027-emea-kickoff-europe-qualifier-qualifier-2-ro64",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - OQ #2",
         "format": "Bo3",
         "mapPool": [
@@ -2430,15 +2613,24 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "F9",
           "ownerKind": "team"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-27",
         "opponent": "MIR",
         "opponentAbbr": "MIR",
         "score": "2 - 1",
-        "source": "https://liquipedia.net/valorant/Match:ID_RmxcsCgYth_0002",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794999/mir-vs-f9-eicar-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r3-1-1",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Mid (1-1)",
         "format": "Bo3",
         "mapPool": [
@@ -2510,8 +2702,8 @@ const vetoHistoryData = {
         "opponent": "Pixel Lumina",
         "opponentAbbr": "PXL",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_RS8cj2quBQ_0002",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794459/pixel-lumina-vs-f9-eicar-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r2-0-1",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Low (0-1)",
         "format": "Bo3",
         "mapPool": [
@@ -2582,8 +2774,8 @@ const vetoHistoryData = {
         "opponent": "Eintracht Frankfurt",
         "opponentAbbr": "SGE",
         "score": "1 - 2",
-        "source": "https://liquipedia.net/valorant/Match:ID_vxROdQ0rom_0005",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794020/eintracht-frankfurt-vs-f9-eicar-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r1-0-0",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Round 1 (0-0)",
         "format": "Bo3",
         "mapPool": [
@@ -2655,8 +2847,8 @@ const vetoHistoryData = {
         "opponent": "Aurora Gaming",
         "opponentAbbr": "AURR",
         "score": "1 - 2",
-        "source": "https://liquipedia.net/valorant/Match:ID_Tsv3qlOzUP_R06-M001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/786472/f9-eicar-vs-aurora-gaming-vct-2027-emea-kickoff-europe-qualifier-qualifier-1-gf",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - OQ #1",
         "format": "Bo3",
         "mapPool": [
@@ -2728,8 +2920,8 @@ const vetoHistoryData = {
         "opponent": "XXxMasterProMegaTeamxXx",
         "opponentAbbr": "MPMT",
         "score": "2 - 1",
-        "source": "https://liquipedia.net/valorant/Match:ID_Tsv3qlOzUP_R05-M001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/786470/xxxmasterpromegateamxxx-vs-f9-eicar-vct-2027-emea-kickoff-europe-qualifier-qualifier-1-sf",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - OQ #1",
         "format": "Bo3",
         "mapPool": [
@@ -2801,8 +2993,8 @@ const vetoHistoryData = {
         "opponent": "Barça eSports",
         "opponentAbbr": "FCB",
         "score": "2 - 1",
-        "source": "https://liquipedia.net/valorant/Match:ID_Tsv3qlOzUP_R04-M002",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/784803/bar-a-esports-vs-f9-eicar-vct-2027-emea-kickoff-europe-qualifier-qualifier-1-ro8",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - OQ #1",
         "format": "Bo3",
         "mapPool": [
@@ -2874,8 +3066,8 @@ const vetoHistoryData = {
         "opponent": "Bacon and eggs",
         "opponentAbbr": "BAE",
         "score": "2 - 1",
-        "source": "https://liquipedia.net/valorant/Match:ID_Tsv3qlOzUP_R03-M004",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/784797/bacon-and-eggs-vs-f9-eicar-vct-2027-emea-kickoff-europe-qualifier-qualifier-1-ro16",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - OQ #1",
         "format": "Bo3",
         "mapPool": [
@@ -2947,8 +3139,8 @@ const vetoHistoryData = {
         "opponent": "Privateer Gaming",
         "opponentAbbr": "PRG",
         "score": "2 - 1",
-        "source": "https://liquipedia.net/valorant/Match:ID_Tsv3qlOzUP_R02-M008",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/784785/privateer-gaming-vs-f9-eicar-vct-2027-emea-kickoff-europe-qualifier-qualifier-1-ro32",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - OQ #1",
         "format": "Bo3",
         "mapPool": [
@@ -3020,8 +3212,8 @@ const vetoHistoryData = {
         "opponent": "Glacial Guardians",
         "opponentAbbr": "GG",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_Tsv3qlOzUP_R01-M016",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/784761/f9-eicar-vs-glacial-guardians-vct-2027-emea-kickoff-europe-qualifier-qualifier-1-ro64",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - OQ #1",
         "format": "Bo3",
         "mapPool": [
@@ -3147,7 +3339,16 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "F9",
           "ownerKind": "team"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-27",
@@ -3864,7 +4065,16 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "UCAM",
           "ownerKind": "opp"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       }
     ]
   },
@@ -3932,7 +4142,16 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "PXL",
           "ownerKind": "team"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       }
     ]
   },
@@ -3946,8 +4165,8 @@ const vetoHistoryData = {
         "opponent": "Enterprise Esports",
         "opponentAbbr": "EP",
         "score": "0 - 2",
-        "source": "",
-        "sourceLabel": "screenshot",
+        "source": "https://www.vlr.gg/794021/enterprise-esports-vs-xxxmasterpromegateamxxx-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r1-0-0",
+        "sourceLabel": "vlr.gg",
         "event": "",
         "decider": "Summit",
         "deciderScore": "",
@@ -3994,15 +4213,24 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "EP",
           "ownerKind": "opp"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-10",
         "opponent": "F9 EICAR",
         "opponentAbbr": "F9",
         "score": "1 - 2",
-        "source": "",
-        "sourceLabel": "screenshot",
+        "source": "https://www.vlr.gg/786470/xxxmasterpromegateamxxx-vs-f9-eicar-vct-2027-emea-kickoff-europe-qualifier-qualifier-1-sf",
+        "sourceLabel": "vlr.gg",
         "event": "",
         "decider": "Lotus",
         "deciderScore": "5:13",
@@ -4049,7 +4277,16 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "F9",
           "ownerKind": "opp"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-08",
@@ -4103,15 +4340,25 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "CMN",
           "ownerKind": "opp"
-        }
+        },
+        "sourceLabel": "vlr.gg",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-07",
         "opponent": "Team George",
         "opponentAbbr": "TG",
         "score": "2 - 0",
-        "source": "",
-        "sourceLabel": "screenshot",
+        "source": "https://www.vlr.gg/784802/xxxmasterpromegateamxxx-vs-team-george-vct-2027-emea-kickoff-europe-qualifier-qualifier-1-ro8",
+        "sourceLabel": "vlr.gg",
         "event": "",
         "decider": "Sunset",
         "deciderScore": "",
@@ -4158,15 +4405,24 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "MPMT",
           "ownerKind": "team"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-07",
         "opponent": "FRG",
         "opponentAbbr": "FRG",
         "score": "2 - 1",
-        "source": "",
-        "sourceLabel": "screenshot",
+        "source": "https://www.vlr.gg/784794/frg-vs-xxxmasterpromegateamxxx-vct-2027-emea-kickoff-europe-qualifier-qualifier-1-ro16",
+        "sourceLabel": "vlr.gg",
         "event": "",
         "decider": "Haven",
         "deciderScore": "13:9",
@@ -4213,15 +4469,24 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "MPMT",
           "ownerKind": "team"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-06",
         "opponent": "CGN Esports",
         "opponentAbbr": "CGN",
         "score": "2 - 1",
-        "source": "",
-        "sourceLabel": "screenshot",
+        "source": "https://www.vlr.gg/784779/xxxmasterpromegateamxxx-vs-cgn-esports-vct-2027-emea-kickoff-europe-qualifier-qualifier-1-ro3",
+        "sourceLabel": "vlr.gg",
         "event": "",
         "decider": "Haven",
         "deciderScore": "13:4",
@@ -4268,15 +4533,24 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "MPMT",
           "ownerKind": "team"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-06",
         "opponent": "VentuCorp eSports",
         "opponentAbbr": "VC",
         "score": "2 - 0",
-        "source": "",
-        "sourceLabel": "screenshot",
+        "source": "https://www.vlr.gg/784748/ventucorp-esports-vs-xxxmasterpromegateamxxx-vct-2027-emea-kickoff-europe-qualifier-qualifier",
+        "sourceLabel": "vlr.gg",
         "event": "",
         "decider": "Haven",
         "deciderScore": "",
@@ -4323,7 +4597,16 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "VC",
           "ownerKind": "opp"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-10-30",
@@ -4377,7 +4660,17 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "MPMT",
           "ownerKind": "team"
-        }
+        },
+        "sourceLabel": "vlr.gg",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       }
     ]
   },
@@ -4391,8 +4684,8 @@ const vetoHistoryData = {
         "opponent": "F9 EICAR",
         "opponentAbbr": "F9",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_rPCOPcqvGt_0001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/795388/cgn-esports-vs-f9-eicar-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r4-2-1",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Swiss Stage",
         "decider": "Lotus",
         "deciderScore": "",
@@ -4439,15 +4732,24 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "F9",
           "ownerKind": "opp"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-27",
         "opponent": "Enterprise Esports",
         "opponentAbbr": "EP",
         "score": "2 - 1",
-        "source": "https://liquipedia.net/valorant/Match:ID_RmxcsCgYth_0001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794998/enterprise-esports-vs-cgn-esports-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r3-1-1",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Mid (1-1)",
         "format": "Bo3",
         "mapPool": [
@@ -4519,8 +4821,8 @@ const vetoHistoryData = {
         "opponent": "XXxMasterProMegaTeamxXx",
         "opponentAbbr": "MPMT",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_RS8cj2quBQ_0001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794458/cgn-esports-vs-xxxmasterpromegateamxxx-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r2-0-1",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Low (0-1)",
         "format": "Bo3",
         "mapPool": [
@@ -4591,8 +4893,8 @@ const vetoHistoryData = {
         "opponent": "UCAM Esports Club",
         "opponentAbbr": "UCAM",
         "score": "1 - 2",
-        "source": "https://liquipedia.net/valorant/Match:ID_vxROdQ0rom_0001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794016/ucam-esports-club-vs-cgn-esports-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r1-0-0",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Round 1 (0-0)",
         "format": "Bo3",
         "mapPool": [
@@ -4719,7 +5021,16 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "MDR",
           "ownerKind": "opp"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-25",
@@ -4774,7 +5085,16 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "MSA",
           "ownerKind": "team"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       }
     ]
   },
@@ -4836,7 +5156,16 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "GX",
           "ownerKind": "team"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       }
     ]
   },
@@ -4850,8 +5179,8 @@ const vetoHistoryData = {
         "opponent": "WIP Esports",
         "opponentAbbr": "WIP",
         "score": "2 - 1",
-        "source": "https://liquipedia.net/valorant/Match:ID_rPCOPcqvGt_0002",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/795390/ucam-esports-club-vs-wip-esports-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r4-2-1",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Swiss Stage",
         "decider": "Sunset",
         "deciderScore": "13:10",
@@ -4898,15 +5227,24 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "UCAM",
           "ownerKind": "team"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-27",
         "opponent": "Eintracht Frankfurt",
         "opponentAbbr": "SGE",
         "score": "0 - 2",
-        "source": "https://liquipedia.net/valorant/Match:ID_DoAjFfS0vM_0001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/795003/eintracht-frankfurt-vs-ucam-esports-club-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r3-2-0",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Swiss Stage",
         "decider": "Bind",
         "deciderScore": "",
@@ -4953,15 +5291,24 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "SGE",
           "ownerKind": "opp"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-26",
         "opponent": "Enterprise Esports",
         "opponentAbbr": "EP",
         "score": "2 - 1",
-        "source": "https://liquipedia.net/valorant/Match:ID_SfWcgeE2Hf_0001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794454/enterprise-esports-vs-ucam-esports-club-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r2-1-0",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Swiss Stage",
         "decider": "Corrode",
         "deciderScore": "13:10",
@@ -5008,15 +5355,24 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "UCAM",
           "ownerKind": "team"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-25",
         "opponent": "CGN Esports",
         "opponentAbbr": "CGN",
         "score": "2 - 1",
-        "source": "https://liquipedia.net/valorant/Match:ID_vxROdQ0rom_0001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794016/ucam-esports-club-vs-cgn-esports-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r1-0-0",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Swiss Stage",
         "decider": "Bind",
         "deciderScore": "13:6",
@@ -5063,7 +5419,16 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "CGN",
           "ownerKind": "opp"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       }
     ]
   },
@@ -5124,15 +5489,25 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "MDR",
           "ownerKind": "team"
-        }
+        },
+        "sourceLabel": "vlr.gg",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-28",
         "opponent": "La Masia",
         "opponentAbbr": "MSA",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_rBoOS0SoAe_0002",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/795393/mandatory-vs-la-masia-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r4-1-2",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Swiss Stage",
         "decider": "Bind",
         "deciderScore": "",
@@ -5179,7 +5554,16 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "MDR",
           "ownerKind": "team"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-27",
@@ -5233,15 +5617,25 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "AURA",
           "ownerKind": "opp"
-        }
+        },
+        "sourceLabel": "vlr.gg",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-26",
         "opponent": "MIR",
         "opponentAbbr": "MIR",
         "score": "0 - 2",
-        "source": "https://liquipedia.net/valorant/Match:ID_RS8cj2quBQ_0004",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794461/mandatory-vs-mir-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r2-0-1",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Swiss Stage",
         "decider": "Abyss",
         "deciderScore": "",
@@ -5288,15 +5682,24 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "MIR",
           "ownerKind": "opp"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       },
       {
         "date": "2026-11-25",
         "opponent": "Barça eSports",
         "opponentAbbr": "BAR",
         "score": "0 - 2",
-        "source": "https://liquipedia.net/valorant/Match:ID_vxROdQ0rom_0003",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794018/mandatory-vs-bar-a-esports-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r1-0-0",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Swiss Stage",
         "decider": "Sunset",
         "deciderScore": "",
@@ -5343,7 +5746,16 @@ const vetoHistoryData = {
           "type": "ban",
           "ownerLabel": "BAR",
           "ownerKind": "opp"
-        }
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
       }
     ]
   },
@@ -5357,8 +5769,8 @@ const vetoHistoryData = {
         "opponent": "UCAM Esports Club",
         "opponentAbbr": "UCAM",
         "score": "1 - 2",
-        "source": "https://liquipedia.net/valorant/Match:ID_SfWcgeE2Hf_0001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794454/enterprise-esports-vs-ucam-esports-club-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r2-1-0",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - High (1-0)",
         "format": "Bo3",
         "mapPool": [
@@ -5430,8 +5842,8 @@ const vetoHistoryData = {
         "opponent": "XXxMasterProMegaTeamxXx",
         "opponentAbbr": "MPMT",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_vxROdQ0rom_0006",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/794021/enterprise-esports-vs-xxxmasterpromegateamxxx-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r1-0-0",
+        "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Round 1 (0-0)",
         "format": "Bo3",
         "mapPool": [
@@ -9460,8 +9872,8 @@ const vetoHistoryData = {
         "opponent": "Mandatory",
         "opponentAbbr": "MDR",
         "score": "1 - 2",
-        "source": "https://liquipedia.net/valorant/Match:ID_Z24uvkwxdL_0005",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/710286/mandatory-vs-ucam-esports-club-challengers-2026-emea-last-chance-qualifier-decider-c",
+        "sourceLabel": "vlr.gg",
         "event": "VCL EMEA: LCQ - Group C",
         "format": "Bo3",
         "mapPool": [
@@ -9533,8 +9945,8 @@ const vetoHistoryData = {
         "opponent": "La Masia",
         "opponentAbbr": "MSA",
         "score": "2 - 1",
-        "source": "https://liquipedia.net/valorant/Match:ID_Z24uvkwxdL_0004",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/710285/la-masia-vs-ucam-esports-club-challengers-2026-emea-last-chance-qualifier-elim-c",
+        "sourceLabel": "vlr.gg",
         "event": "VCL EMEA: LCQ - Group C",
         "format": "Bo3",
         "mapPool": [
@@ -9606,8 +10018,8 @@ const vetoHistoryData = {
         "opponent": "Eintracht Frankfurt",
         "opponentAbbr": "SGE",
         "score": "1 - 2",
-        "source": "https://liquipedia.net/valorant/Match:ID_Z24uvkwxdL_0002",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/710283/ucam-esports-club-vs-eintracht-frankfurt-challengers-2026-emea-last-chance-qualifier-opening-c",
+        "sourceLabel": "vlr.gg",
         "event": "VCL EMEA: LCQ - Group C",
         "format": "Bo3",
         "mapPool": [
@@ -9679,8 +10091,8 @@ const vetoHistoryData = {
         "opponent": "FOKUS",
         "opponentAbbr": "FKS",
         "score": "1 - 2",
-        "source": "https://liquipedia.net/valorant/Match:ID_w8DIytk9gz_0005",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/688446/ucam-esports-club-vs-fokus-challengers-2026-emea-stage-3-decider-c",
+        "sourceLabel": "vlr.gg",
         "event": "VCL EMEA: Stage 3 - Group C",
         "format": "Bo3",
         "mapPool": [
@@ -9752,8 +10164,8 @@ const vetoHistoryData = {
         "opponent": "MIR",
         "opponentAbbr": "MIR",
         "score": "1 - 2",
-        "source": "https://liquipedia.net/valorant/Match:ID_w8DIytk9gz_0003",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/688444/ucam-esports-club-vs-mir-challengers-2026-emea-stage-3-winners-c",
+        "sourceLabel": "vlr.gg",
         "event": "VCL EMEA: Stage 3 - Group C",
         "format": "Bo3",
         "mapPool": [
@@ -9825,8 +10237,8 @@ const vetoHistoryData = {
         "opponent": "Pixel Lumina",
         "opponentAbbr": "PXL",
         "score": "2 - 1",
-        "source": "https://liquipedia.net/valorant/Match:ID_w8DIytk9gz_0001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/688442/ucam-esports-club-vs-pixel-lumina-challengers-2026-emea-stage-3-opening-c",
+        "sourceLabel": "vlr.gg",
         "event": "VCL EMEA: Stage 3 - Group C",
         "format": "Bo3",
         "mapPool": [
@@ -9898,8 +10310,8 @@ const vetoHistoryData = {
         "opponent": "REBORN",
         "opponentAbbr": "RBN",
         "score": "0 - 3",
-        "source": "https://liquipedia.net/valorant/Match:ID_QZE85cYL97_R02-M002",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/683770/ucam-esports-club-vs-reborn-challengers-2026-emea-stage-2-lbf",
+        "sourceLabel": "vlr.gg",
         "event": "VCL EMEA: Stage 2 - Playoffs",
         "format": "Bo5",
         "mapPool": [
@@ -9977,8 +10389,8 @@ const vetoHistoryData = {
         "opponent": "Natus Vincere Junior",
         "opponentAbbr": "NAVI.J",
         "score": "0 - 2",
-        "source": "https://liquipedia.net/valorant/Match:ID_QZE85cYL97_R02-M001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/683767/natus-vincere-junior-vs-ucam-esports-club-challengers-2026-emea-stage-2-ubf",
+        "sourceLabel": "vlr.gg",
         "event": "VCL EMEA: Stage 2 - Playoffs",
         "format": "Bo3",
         "mapPool": [
@@ -10049,8 +10461,8 @@ const vetoHistoryData = {
         "opponent": "Joblife",
         "opponentAbbr": "JL",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_QZE85cYL97_R01-M002",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/683766/joblife-vs-ucam-esports-club-challengers-2026-emea-stage-2-ubsf",
+        "sourceLabel": "vlr.gg",
         "event": "VCL EMEA: Stage 2 - Playoffs",
         "format": "Bo3",
         "mapPool": [
@@ -10121,8 +10533,8 @@ const vetoHistoryData = {
         "opponent": "WIP Esports",
         "opponentAbbr": "WIP",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_3ApttBHROr_0005",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/680284/ucam-esports-club-vs-wip-esports-challengers-2026-emea-stage-2-c",
+        "sourceLabel": "vlr.gg",
         "event": "VCL EMEA: Stage 2 - Group C",
         "format": "Bo3",
         "mapPool": [
@@ -10193,8 +10605,8 @@ const vetoHistoryData = {
         "opponent": "MIR",
         "opponentAbbr": "MIR",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_3ApttBHROr_0003",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/680282/ucam-esports-club-vs-mir-challengers-2026-emea-stage-2-c",
+        "sourceLabel": "vlr.gg",
         "event": "VCL EMEA: Stage 2 - Group C",
         "format": "Bo3",
         "mapPool": [
@@ -10265,8 +10677,8 @@ const vetoHistoryData = {
         "opponent": "AlQadsiah Esports",
         "opponentAbbr": "QAD",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_3ApttBHROr_0001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/680280/ucam-esports-club-vs-alqadsiah-esports-challengers-2026-emea-stage-2-c",
+        "sourceLabel": "vlr.gg",
         "event": "VCL EMEA: Stage 2 - Group C",
         "format": "Bo3",
         "mapPool": [
@@ -10337,8 +10749,8 @@ const vetoHistoryData = {
         "opponent": "Barça eSports",
         "opponentAbbr": "BAR",
         "score": "3 - 1",
-        "source": "https://liquipedia.net/valorant/Match:ID_60rzdJJTdK_R06-M001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/663057/ucam-esports-club-vs-bar-a-esports-challengers-2026-spain-rising-stage-3-phase-2-gf",
+        "sourceLabel": "vlr.gg",
         "event": "VCL Spain: Stage 3.2",
         "format": "Bo5",
         "mapPool": [
@@ -10417,8 +10829,8 @@ const vetoHistoryData = {
         "opponent": "Otakar Esports",
         "opponentAbbr": "OTK",
         "score": "2 - 0",
-        "source": "https://liquipedia.net/valorant/Match:ID_60rzdJJTdK_R05-M001",
-        "sourceLabel": "liquipedia",
+        "source": "https://www.vlr.gg/663055/otakar-esports-vs-ucam-esports-club-challengers-2026-spain-rising-stage-3-phase-2-ubf",
+        "sourceLabel": "vlr.gg",
         "event": "VCL Spain: Stage 3.2",
         "format": "Bo3",
         "mapPool": [
