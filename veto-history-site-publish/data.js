@@ -524,6 +524,70 @@ const vetoHistoryData = {
     "subtitle": "VCT 2027 Kickoff Swiss Stage + Spike Series: IBIT — official vetoes (Liquipedia)",
     "rows": [
       {
+        "date": "2026-12-01",
+        "opponent": "Oxygen Gaming",
+        "opponentAbbr": "O2G",
+        "score": "2 - 0",
+        "source": "https://www.vlr.gg/755383/mir-vs-oxygen-gaming-spike-series-2026-convergence-emea-ibit-ubqf",
+        "sourceLabel": "vlr.gg",
+        "event": "Spike Series: IBIT - Playoffs (Upper Quarterfinals)",
+        "decider": "Haven",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "O2G",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "13:1",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Summit",
+          "type": "pick",
+          "ownerLabel": "O2G",
+          "ownerKind": "opp",
+          "score": "13:1",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "O2G",
+          "ownerKind": "opp"
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
+      },
+      {
         "date": "2026-11-29",
         "opponent": "Joblife",
         "opponentAbbr": "JL",
@@ -1248,6 +1312,70 @@ const vetoHistoryData = {
     "ownerLabel": "MIR",
     "subtitle": "VCT 2027 Kickoff Swiss Stage + Spike Series: IBIT — official vetoes (Liquipedia)",
     "rows": [
+      {
+        "date": "2026-12-01",
+        "opponent": "Oxygen Gaming",
+        "opponentAbbr": "O2G",
+        "score": "2 - 0",
+        "source": "https://www.vlr.gg/755383/mir-vs-oxygen-gaming-spike-series-2026-convergence-emea-ibit-ubqf",
+        "sourceLabel": "vlr.gg",
+        "event": "Spike Series: IBIT - Playoffs (Upper Quarterfinals)",
+        "decider": "Haven",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "O2G",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "13:1",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Summit",
+          "type": "pick",
+          "ownerLabel": "O2G",
+          "ownerKind": "opp",
+          "score": "13:1",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "O2G",
+          "ownerKind": "opp"
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
+      },
       {
         "date": "2026-11-29",
         "opponent": "Joblife",

@@ -25,6 +25,10 @@
      "decider": "Sunset", "scores": {"Corrode": "7:13", "Lotus": "6:13"}}
   ],
   "mir": [
+    {"date": "2026-12-01", "opponent": "Oxygen Gaming", "opponentAbbr": "O2G", "score": "2 - 0",
+     "source": "https://liquipedia.net/valorant/Match:ID_HYM9WhEHZL_R01-M003", "sourceLabel": "liquipedia", "event": "Spike Series: IBIT - Playoffs (Upper Quarterfinals)",
+     "steps": [["team", "ban", "Bind"], ["opp", "ban", "Sunset"], ["team", "pick", "Lotus"], ["opp", "pick", "Summit"], ["team", "ban", "Corrode"], ["opp", "ban", "Abyss"]],
+     "decider": "Haven", "scores": {"Lotus": "13:1", "Summit": "13:1"}},
     {"date": "2026-11-29", "opponent": "Joblife", "opponentAbbr": "JL", "score": "2 - 0",
      "source": "https://liquipedia.net/valorant/Match:ID_5ioHBKv7xU_0003", "sourceLabel": "liquipedia", "event": "VCT EMEA: Kickoff EU - Swiss Stage",
      "steps": [["opp", "ban", "Bind"], ["team", "ban", "Summit"], ["opp", "pick", "Corrode"], ["team", "pick", "Sunset"], ["opp", "ban", "Abyss"], ["team", "ban", "Haven"]],

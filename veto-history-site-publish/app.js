@@ -221,9 +221,9 @@ const TEAM_MAP_CONTROL_DATA = Object.fromEntries(
   Object.entries(TEAMS_CONFIG).map(([key, cfg]) => [key, cfg.mapControl])
 );
 const allDefensiveRetake = {};
-const RETAKE_DATA_VERSION = "202612011044";
-const AGENTS_DATA_VERSION = "202612011044";
-const ECONOMY_DATA_VERSION = "202612011044";
+const RETAKE_DATA_VERSION = "202612011640";
+const AGENTS_DATA_VERSION = "202612011640";
+const ECONOMY_DATA_VERSION = "202612011640";
 const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =>
   ["ct", "t"].flatMap(side =>
     cfg.retakeMaps.map(map => ({
@@ -234,7 +234,7 @@ const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =
     }))
   )
 );
-  const MAP_IMAGE_VERSION = "202612011044";
+  const MAP_IMAGE_VERSION = "202612011640";
   const MAP_IMAGE_ASPECTS = {
     Abyss: 1,
     Summit: 1,
