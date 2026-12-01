@@ -2,10 +2,14 @@
 
 Noted items, newest first.
 
-## Open (2026-11-30)
-- **R5 vetoes (11-29) for MDR–EP and MIR–JL** come from VLR. Switch to Liquipedia once they're posted there (add to `scripts/live/manual_vetoes.json`).
+## Open (2026-12-01)
+- **R5 veto (11-29) MDR–EP** still comes from VLR. Liquipedia has it now (`Match:ID_5ioHBKv7xU_0001`, cached): add it to `scripts/live/manual_vetoes.json` under `mandatory`, with scores from `data/registry/vlr/mdr.json`. (MIR–JL is done.)
+- **MIR IBIT 11-01 vs IVPITER** (Lotus/Haven/Sunset) is not in MIR's data. It can be fetched the same way as Summit: Riot match ids from `data/staging/mir_vetoes_2026.json` (`veto.mapIds`). Vincent only asked for Summit, so not added.
 
 ## ✅ Done 2026-11-29 / 2026-12-01
+- **Victims toggle** for VictimLoc teams (sample card, between Enemy ECO and Agent Icons): hides/shows the team's own death positions (commit `d814917`).
+- **Indra** shown under his current name instead of "xserten" (commit `39dc9d1`).
+- **MIR Veto view** from Liquipedia: Kickoff Swiss Stage + Spike Series: IBIT; every row links to its VLR match page and shows the map pool (commits `a4cd640`, `a6abf53`).
 - **MIR (VictimLoc)** live (2026-12-01), rebuilt with MIR's Summit games.
 - **MIR Summit** (Spike Series IBIT 10-23 vs THE ONE, 10-27 vs Team George) in Map-Info: fetched by Riot match id from Liquipedia (commit `9b62713`).
 - **Veto Simulator**: button by "Veto History", 7 slots (ban/ban, pick/pick, ban/ban, decider), first-ban switch, Reset (commit `4f3cd3f`).
