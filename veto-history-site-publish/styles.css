@@ -1616,6 +1616,12 @@ polyline.pp-round-sel {
   color: #92400e;
 }
 
+.sample-victim-btn.active {
+  background: #ede9fe;
+  border-color: #a78bfa;
+  color: #5b21b6;
+}
+
 .sample-eco-enemy-btn.active {
   background: #fee2e2;
   border-color: #f87171;

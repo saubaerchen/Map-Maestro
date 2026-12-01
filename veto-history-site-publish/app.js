@@ -58,6 +58,7 @@ const TEAMS_CONFIG = {
     playerColors: {"Bishepss": "#1565C0", "reblyik": "#F9A825", "innersavage": "#C62828", "kospa1n": "#2E7D32", "xserten": "#E91E63", "feithjay": "#9E9E9E", "Raz": "#9E9E9E", "zeddy": "#9E9E9E"},
     playerOrder:  ["Bishepss", "reblyik", "innersavage", "kospa1n", "xserten", "feithjay", "Raz", "zeddy"],
     displayName:  "MIR (VictimLoc)",
+    victimLoc:    true,
   },
   joblife: {
     filePrefix:   "jl",
@@ -103,6 +104,7 @@ const TEAMS_CONFIG = {
     playerColors: {"TITOUNE": "#1565C0", "Kajuks": "#F9A825", "Yohpa": "#C62828", "poeth": "#2E7D32", "H1ber": "#E91E63"},
     playerOrder:  ["TITOUNE", "Kajuks", "Yohpa", "poeth", "H1ber"],
     displayName:  "F9 Eicar (VictimLoc)",
+    victimLoc:    true,
   },
   wip: {
     filePrefix:   "wip",
@@ -219,9 +221,9 @@ const TEAM_MAP_CONTROL_DATA = Object.fromEntries(
   Object.entries(TEAMS_CONFIG).map(([key, cfg]) => [key, cfg.mapControl])
 );
 const allDefensiveRetake = {};
-const RETAKE_DATA_VERSION = "202612010935";
-const AGENTS_DATA_VERSION = "202612010935";
-const ECONOMY_DATA_VERSION = "202612010935";
+const RETAKE_DATA_VERSION = "202612010955";
+const AGENTS_DATA_VERSION = "202612010955";
+const ECONOMY_DATA_VERSION = "202612010955";
 const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =>
   ["ct", "t"].flatMap(side =>
     cfg.retakeMaps.map(map => ({
@@ -232,7 +234,7 @@ const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =
     }))
   )
 );
-  const MAP_IMAGE_VERSION = "202612010935";
+  const MAP_IMAGE_VERSION = "202612010955";
   const MAP_IMAGE_ASPECTS = {
     Abyss: 1,
     Summit: 1,
@@ -333,6 +335,20 @@ const MAPS_WITH_C_SITE = new Set(["Lotus", "Haven"]);
 let activeEcoTiers = new Set(); // any of "pistol" | "eco" | "semieco" | "semibuy" | "full" (VLR scale, team total) — multi-select (OR); empty = all buys
 let activeEcoOp = false;     // only rounds where team had an Operator
 let activeEnemyEco = false;  // only rounds where opponent was on eco/semi-eco (< 10k total) or pistol
+let showVictimDots = true;   // VictimLoc teams: show the team's own death positions (dots with deathPos, see scripts/live/mark_victims.py)
+
+function applyVictimFilter(items) {
+  if (showVictimDots || !TEAMS_CONFIG[activeTeam]?.victimLoc) return items;
+  return items.flatMap(item => {
+    if (Array.isArray(item)) {   // rotation round = list of player trails
+      const trails = item
+        .map(t => (t?.snapshots ? { ...t, snapshots: t.snapshots.filter(s => !s.deathPos) } : t))
+        .filter(t => !t?.snapshots || t.snapshots.length);
+      return trails.length ? [trails] : [];
+    }
+    return item?.deathPos ? [] : [item];
+  });
+}
 
 function applyPlantSiteFilter(items) {
   if (activePlantSites.size === 0) return items;
@@ -799,6 +815,7 @@ function collectDefensivePlayers(defensiveInfo) {
 }
 
 function applyNewRosterFilter(points) {
+  points = applyVictimFilter(points);   // every position panel passes through here
   if (!fksNewRosterFilter || activeTeam !== "fokus" || !FKS_NEW_ROSTER_MAPS.has(activeDefensiveMap)) return points;
   return points.filter(p => {
     const opponent = Array.isArray(p) ? p[0]?.opponent : p.opponent;
@@ -1611,6 +1628,7 @@ function renderDefensivePanels(info) {
         const playerTrail = {};
         for (const snap of snaps) {
           for (const pl of snap.players ?? []) {
+            if (pl.deathPos && !showVictimDots) continue;
             const pName = canonicalPlayerName(pl.player);
             ppPlayers.add(pName);
             if (!playerTrail[pName]) playerTrail[pName] = [];
@@ -1755,6 +1773,7 @@ function renderDefensivePanels(info) {
           const trail = {};
           for (const snap of rnd.snapshots ?? []) {
             for (const pl of snap.players ?? []) {
+              if (pl.deathPos && !showVictimDots) continue;
               const pName = canonicalPlayerName(pl.player);
               ppTPlayers.add(pName);
               const proj = projectHeatmapPoint({ normX: pl.normX, normY: pl.normY }, mapName);
@@ -2144,6 +2163,9 @@ function renderMapInfo() {
         <div class="sample-eco-row">
           <button class="sample-eco-btn sample-eco-enemy-btn${activeEnemyEco ? ' active' : ''}" data-eco-enemy data-tip="Only rounds where the opponent was on eco or semi-eco (under 10,000 credits in total) or a pistol round" type="button">Enemy ECO</button>
         </div>
+        ${TEAMS_CONFIG[activeTeam]?.victimLoc ? `<div class="sample-eco-row">
+          <button class="sample-eco-btn sample-victim-btn${showVictimDots ? ' active' : ''}" data-victim-toggle data-tip="Show or hide the death positions of ${TEAMS_CONFIG[activeTeam].displayName.replace(/ \(VictimLoc\)$/, "")} players (only this team's players, never the opponent's)" type="button">Victims</button>
+        </div>` : ""}
       </div>
       <button class="sample-agent-btn${agentIconMode ? ' active' : ''}" type="button">Agent Icons</button>
     `;
@@ -2808,6 +2830,16 @@ function syncEcoButtons() {
 }
 
 document.getElementById("defensive-sample-card")?.addEventListener("click", (e) => {
+  const victimBtn = e.target.closest("[data-victim-toggle]");
+  if (victimBtn) {
+    showVictimDots = !showVictimDots;
+    victimBtn.classList.toggle("active", showVictimDots);
+    if (lastDefensiveInfo) {
+      renderDefensivePanels(lastDefensiveInfo);
+      requestAnimationFrame(positionSampleCard);
+    }
+    return;
+  }
   if (e.target.closest(".sample-agent-btn")) {
     agentIconMode = !agentIconMode;
     renderMapInfo();

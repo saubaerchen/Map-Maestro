@@ -129,6 +129,8 @@ def main():
         print(f"\n################ {key}")
         summary[key] = build_per_team(key)
     strip_puuids(with_data)
+    from mark_victims import mark_all   # VictimLoc teams: flag death-position dots (site "Victims" toggle)
+    mark_all()
     print("\nmaps per team:", json.dumps(summary))
 
 

@@ -36,6 +36,8 @@ def team_entry(key, cfg):
     colors.update({p: STANDIN_COLOR for p in others})
     team_maps = [m for m in team_pool(cfg) if maps.get(m)]
     no_data = "    noData:       true,\n" if not team_maps else ""
+    if cfg.get("victim_loc"):   # site shows the "Victims" toggle (death-position dots, scripts/live/mark_victims.py)
+        no_data += "    victimLoc:    true,\n"
     return (f"  {key}: {{\n"
             f"    filePrefix:   \"{pre}\",\n"
             f"    mapControl:   typeof {pre}MapControlData !== \"undefined\" ? {pre}MapControlData : {{}},\n"
