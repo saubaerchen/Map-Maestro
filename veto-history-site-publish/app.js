@@ -44,10 +44,10 @@ const TEAMS_CONFIG = {
   mir: {
     filePrefix:   "mir",
     mapControl:   typeof mirMapControlData !== "undefined" ? mirMapControlData : {},
-    statMaps:     ["Abyss", "Corrode", "Haven", "Lotus", "Sunset"],
-    retakeMaps:   ["Abyss", "Corrode", "Haven", "Lotus", "Sunset"],
-    playerColors: {"Bishepss": "#1565C0", "reblyik": "#F9A825", "innersavage": "#C62828", "kospa1n": "#2E7D32", "xserten": "#E91E63", "feithjay": "#9E9E9E", "Raz": "#9E9E9E"},
-    playerOrder:  ["Bishepss", "reblyik", "innersavage", "kospa1n", "xserten", "feithjay", "Raz"],
+    statMaps:     ["Abyss", "Corrode", "Haven", "Lotus", "Summit", "Sunset"],
+    retakeMaps:   ["Abyss", "Corrode", "Haven", "Lotus", "Summit", "Sunset"],
+    playerColors: {"Bishepss": "#1565C0", "reblyik": "#F9A825", "innersavage": "#C62828", "kospa1n": "#2E7D32", "xserten": "#E91E63", "feithjay": "#9E9E9E", "Raz": "#9E9E9E", "zeddy": "#9E9E9E"},
+    playerOrder:  ["Bishepss", "reblyik", "innersavage", "kospa1n", "xserten", "feithjay", "Raz", "zeddy"],
     displayName:  "MIR",
   },
   joblife: {
@@ -210,9 +210,9 @@ const TEAM_MAP_CONTROL_DATA = Object.fromEntries(
   Object.entries(TEAMS_CONFIG).map(([key, cfg]) => [key, cfg.mapControl])
 );
 const allDefensiveRetake = {};
-const RETAKE_DATA_VERSION = "202611300826";
-const AGENTS_DATA_VERSION = "202611300826";
-const ECONOMY_DATA_VERSION = "202611300826";
+const RETAKE_DATA_VERSION = "202612010929";
+const AGENTS_DATA_VERSION = "202612010929";
+const ECONOMY_DATA_VERSION = "202612010929";
 const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =>
   ["ct", "t"].flatMap(side =>
     cfg.retakeMaps.map(map => ({
