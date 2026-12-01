@@ -221,9 +221,9 @@ const TEAM_MAP_CONTROL_DATA = Object.fromEntries(
   Object.entries(TEAMS_CONFIG).map(([key, cfg]) => [key, cfg.mapControl])
 );
 const allDefensiveRetake = {};
-const RETAKE_DATA_VERSION = "202612011004";
-const AGENTS_DATA_VERSION = "202612011004";
-const ECONOMY_DATA_VERSION = "202612011004";
+const RETAKE_DATA_VERSION = "202612011044";
+const AGENTS_DATA_VERSION = "202612011044";
+const ECONOMY_DATA_VERSION = "202612011044";
 const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =>
   ["ct", "t"].flatMap(side =>
     cfg.retakeMaps.map(map => ({
@@ -234,7 +234,7 @@ const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =
     }))
   )
 );
-  const MAP_IMAGE_VERSION = "202612011004";
+  const MAP_IMAGE_VERSION = "202612011044";
   const MAP_IMAGE_ASPECTS = {
     Abyss: 1,
     Summit: 1,
@@ -1144,13 +1144,13 @@ function buildMapControlMarkup(mapName, side, frameClassList, frameStyle, mapIma
       const color = getPlayerColor(ptName);
       const visible = selectedPlayers.has(ptName);
       const agent = agentIconMode ? currentAgentLookup[pt.matchId]?.[pt.player] : null;
-      const title = `${ptName} | R${pt.roundNum + 1} | ${pt.date} vs ${pt.opponent} | ${fmtRoundTime(pt.timeMs)}`;
+      const title = `${ptName} | R${pt.roundNum + 1} | ${pt.date} vs ${pt.opponent} | ${fmtRoundTime(pt.timeMs)}${pt.deathPos ? " | † died here" : ""}`;
       if (agent) {
         const d = visible ? "" : "display:none;";
-        return `<span class="heat-point heat-point--icon" data-player="${encodeURIComponent(ptName)}" data-match-id="${pt.matchId}" style="${d}left:${rx}%;top:${ry}%;background-image:url('${agentIconUrl(agent)}');outline:2px solid ${color};" title="${title} (${agent})"></span>`;
+        return `<span class="heat-point${pt.deathPos ? " heat-point--death" : ""} heat-point--icon" data-player="${encodeURIComponent(ptName)}" data-match-id="${pt.matchId}" style="${d}left:${rx}%;top:${ry}%;background-image:url('${agentIconUrl(agent)}');outline:2px solid ${color};" title="${title} (${agent})"></span>`;
       }
       const hidden = visible ? "" : "display:none;";
-      return `<span class="heat-point" data-player="${encodeURIComponent(ptName)}" data-match-id="${pt.matchId}" style="${hidden}left:${rx}%;top:${ry}%;background:${color};" title="${title}"></span>`;
+      return `<span class="heat-point${pt.deathPos ? " heat-point--death" : ""}" data-player="${encodeURIComponent(ptName)}" data-match-id="${pt.matchId}" style="${hidden}left:${rx}%;top:${ry}%;background:${color};" title="${title}"></span>`;
     }).join("");
     return `
       <article class="defensive-card">
@@ -1264,11 +1264,11 @@ function computeRotationLayers(mapName, side, selectedPlayers) {
       for (const snap of snaps) {
         const [rx, ry] = toCanvasXY(mapName, snap.normX, snap.normY);
         const rotAgent = agentIconMode ? currentAgentLookup[trail.matchId]?.[trail.player] : null;
-        const rotTitle = `${trail.player} | R${trail.roundNum + 1} | ${fmtRoundTime(snap.timeMs)} | ${trail.date} vs ${trail.opponent}`;
+        const rotTitle = `${trail.player} | R${trail.roundNum + 1} | ${fmtRoundTime(snap.timeMs)} | ${trail.date} vs ${trail.opponent}${snap.deathPos ? " | † died here" : ""}`;
         if (rotAgent) {
-          dotsMarkup += `<span class="heat-point heat-point--icon rotation-dot" data-trail-id="${trailId}" data-match-id="${trail.matchId}" style="left:${rx}%;top:${ry}%;background-image:url('${agentIconUrl(rotAgent)}');outline:2px solid ${color};opacity:${dotOpacity};cursor:pointer;" title="${rotTitle} (${rotAgent})"></span>`;
+          dotsMarkup += `<span class="heat-point${snap.deathPos ? " heat-point--death" : ""} heat-point--icon rotation-dot" data-trail-id="${trailId}" data-match-id="${trail.matchId}" style="left:${rx}%;top:${ry}%;background-image:url('${agentIconUrl(rotAgent)}');outline:2px solid ${color};opacity:${dotOpacity};cursor:pointer;" title="${rotTitle} (${rotAgent})"></span>`;
         } else {
-          dotsMarkup += `<span class="heat-point rotation-dot" data-trail-id="${trailId}" data-match-id="${trail.matchId}" style="left:${rx}%;top:${ry}%;background:${color};opacity:${dotOpacity};cursor:pointer;" title="${rotTitle}"></span>`;
+          dotsMarkup += `<span class="heat-point${snap.deathPos ? " heat-point--death" : ""} rotation-dot" data-trail-id="${trailId}" data-match-id="${trail.matchId}" style="left:${rx}%;top:${ry}%;background:${color};opacity:${dotOpacity};cursor:pointer;" title="${rotTitle}"></span>`;
         }
       }
     }
@@ -1418,10 +1418,10 @@ function renderDefensivePanels(info) {
           const agent = agentIconMode ? currentAgentLookup[point.matchId]?.[point.player] : null;
           if (agent) {
             const displayStyle = visible ? "" : "display:none;";
-            return `<span class="heat-point heat-point--icon" data-player="${encodeURIComponent(pName)}" data-match-id="${point.matchId}" style="${displayStyle}left:${p.x}%; top:${p.y}%; background-image:url('${agentIconUrl(agent)}'); outline:2px solid ${color};" title="${pName} (${agent}) | ${point.date} vs ${point.opponent} | R${point.roundNum + 1}"></span>`;
+            return `<span class="heat-point${point.deathPos ? " heat-point--death" : ""} heat-point--icon" data-player="${encodeURIComponent(pName)}" data-match-id="${point.matchId}" style="${displayStyle}left:${p.x}%; top:${p.y}%; background-image:url('${agentIconUrl(agent)}'); outline:2px solid ${color};" title="${pName} (${agent}) | ${point.date} vs ${point.opponent} | R${point.roundNum + 1}${point.deathPos ? " | † died here" : ""}"></span>`;
           }
           const hidden = visible ? "" : ' style="display:none"';
-          return `<span class="heat-point" data-player="${encodeURIComponent(pName)}" data-match-id="${point.matchId}" style="left:${p.x}%; top:${p.y}%; background:${color};"${hidden} title="${pName} | ${point.date} vs ${point.opponent} | R${point.roundNum + 1}"></span>`;
+          return `<span class="heat-point${point.deathPos ? " heat-point--death" : ""}" data-player="${encodeURIComponent(pName)}" data-match-id="${point.matchId}" style="left:${p.x}%; top:${p.y}%; background:${color};"${hidden} title="${pName} | ${point.date} vs ${point.opponent} | R${point.roundNum + 1}${point.deathPos ? " | † died here" : ""}"></span>`;
         })
         .join("");
 
@@ -1595,10 +1595,10 @@ function renderDefensivePanels(info) {
       const site = String(point.site || "").toUpperCase();
       const ring = siteColor[site] ?? "#888";
       const agent = agentIconMode ? currentAgentLookup[point.matchId]?.[point.player] : null;
-      const retakeTitle = `${rName} | Site ${site || "?"} | ${point.date} vs ${point.opponent} | R${point.roundNum + 1}`;
+      const retakeTitle = `${rName} | Site ${site || "?"} | ${point.date} vs ${point.opponent} | R${point.roundNum + 1}${point.deathPos ? " | † died here" : ""}`;
       const dotSpan = agent
-        ? `<span class="heat-point heat-point--icon retake-point" data-player="${encodeURIComponent(rName)}" data-match-id="${point.matchId}" data-rk="${point.matchId}|${point.roundNum}" data-rl="R${point.roundNum + 1} · ${point.date} vs ${point.opponent} · Site ${site || "?"}" style="left:${p.x}%; top:${p.y}%; background-image:url('${agentIconUrl(agent)}');outline:2px solid ${color};" title="${retakeTitle} (${agent})"></span>`
-        : `<span class="heat-point retake-point" data-player="${encodeURIComponent(rName)}" data-match-id="${point.matchId}" data-rk="${point.matchId}|${point.roundNum}" data-rl="R${point.roundNum + 1} · ${point.date} vs ${point.opponent} · Site ${site || "?"}" style="left:${p.x}%; top:${p.y}%; background:${color}; box-shadow: 0 0 0 1.4px ${ring};" title="${retakeTitle}"></span>`;
+        ? `<span class="heat-point${point.deathPos ? " heat-point--death" : ""} heat-point--icon retake-point" data-player="${encodeURIComponent(rName)}" data-match-id="${point.matchId}" data-rk="${point.matchId}|${point.roundNum}" data-rl="R${point.roundNum + 1} · ${point.date} vs ${point.opponent} · Site ${site || "?"}" style="left:${p.x}%; top:${p.y}%; background-image:url('${agentIconUrl(agent)}');outline:2px solid ${color};" title="${retakeTitle} (${agent})"></span>`
+        : `<span class="heat-point${point.deathPos ? " heat-point--death" : ""} retake-point" data-player="${encodeURIComponent(rName)}" data-match-id="${point.matchId}" data-rk="${point.matchId}|${point.roundNum}" data-rl="R${point.roundNum + 1} · ${point.date} vs ${point.opponent} · Site ${site || "?"}" style="left:${p.x}%; top:${p.y}%; background:${color}; box-shadow: 0 0 0 1.4px ${ring};" title="${retakeTitle}"></span>`;
       return `${dotSpan}<span class="retake-site-tag retake-site-tag-${site}" data-rk="${point.matchId}|${point.roundNum}" style="left:calc(${p.x}% + 6px); top:calc(${p.y}% - 8px);">${site || "?"}</span>`;
     })
     .join("");
@@ -1652,11 +1652,11 @@ function renderDefensivePanels(info) {
             const proj = projectHeatmapPoint({ normX: pl.normX, normY: pl.normY }, mapName);
             const color = getPlayerColor(pName);
             const tSec = (snap.timeSincePlantMs / 1000).toFixed(1);
-            const title = `${pName} | Site ${site} | +${tSec}s | R${rnd.roundNum + 1} | ${rnd.date} vs ${rnd.opponent}`;
+            const title = `${pName} | Site ${site} | +${tSec}s | R${rnd.roundNum + 1} | ${rnd.date} vs ${rnd.opponent}${pl.deathPos ? " | † died here" : ""}`;
             const agent = agentIconMode ? currentAgentLookup[rnd.matchId]?.[pl.player] : null;
             const dotHtml = agent
-              ? `<span class="heat-point heat-point--icon retake-point" data-player="${encodeURIComponent(pName)}" data-match-id="${rnd.matchId}" data-rk="${rnd.matchId}|${rnd.roundNum}" data-rl="R${rnd.roundNum + 1} · ${rnd.date} vs ${rnd.opponent} · Site ${site} · +10-20s" style="left:${proj.x}%;top:${proj.y}%;background-image:url('${agentIconUrl(agent)}');outline:2px solid ${color};" title="${title} (${agent})"></span>`
-              : `<span class="heat-point retake-point" data-player="${encodeURIComponent(pName)}" data-match-id="${rnd.matchId}" data-rk="${rnd.matchId}|${rnd.roundNum}" data-rl="R${rnd.roundNum + 1} · ${rnd.date} vs ${rnd.opponent} · Site ${site} · +10-20s" style="left:${proj.x}%;top:${proj.y}%;background:${color};box-shadow:0 0 0 1.5px ${siteColor[site] ?? "#888"};" title="${title}"></span>`;
+              ? `<span class="heat-point${pl.deathPos ? " heat-point--death" : ""} heat-point--icon retake-point" data-player="${encodeURIComponent(pName)}" data-match-id="${rnd.matchId}" data-rk="${rnd.matchId}|${rnd.roundNum}" data-rl="R${rnd.roundNum + 1} · ${rnd.date} vs ${rnd.opponent} · Site ${site} · +10-20s" style="left:${proj.x}%;top:${proj.y}%;background-image:url('${agentIconUrl(agent)}');outline:2px solid ${color};" title="${title} (${agent})"></span>`
+              : `<span class="heat-point${pl.deathPos ? " heat-point--death" : ""} retake-point" data-player="${encodeURIComponent(pName)}" data-match-id="${rnd.matchId}" data-rk="${rnd.matchId}|${rnd.roundNum}" data-rl="R${rnd.roundNum + 1} · ${rnd.date} vs ${rnd.opponent} · Site ${site} · +10-20s" style="left:${proj.x}%;top:${proj.y}%;background:${color};box-shadow:0 0 0 1.5px ${siteColor[site] ?? "#888"};" title="${title}"></span>`;
             ppSnapshotDots += dotHtml + `<span class="retake-site-tag retake-site-tag-${site}" data-rk="${rnd.matchId}|${rnd.roundNum}" style="left:calc(${proj.x}% + 6px); top:calc(${proj.y}% - 8px);">${site}</span>`;
           }
         }
@@ -1744,10 +1744,10 @@ function renderDefensivePanels(info) {
           const site = pt.site ?? "";
           const [rx, ry] = toCanvasXY(mapName, pt.normX, pt.normY);
           const ppAgent = agentIconMode ? currentAgentLookup[pt.matchId]?.[pt.player] : null;
-          const ppTitle = `${ppShortName(ppName)} | Site ${site} | R${pt.roundNum + 1} | ${pt.date} vs ${pt.opponent}`;
+          const ppTitle = `${ppShortName(ppName)} | Site ${site} | R${pt.roundNum + 1} | ${pt.date} vs ${pt.opponent}${pt.deathPos ? " | † died here" : ""}`;
           const ppDot = ppAgent
-            ? `<span class="heat-point heat-point--icon retake-point" data-player="${encodeURIComponent(ppName)}" data-match-id="${pt.matchId}" data-rk="${pt.matchId}|${pt.roundNum}" data-rl="R${pt.roundNum + 1} · ${pt.date} vs ${pt.opponent} · Site ${site}" style="left:${rx}%;top:${ry}%;background-image:url('${agentIconUrl(ppAgent)}');outline:2px solid ${color};" title="${ppTitle} (${ppAgent})"></span>`
-            : `<span class="heat-point retake-point" data-player="${encodeURIComponent(ppName)}" data-match-id="${pt.matchId}" data-rk="${pt.matchId}|${pt.roundNum}" data-rl="R${pt.roundNum + 1} · ${pt.date} vs ${pt.opponent} · Site ${site}" style="left:${rx}%;top:${ry}%;background:${color};box-shadow:0 0 0 1.4px ${ring};" title="${ppTitle}"></span>`;
+            ? `<span class="heat-point${pt.deathPos ? " heat-point--death" : ""} heat-point--icon retake-point" data-player="${encodeURIComponent(ppName)}" data-match-id="${pt.matchId}" data-rk="${pt.matchId}|${pt.roundNum}" data-rl="R${pt.roundNum + 1} · ${pt.date} vs ${pt.opponent} · Site ${site}" style="left:${rx}%;top:${ry}%;background-image:url('${agentIconUrl(ppAgent)}');outline:2px solid ${color};" title="${ppTitle} (${ppAgent})"></span>`
+            : `<span class="heat-point${pt.deathPos ? " heat-point--death" : ""} retake-point" data-player="${encodeURIComponent(ppName)}" data-match-id="${pt.matchId}" data-rk="${pt.matchId}|${pt.roundNum}" data-rl="R${pt.roundNum + 1} · ${pt.date} vs ${pt.opponent} · Site ${site}" style="left:${rx}%;top:${ry}%;background:${color};box-shadow:0 0 0 1.4px ${ring};" title="${ppTitle}"></span>`;
           return `${ppDot}<span class="retake-site-tag retake-site-tag-${site}" data-rk="${pt.matchId}|${pt.roundNum}" style="left:calc(${rx}% + 6px);top:calc(${ry}% - 8px);">${site}</span>`;
         }).join("")
       : '<div class="heatmap-empty"><p>No samples.</p></div>';
@@ -1779,11 +1779,11 @@ function renderDefensivePanels(info) {
               const proj = projectHeatmapPoint({ normX: pl.normX, normY: pl.normY }, mapName);
               (trail[pName] = trail[pName] || []).push(proj);
               const color = getPlayerColor(pName);
-              const title = `${pName} | Site ${site} | +${(snap.timeSincePlantMs / 1000).toFixed(1)}s after plant | R${rnd.roundNum + 1} | ${rnd.date} vs ${rnd.opponent}`;
+              const title = `${pName} | Site ${site} | +${(snap.timeSincePlantMs / 1000).toFixed(1)}s after plant | R${rnd.roundNum + 1} | ${rnd.date} vs ${rnd.opponent}${pl.deathPos ? " | † died here" : ""}`;
               const agent = agentIconMode ? currentAgentLookup[rnd.matchId]?.[pl.player] : null;
               ppTDots += agent
-                ? `<span class="heat-point heat-point--icon retake-point" data-player="${encodeURIComponent(pName)}" data-match-id="${rnd.matchId}" data-rk="${rnd.matchId}|${rnd.roundNum}" data-rl="R${rnd.roundNum + 1} · ${rnd.date} vs ${rnd.opponent} · Site ${site} · +10-20s" style="left:${proj.x}%;top:${proj.y}%;background-image:url('${agentIconUrl(agent)}');outline:2px solid ${color};" title="${title} (${agent})"></span>`
-                : `<span class="heat-point retake-point" data-player="${encodeURIComponent(pName)}" data-match-id="${rnd.matchId}" data-rk="${rnd.matchId}|${rnd.roundNum}" data-rl="R${rnd.roundNum + 1} · ${rnd.date} vs ${rnd.opponent} · Site ${site} · +10-20s" style="left:${proj.x}%;top:${proj.y}%;background:${color};box-shadow:0 0 0 1.5px ${ppSiteColor[site] ?? "#888"};" title="${title}"></span>`;
+                ? `<span class="heat-point${pl.deathPos ? " heat-point--death" : ""} heat-point--icon retake-point" data-player="${encodeURIComponent(pName)}" data-match-id="${rnd.matchId}" data-rk="${rnd.matchId}|${rnd.roundNum}" data-rl="R${rnd.roundNum + 1} · ${rnd.date} vs ${rnd.opponent} · Site ${site} · +10-20s" style="left:${proj.x}%;top:${proj.y}%;background-image:url('${agentIconUrl(agent)}');outline:2px solid ${color};" title="${title} (${agent})"></span>`
+                : `<span class="heat-point${pl.deathPos ? " heat-point--death" : ""} retake-point" data-player="${encodeURIComponent(pName)}" data-match-id="${rnd.matchId}" data-rk="${rnd.matchId}|${rnd.roundNum}" data-rl="R${rnd.roundNum + 1} · ${rnd.date} vs ${rnd.opponent} · Site ${site} · +10-20s" style="left:${proj.x}%;top:${proj.y}%;background:${color};box-shadow:0 0 0 1.5px ${ppSiteColor[site] ?? "#888"};" title="${title}"></span>`;
               ppTDots += `<span class="retake-site-tag retake-site-tag-${site}" data-rk="${rnd.matchId}|${rnd.roundNum}" style="left:calc(${proj.x}% + 6px); top:calc(${proj.y}% - 8px);">${site}</span>`;
             }
           }
@@ -2164,7 +2164,7 @@ function renderMapInfo() {
           <button class="sample-eco-btn sample-eco-enemy-btn${activeEnemyEco ? ' active' : ''}" data-eco-enemy data-tip="Only rounds where the opponent was on eco or semi-eco (under 10,000 credits in total) or a pistol round" type="button">Enemy ECO</button>
         </div>
         ${TEAMS_CONFIG[activeTeam]?.victimLoc ? `<div class="sample-eco-row">
-          <button class="sample-eco-btn sample-victim-btn${showVictimDots ? ' active' : ''}" data-victim-toggle data-tip="Show or hide the death positions of ${TEAMS_CONFIG[activeTeam].displayName.replace(/ \(VictimLoc\)$/, "")} players (only this team's players, never the opponent's)" type="button">Victims</button>
+          <button class="sample-eco-btn sample-victim-btn${showVictimDots ? ' active' : ''}" data-victim-toggle data-tip="Show or hide the death positions of ${TEAMS_CONFIG[activeTeam].displayName.replace(/ \(VictimLoc\)$/, "")} players (only this team's players, never the opponent's). Death positions are drawn hatched." type="button"><span class="victim-swatch" aria-hidden="true"></span>Victims</button>
         </div>` : ""}
       </div>
       <button class="sample-agent-btn${agentIconMode ? ' active' : ''}" type="button">Agent Icons</button>

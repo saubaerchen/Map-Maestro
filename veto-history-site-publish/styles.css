@@ -2008,6 +2008,35 @@ polyline.pp-round-sel {
   transform: translate(-50%, -50%) rotate(-90deg);
 }
 
+/* VictimLoc: where a player of the selected team died. Hatched overlay on top of the player's
+   colour (or agent icon), so the player stays identifiable but the dot reads as a death. */
+.heat-point.heat-point--death::after,   /* beats the later `.heat-point::after { content: none }` */
+.victim-swatch::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: repeating-linear-gradient(45deg, rgba(10, 10, 14, 0.78) 0 1.3px, transparent 1.3px 3.2px);
+  pointer-events: none;
+}
+
+.heat-point--icon.heat-point--death {
+  outline-style: dashed;
+}
+
+.victim-swatch {
+  position: relative;
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  vertical-align: -1px;
+  border: 1.5px solid #fff;
+  border-radius: 999px;
+  background: #e91e63;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25);
+}
+
 .heat-point.calibration-enabled {
   cursor: grab;
   z-index: 8;
