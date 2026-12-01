@@ -1243,6 +1243,731 @@ const vetoHistoryData = {
       }
     ]
   },
+  "mirvictim": {
+    "name": "MIR (VictimLoc)",
+    "ownerLabel": "MIR",
+    "subtitle": "VCT 2027 Kickoff Swiss Stage + Spike Series: IBIT — official vetoes (Liquipedia)",
+    "rows": [
+      {
+        "date": "2026-11-29",
+        "opponent": "Joblife",
+        "opponentAbbr": "JL",
+        "score": "2 - 0",
+        "source": "https://www.vlr.gg/795585/joblife-vs-mir-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r5-2-2",
+        "sourceLabel": "vlr.gg",
+        "event": "VCT EMEA: Kickoff EU - Swiss Stage",
+        "decider": "Lotus",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "JL",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Corrode",
+          "type": "pick",
+          "ownerLabel": "JL",
+          "ownerKind": "opp",
+          "score": "13:11",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Sunset",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "13:2",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "JL",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
+      },
+      {
+        "date": "2026-11-28",
+        "opponent": "Pixel Lumina",
+        "opponentAbbr": "PXL",
+        "score": "2 - 1",
+        "source": "https://www.vlr.gg/795391/mir-vs-pixel-lumina-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r4-1-2",
+        "sourceLabel": "vlr.gg",
+        "event": "VCT EMEA: Kickoff EU - Low (1-2)",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Europe",
+        "decider": "Sunset",
+        "deciderScore": "13:9",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Abyss",
+          "Lotus",
+          "Sunset"
+        ],
+        "deciderPlayed": true,
+        "ban1": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "PXL",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "3:13",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "PXL",
+          "ownerKind": "opp",
+          "score": "13:4",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "PXL",
+          "ownerKind": "opp"
+        }
+      },
+      {
+        "date": "2026-11-27",
+        "opponent": "F9 EICAR",
+        "opponentAbbr": "F9",
+        "score": "1 - 2",
+        "source": "https://www.vlr.gg/794999/mir-vs-f9-eicar-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r3-1-1",
+        "sourceLabel": "vlr.gg",
+        "event": "VCT EMEA: Kickoff EU - Mid (1-1)",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Europe",
+        "decider": "Corrode",
+        "deciderScore": "4:13",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Lotus",
+          "Sunset",
+          "Corrode"
+        ],
+        "deciderPlayed": true,
+        "ban1": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "F9",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "F9",
+          "ownerKind": "opp",
+          "score": "11:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Sunset",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "13:5",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "F9",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-26",
+        "opponent": "Mandatory",
+        "opponentAbbr": "MDR",
+        "score": "2 - 0",
+        "source": "https://www.vlr.gg/794461/mandatory-vs-mir-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r2-0-1",
+        "sourceLabel": "vlr.gg",
+        "event": "VCT EMEA: Kickoff EU - Low (0-1)",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Europe",
+        "decider": "Abyss",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Corrode",
+          "Sunset"
+        ],
+        "deciderPlayed": false,
+        "ban1": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Corrode",
+          "type": "pick",
+          "ownerLabel": "MDR",
+          "ownerKind": "opp",
+          "score": "13:5",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Sunset",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "13:6",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Lotus",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-25",
+        "opponent": "La Masia",
+        "opponentAbbr": "MSA",
+        "score": "1 - 2",
+        "source": "https://www.vlr.gg/794022/mir-vs-la-masia-vct-2027-emea-kickoff-europe-qualifier-playoffs-swiss-stage-r1-0-0",
+        "sourceLabel": "vlr.gg",
+        "event": "VCT EMEA: Kickoff EU - Round 1 (0-0)",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/VCT/2027/EMEA/Kickoff/Europe",
+        "decider": "Haven",
+        "deciderScore": "14:16",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Abyss",
+          "Lotus",
+          "Haven"
+        ],
+        "deciderPlayed": true,
+        "ban1": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MSA",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "13:8",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "MSA",
+          "ownerKind": "opp",
+          "score": "13:15",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MSA",
+          "ownerKind": "opp"
+        }
+      },
+      {
+        "date": "2026-11-15",
+        "opponent": "Questionmarks",
+        "opponentAbbr": "QM",
+        "score": "2 - 0",
+        "source": "https://www.vlr.gg/777087/questionmarks-vs-mir-spike-series-2026-convergence-emea-ibit-r5",
+        "sourceLabel": "vlr.gg",
+        "event": "Spike Series: IBIT - Playday 5",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/Spike_Series/2026/Convergence_EMEA/IBIT",
+        "decider": "Lotus",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Sunset",
+          "Abyss"
+        ],
+        "deciderPlayed": false,
+        "ban1": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "QM",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Sunset",
+          "type": "pick",
+          "ownerLabel": "QM",
+          "ownerKind": "opp",
+          "score": "13:10",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "13:5",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "QM",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-13",
+        "opponent": "Locked Esports",
+        "opponentAbbr": "LCK",
+        "score": "2 - 0",
+        "source": "https://www.vlr.gg/777079/mir-vs-locked-esports-spike-series-2026-convergence-emea-ibit-r4",
+        "sourceLabel": "vlr.gg",
+        "event": "Spike Series: IBIT - Playday 4",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/Spike_Series/2026/Convergence_EMEA/IBIT",
+        "decider": "Sunset",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Lotus",
+          "Abyss"
+        ],
+        "deciderPlayed": false,
+        "ban1": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "LCK",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "LCK",
+          "ownerKind": "opp",
+          "score": "13:8",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "13:1",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "LCK",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-11-01",
+        "opponent": "IVPITER",
+        "opponentAbbr": "IPT",
+        "score": "1 - 2",
+        "source": "https://www.vlr.gg/777070/mir-vs-ivpiter-spike-series-2026-convergence-emea-ibit-r3",
+        "sourceLabel": "vlr.gg",
+        "event": "Spike Series: IBIT - Playday 3",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/Spike_Series/2026/Convergence_EMEA/IBIT",
+        "decider": "Sunset",
+        "deciderScore": "10:13",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Lotus",
+          "Haven",
+          "Sunset"
+        ],
+        "deciderPlayed": true,
+        "ban1": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "IPT",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "10:13",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Haven",
+          "type": "pick",
+          "ownerLabel": "IPT",
+          "ownerKind": "opp",
+          "score": "13:6",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "IPT",
+          "ownerKind": "opp"
+        }
+      },
+      {
+        "date": "2026-10-27",
+        "opponent": "Team George",
+        "opponentAbbr": "TGG",
+        "score": "2 - 1",
+        "source": "https://www.vlr.gg/777060/mir-vs-team-george-spike-series-2026-convergence-emea-ibit-r2",
+        "sourceLabel": "vlr.gg",
+        "event": "Spike Series: IBIT - Playday 2",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/Spike_Series/2026/Convergence_EMEA/IBIT",
+        "decider": "Lotus",
+        "deciderScore": "13:7",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Summit",
+          "Abyss",
+          "Lotus"
+        ],
+        "deciderPlayed": true,
+        "ban1": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "TGG",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Summit",
+          "type": "pick",
+          "ownerLabel": "TGG",
+          "ownerKind": "opp",
+          "score": "13:3",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "12:14",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "TGG",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        }
+      },
+      {
+        "date": "2026-10-23",
+        "opponent": "THE ONE",
+        "opponentAbbr": "ONE",
+        "score": "2 - 1",
+        "source": "https://www.vlr.gg/777051/the-one-vs-mir-spike-series-2026-convergence-emea-ibit-r1",
+        "sourceLabel": "vlr.gg",
+        "event": "Spike Series: IBIT - Playday 1",
+        "format": "Bo3",
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ],
+        "mapPoolNote": "",
+        "mapPoolSource": "https://liquipedia.net/valorant/Spike_Series/2026/Convergence_EMEA/IBIT",
+        "decider": "Haven",
+        "deciderScore": "13:8",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "playedMaps": [
+          "Lotus",
+          "Summit",
+          "Haven"
+        ],
+        "deciderPlayed": true,
+        "ban1": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Sunset",
+          "type": "ban",
+          "ownerLabel": "ONE",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Lotus",
+          "type": "pick",
+          "ownerLabel": "MIR",
+          "ownerKind": "team",
+          "score": "13:2",
+          "pickLabel": "MIR PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Summit",
+          "type": "pick",
+          "ownerLabel": "ONE",
+          "ownerKind": "opp",
+          "score": "9:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Bind",
+          "type": "ban",
+          "ownerLabel": "MIR",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Abyss",
+          "type": "ban",
+          "ownerLabel": "ONE",
+          "ownerKind": "opp"
+        }
+      }
+    ]
+  },
   "joblife": {
     "name": "Joblife",
     "ownerLabel": "JL",

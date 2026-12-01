@@ -50,6 +50,15 @@ const TEAMS_CONFIG = {
     playerOrder:  ["Bishepss", "reblyik", "innersavage", "kospa1n", "xserten", "feithjay", "Raz", "zeddy"],
     displayName:  "MIR",
   },
+  mirvictim: {
+    filePrefix:   "mirv",
+    mapControl:   typeof mirvMapControlData !== "undefined" ? mirvMapControlData : {},
+    statMaps:     ["Abyss", "Corrode", "Haven", "Lotus", "Summit", "Sunset"],
+    retakeMaps:   ["Abyss", "Corrode", "Haven", "Lotus", "Summit", "Sunset"],
+    playerColors: {"Bishepss": "#1565C0", "reblyik": "#F9A825", "innersavage": "#C62828", "kospa1n": "#2E7D32", "xserten": "#E91E63", "feithjay": "#9E9E9E", "Raz": "#9E9E9E", "zeddy": "#9E9E9E"},
+    playerOrder:  ["Bishepss", "reblyik", "innersavage", "kospa1n", "xserten", "feithjay", "Raz", "zeddy"],
+    displayName:  "MIR (VictimLoc)",
+  },
   joblife: {
     filePrefix:   "jl",
     mapControl:   typeof jlMapControlData !== "undefined" ? jlMapControlData : {},
@@ -210,9 +219,9 @@ const TEAM_MAP_CONTROL_DATA = Object.fromEntries(
   Object.entries(TEAMS_CONFIG).map(([key, cfg]) => [key, cfg.mapControl])
 );
 const allDefensiveRetake = {};
-const RETAKE_DATA_VERSION = "202612010929";
-const AGENTS_DATA_VERSION = "202612010929";
-const ECONOMY_DATA_VERSION = "202612010929";
+const RETAKE_DATA_VERSION = "202612010935";
+const AGENTS_DATA_VERSION = "202612010935";
+const ECONOMY_DATA_VERSION = "202612010935";
 const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =>
   ["ct", "t"].flatMap(side =>
     cfg.retakeMaps.map(map => ({
@@ -223,7 +232,7 @@ const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =
     }))
   )
 );
-  const MAP_IMAGE_VERSION = "202611300826";
+  const MAP_IMAGE_VERSION = "202612010935";
   const MAP_IMAGE_ASPECTS = {
     Abyss: 1,
     Summit: 1,
@@ -271,7 +280,7 @@ const calibrationOverrides = {
   "dortmund|Haven|t": []
 };
 
-const ACTIVE_TEAMS = new Set(["eintracht", "mir", "cgn", "mandatory"]);
+const ACTIVE_TEAMS = new Set(["eintracht", "mir", "mirvictim", "cgn", "mandatory"]);
 // Alphabetical (case/accent-insensitive); teams without data at the bottom
 const teamOrder = Object.keys(TEAMS_CONFIG)
   .filter((key) => allVetoHistoryData[key] && ACTIVE_TEAMS.has(key))

@@ -1,0 +1,142 @@
+{
+  "t_side": {
+    "total_rounds": 121,
+    "rounds_won": 66,
+    "pct_rounds_won": 54.5,
+    "won_by_kills": 54,
+    "pct_won_by_kills": 44.6,
+    "won_by_explosion": 12,
+    "pct_won_by_explosion": 9.9,
+    "avg_fk_time": 31.9,
+    "sites": {
+      "A": {
+        "plant_count": 33,
+        "pct_plant": 39.3,
+        "pct_win": 78.8,
+        "avg_plant_time": 57.9,
+        "min_plant_time": 23.3,
+        "max_plant_time": 96.1,
+        "fk_to_plant_avg": 33.0,
+        "fk_to_plant_n": 26
+      },
+      "B": {
+        "plant_count": 20,
+        "pct_plant": 23.8,
+        "pct_win": 75.0,
+        "avg_plant_time": 51.3,
+        "min_plant_time": 16.0,
+        "max_plant_time": 88.6,
+        "fk_to_plant_avg": 23.4,
+        "fk_to_plant_n": 15
+      },
+      "C": {
+        "plant_count": 31,
+        "pct_plant": 36.9,
+        "pct_win": 64.5,
+        "avg_plant_time": 50.2,
+        "min_plant_time": 19.5,
+        "max_plant_time": 101.6,
+        "fk_to_plant_avg": 27.2,
+        "fk_to_plant_n": 27
+      }
+    }
+  },
+  "ct_side": {
+    "total_rounds": 120,
+    "rounds_won": 60,
+    "pct_rounds_won": 50.0,
+    "won_by_kills": 33,
+    "pct_won_by_kills": 27.5,
+    "won_by_defuse": 27,
+    "pct_won_by_defuse": 22.5,
+    "avg_fk_time": 24.0,
+    "sites": {
+      "A": {
+        "plant_count": 31,
+        "defuse_count": 5,
+        "pct_defuse_win": 16.1,
+        "pct_defuse_share": 18.5,
+        "avg_defuse_time": 29.6,
+        "fk_after_plant_avg": 10.4,
+        "fk_after_plant_n": 25
+      },
+      "B": {
+        "plant_count": 23,
+        "defuse_count": 13,
+        "pct_defuse_win": 56.5,
+        "pct_defuse_share": 48.1,
+        "avg_defuse_time": 24.5,
+        "fk_after_plant_avg": 9.4,
+        "fk_after_plant_n": 21
+      },
+      "C": {
+        "plant_count": 27,
+        "defuse_count": 9,
+        "pct_defuse_win": 33.3,
+        "pct_defuse_share": 33.3,
+        "avg_defuse_time": 24.7,
+        "fk_after_plant_avg": 13.4,
+        "fk_after_plant_n": 20
+      }
+    }
+  },
+  "team": "MIR (VictimLoc)",
+  "map": "Lotus",
+  "matches": [
+    {
+      "date": "2026-11-28",
+      "opponent": "PXL",
+      "matchId": "78f3f493-3489-45fa-9a03-d096d99c47d9"
+    },
+    {
+      "date": "2026-11-27",
+      "opponent": "F9",
+      "matchId": "f196afce-9772-4d49-8fb4-4a5663d1941e"
+    },
+    {
+      "date": "2026-11-25",
+      "opponent": "MSA",
+      "matchId": "e22e782a-1e0a-448e-8853-82dc694f7788"
+    },
+    {
+      "date": "2026-11-13",
+      "opponent": "ycat",
+      "matchId": "5344ca63-353e-4e35-9bec-69e073a2a230"
+    },
+    {
+      "date": "2026-11-13",
+      "opponent": "LCK",
+      "matchId": "1f0f9ea1-9d9c-4601-b350-1bd192fc05c5"
+    },
+    {
+      "date": "2026-10-10",
+      "opponent": "TSE",
+      "matchId": "306bab59-0df4-4cec-8925-ac06857c2143"
+    },
+    {
+      "date": "2026-10-09",
+      "opponent": "SYX",
+      "matchId": "93a9698a-76a1-4480-a563-dfbd7a970179"
+    },
+    {
+      "date": "2026-09-27",
+      "opponent": "hazt",
+      "matchId": "668b581b-8167-4608-9819-c73666fcb711"
+    },
+    {
+      "date": "2026-09-26",
+      "opponent": "FRG",
+      "matchId": "f75badab-e230-49e6-ae7e-10b18ab466cd"
+    },
+    {
+      "date": "2026-09-21",
+      "opponent": "BRAT",
+      "matchId": "e93fecf2-3d9e-4372-9580-bbe16f664256"
+    },
+    {
+      "date": "2026-09-18",
+      "opponent": "Game",
+      "matchId": "a6bdb26f-ba68-4d6d-9e9a-96298dd3d45b"
+    }
+  ]
+}

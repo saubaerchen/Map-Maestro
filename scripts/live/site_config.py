@@ -65,6 +65,14 @@ TEAMS = {
                   "liquipedia_vetoes": os.path.join(ROOT, "data", "staging", "mir_vetoes_2026.json"),
                   "veto_events": ["VCT EMEA: Kickoff EU", "Spike Series: IBIT"],
                   "veto_subtitle": "VCT 2027 Kickoff Swiss Stage + Spike Series: IBIT — official vetoes (Liquipedia)"},
+    # MIR (VictimLoc), requested by Vincent 2026-11-30: MIR's exact games (copied from MIR's prepared site data),
+    # plus each MIR death's victimLocation in that kill's playerLocations (like F9 Eicar (VictimLoc)).
+    # Run prepare_site_data for mir first. Veto view = MIR's (veto_copy_of).
+    "mirvictim": {"prefix": "mirv", "tag": "MIR", "name": "MIR (VictimLoc)",
+                  "roster": ["Bishepss", "reblyik", "innersavage", "kospa1n", "xserten"],
+                  "esports_source": os.path.join(SITE_RAW_DIR, "mir_2026_raw_responses.jsonl"),
+                  "victim_loc": True,
+                  "veto_copy_of": "mir"},
     "joblife":   {"prefix": "jl", "tag": "JL", "name": "Joblife", "hidden": True,
                   "roster": ["WanZeru", "Sevire", "hoody", "runneR", "soulcas"]},
     "nvjunior":  {"prefix": "nvj", "tag": "NVJ", "name": "NAVI Junior", "hidden": True,

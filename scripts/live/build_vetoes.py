@@ -287,6 +287,10 @@ def link_vlr(team, prefix):
 def main():
     data = {}
     for key, cfg in TEAMS.items():
+        if cfg.get("veto_copy_of"):   # variant of another team (e.g. MIR (VictimLoc)): the same finished Veto view
+            data[key] = {**json.loads(json.dumps(data[cfg["veto_copy_of"]])), "name": cfg["name"]}
+            print(f"{key:10} vetoes: {len(data[key]['rows'])} (copy of {cfg['veto_copy_of']})")
+            continue
         if cfg.get("liquipedia_vetoes") and os.path.exists(cfg["liquipedia_vetoes"]):
             data[key], skipped = build_team_liquipedia(cfg)
         else:

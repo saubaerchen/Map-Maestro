@@ -2,6 +2,16 @@
 
 Noted items, newest first.
 
+## Open (2026-11-30)
+- **R5 vetoes (11-29) for MDR–EP and MIR–JL** come from VLR. Switch to Liquipedia once they're posted there (add to `scripts/live/manual_vetoes.json`).
+
+## ✅ Done 2026-11-29 / 2026-12-01
+- **MIR (VictimLoc)** live (2026-12-01), rebuilt with MIR's Summit games.
+- **MIR Summit** (Spike Series IBIT 10-23 vs THE ONE, 10-27 vs Team George) in Map-Info: fetched by Riot match id from Liquipedia (commit `9b62713`).
+- **Veto Simulator**: button by "Veto History", 7 slots (ban/ban, pick/pick, ban/ban, decider), first-ban switch, Reset (commit `4f3cd3f`).
+- **Swiss Stage data + vetoes** for BAR, UCAM, SGE, MDR, MIR, CGN (commit `172ab92`). Vetoes from Liquipedia match pages; three bad vetoes corrected.
+- **Team dropdown** limited to Eintracht, MIR, Mandatory and CGN.
+
 ## ✅ Done 2026-11-24
 - **Abyss + Corrode rotated 90° CW**: added to `ROTATED_MAPS_CW` (image + dots + lines rotate as one frame). Checked visually: MIR Abyss CT dots on both sites, Barça Corrode T dots in the lanes.
 - **Sample card** now shows `10-22 vs SGE` (map name removed in both chip variants).
@@ -32,7 +42,7 @@ Noted items, newest first.
 - **Reference:** earlier site versions are in `archive/site_publish_snapshot_2026-11-22/app.js` and `archive/veto-history-site/app.js` (both contain the 10–20s logic). The screenshot Vincent used came from an older version (Pearl, old FOKUS roster).
 
 ## Open decisions (from earlier)
-- Vetoes for the open-qualifier teams: left open (VLR doesn't record Open Qualifier vetoes; Liquipedia could be a source).
+- ~~Vetoes for the open-qualifier teams~~: answered. Vetoes come from Liquipedia (team file + match pages via `manual_vetoes.json`).
 - Invited-team core baseline: Liquipedia Kickoff roster applied (MIR loses 3 of 27 games). Confirm or change.
 - La Masia: 8 September games with only 3/5 core (TITOUNE + azume as stand-ins) are kept. Keep or require 4/5?
-- Default team on page load is now Aurora Gaming (alphabetical). Should it always open on Eintracht?
+- Default team on page load is the first one alphabetically (now CGN Esports). Should it always open on Eintracht?

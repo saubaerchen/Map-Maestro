@@ -1,0 +1,93 @@
+{
+  "t_side": {
+    "total_rounds": 47,
+    "rounds_won": 30,
+    "pct_rounds_won": 63.8,
+    "won_by_kills": 26,
+    "pct_won_by_kills": 55.3,
+    "won_by_explosion": 4,
+    "pct_won_by_explosion": 8.5,
+    "avg_fk_time": 24.0,
+    "sites": {
+      "A": {
+        "plant_count": 13,
+        "pct_plant": 38.2,
+        "pct_win": 84.6,
+        "avg_plant_time": 51.3,
+        "min_plant_time": 22.4,
+        "max_plant_time": 90.0,
+        "fk_to_plant_avg": 34.8,
+        "fk_to_plant_n": 12
+      },
+      "B": {
+        "plant_count": 21,
+        "pct_plant": 61.8,
+        "pct_win": 71.4,
+        "avg_plant_time": 52.6,
+        "min_plant_time": 21.2,
+        "max_plant_time": 93.8,
+        "fk_to_plant_avg": 28.4,
+        "fk_to_plant_n": 17
+      }
+    }
+  },
+  "ct_side": {
+    "total_rounds": 46,
+    "rounds_won": 23,
+    "pct_rounds_won": 50.0,
+    "won_by_kills": 13,
+    "pct_won_by_kills": 28.3,
+    "won_by_defuse": 10,
+    "pct_won_by_defuse": 21.7,
+    "avg_fk_time": 30.6,
+    "sites": {
+      "A": {
+        "plant_count": 13,
+        "defuse_count": 5,
+        "pct_defuse_win": 38.5,
+        "pct_defuse_share": 50.0,
+        "avg_defuse_time": 33.7,
+        "fk_after_plant_avg": 12.7,
+        "fk_after_plant_n": 10
+      },
+      "B": {
+        "plant_count": 18,
+        "defuse_count": 5,
+        "pct_defuse_win": 27.8,
+        "pct_defuse_share": 50.0,
+        "avg_defuse_time": 31.0,
+        "fk_after_plant_avg": 16.9,
+        "fk_after_plant_n": 13
+      }
+    }
+  },
+  "team": "MIR (VictimLoc)",
+  "map": "Abyss",
+  "matches": [
+    {
+      "date": "2026-11-28",
+      "opponent": "PXL",
+      "matchId": "428e79c0-b418-40d9-a9f4-d437fe70b213"
+    },
+    {
+      "date": "2026-11-25",
+      "opponent": "MSA",
+      "matchId": "be0464a8-c506-4107-85ef-ee7ccc51d5d6"
+    },
+    {
+      "date": "2026-11-15",
+      "opponent": "QM",
+      "matchId": "27a233fd-d543-45e9-a2a9-8bdf5c914371"
+    },
+    {
+      "date": "2026-11-13",
+      "opponent": "LCK",
+      "matchId": "b9182f33-bbed-40df-95af-2fa1a65fef22"
+    },
+    {
+      "date": "2026-09-27",
+      "opponent": "kolb",
+      "matchId": "319de985-d55d-46fd-9f85-863132505c4c"
+    }
+  ]
+}

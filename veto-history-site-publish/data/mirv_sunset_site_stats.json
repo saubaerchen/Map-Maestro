@@ -1,0 +1,118 @@
+{
+  "t_side": {
+    "total_rounds": 112,
+    "rounds_won": 70,
+    "pct_rounds_won": 62.5,
+    "won_by_kills": 62,
+    "pct_won_by_kills": 55.4,
+    "won_by_explosion": 8,
+    "pct_won_by_explosion": 7.1,
+    "avg_fk_time": 23.5,
+    "sites": {
+      "A": {
+        "plant_count": 38,
+        "pct_plant": 45.2,
+        "pct_win": 73.7,
+        "avg_plant_time": 47.6,
+        "min_plant_time": 17.7,
+        "max_plant_time": 97.7,
+        "fk_to_plant_avg": 28.6,
+        "fk_to_plant_n": 33
+      },
+      "B": {
+        "plant_count": 46,
+        "pct_plant": 54.8,
+        "pct_win": 87.0,
+        "avg_plant_time": 49.4,
+        "min_plant_time": 20.9,
+        "max_plant_time": 102.0,
+        "fk_to_plant_avg": 33.3,
+        "fk_to_plant_n": 42
+      }
+    }
+  },
+  "ct_side": {
+    "total_rounds": 90,
+    "rounds_won": 55,
+    "pct_rounds_won": 61.1,
+    "won_by_kills": 35,
+    "pct_won_by_kills": 38.9,
+    "won_by_defuse": 20,
+    "pct_won_by_defuse": 22.2,
+    "avg_fk_time": 27.6,
+    "sites": {
+      "A": {
+        "plant_count": 30,
+        "defuse_count": 10,
+        "pct_defuse_win": 33.3,
+        "pct_defuse_share": 50.0,
+        "avg_defuse_time": 29.2,
+        "fk_after_plant_avg": 13.7,
+        "fk_after_plant_n": 20
+      },
+      "B": {
+        "plant_count": 22,
+        "defuse_count": 10,
+        "pct_defuse_win": 45.5,
+        "pct_defuse_share": 50.0,
+        "avg_defuse_time": 30.0,
+        "fk_after_plant_avg": 12.5,
+        "fk_after_plant_n": 17
+      }
+    }
+  },
+  "team": "MIR (VictimLoc)",
+  "map": "Sunset",
+  "matches": [
+    {
+      "date": "2026-11-29",
+      "opponent": "JL",
+      "matchId": "9047d243-1145-44b5-8c8a-53e65842f923"
+    },
+    {
+      "date": "2026-11-28",
+      "opponent": "PXL",
+      "matchId": "8d92d893-62ff-4e4e-a0c3-3a30cd617f82"
+    },
+    {
+      "date": "2026-11-27",
+      "opponent": "F9",
+      "matchId": "da798f3c-af7a-4b65-bb78-6f308320fab8"
+    },
+    {
+      "date": "2026-11-26",
+      "opponent": "MDR",
+      "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941"
+    },
+    {
+      "date": "2026-11-15",
+      "opponent": "QM",
+      "matchId": "3fd0039f-ecc0-4e19-ab9c-bde78dde17ce"
+    },
+    {
+      "date": "2026-10-09",
+      "opponent": "SYX",
+      "matchId": "512e9053-d4d8-4176-ab70-87c109b04bcb"
+    },
+    {
+      "date": "2026-09-27",
+      "opponent": "hazt",
+      "matchId": "5bc3f96a-401c-4fb9-bc57-171f0c7ad284"
+    },
+    {
+      "date": "2026-09-27",
+      "opponent": "kolb",
+      "matchId": "8725b378-931e-430c-979d-60170688265a"
+    },
+    {
+      "date": "2026-09-26",
+      "opponent": "Tea",
+      "matchId": "28e4d148-fde1-4dd9-af08-4a0a881208dc"
+    },
+    {
+      "date": "2026-09-18",
+      "opponent": "Game",
+      "matchId": "b92ccdff-1633-4d9c-9fe8-16ce5da2710c"
+    }
+  ]
+}

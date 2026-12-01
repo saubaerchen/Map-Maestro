@@ -15,6 +15,13 @@ Read [`permission_rules.md`](./permission_rules.md) at the start of every sessio
 - **Two account routes (2026-11-26):** the Kickoff Open Qualifier was played on private main accounts (`eu` route). Later qualifier stages (Playoffs from 2026-11-25) are played on Riot tournament accounts `{TAG} {name}#epval` (`esports` route). `scripts/live/discover_accounts.py` scans both for every team. The registry stores each game's `route`. Never add per-team config for this.
 - **API politeness:** `common.api_get` spaces calls 3 s apart, honours Retry-After, and raises `ApiUnavailable` instead of returning None. Run only one API consumer at a time, because the key's limit is shared.
 - **Site build (15 Kickoff teams):** `scripts/live/prepare_site_data.py` → `analyze_early_positioning.py` → `build_site.py` → `build_vetoes.py` → `wire_site.py`; teams live in `scripts/live/site_config.py`.
+- **Team dropdown:** a team is listed unless it has `"hidden": True` in `site_config.py`. Since 2026-11-30 the visible teams are Eintracht, MIR, MIR (VictimLoc), Mandatory and CGN. Hidden teams are still built, and their vetoes still show on opponents' pages.
+- **Vetoes:** the source is **Liquipedia**, never VLR by choice.
+  - Liquipedia team `/Matches` pages lag days behind. Take missing series from the tournament's match pages (`Match:ID_<matchgroupId>_0001…`) and put them in `scripts/live/manual_vetoes.json`, with map scores from `data/registry/vlr/<prefix>.json`.
+  - A manual row replaces a VLR row of the same series. A team's own Liquipedia-file row wins over a manual row.
+  - Check every Kickoff Bo3 veto names all 7 pool maps exactly once; both Liquipedia and VLR have had errors.
+  - Per-team options: `liquipedia_vetoes`, `veto_since`, `veto_events`, `veto_last`, `veto_copy_of`.
+- **VictimLoc variants** (`f9victim`, `mirvictim`): a team's exact games plus its own players' death positions in every position panel. Config: `esports_source` = the base team's `data/site/<prefix>_2026_raw_responses.jsonl`, `victim_loc: True`, `veto_copy_of: <base key>`. Run `prepare_site_data` for the base team first.
 - Sections below about teams, rosters, map pool and the esports fetch route describe the **old season** and are being replaced: new data comes from players' main accounts (`/europe/` account, `/eu/` matchlist + detail), matched against VLR official maps. See the latest handoff in `handoffs_new/`.
 
 ---
