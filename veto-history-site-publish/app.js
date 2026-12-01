@@ -46,8 +46,8 @@ const TEAMS_CONFIG = {
     mapControl:   typeof mirMapControlData !== "undefined" ? mirMapControlData : {},
     statMaps:     ["Abyss", "Corrode", "Haven", "Lotus", "Summit", "Sunset"],
     retakeMaps:   ["Abyss", "Corrode", "Haven", "Lotus", "Summit", "Sunset"],
-    playerColors: {"Bishepss": "#1565C0", "reblyik": "#F9A825", "innersavage": "#C62828", "kospa1n": "#2E7D32", "xserten": "#E91E63", "feithjay": "#9E9E9E", "Raz": "#9E9E9E", "zeddy": "#9E9E9E"},
-    playerOrder:  ["Bishepss", "reblyik", "innersavage", "kospa1n", "xserten", "feithjay", "Raz", "zeddy"],
+    playerColors: {"Bishepss": "#1565C0", "reblyik": "#F9A825", "innersavage": "#C62828", "kospa1n": "#2E7D32", "Indra": "#E91E63", "feithjay": "#9E9E9E", "Raz": "#9E9E9E", "zeddy": "#9E9E9E"},
+    playerOrder:  ["Bishepss", "reblyik", "innersavage", "kospa1n", "Indra", "feithjay", "Raz", "zeddy"],
     displayName:  "MIR",
   },
   mirvictim: {
@@ -55,8 +55,8 @@ const TEAMS_CONFIG = {
     mapControl:   typeof mirvMapControlData !== "undefined" ? mirvMapControlData : {},
     statMaps:     ["Abyss", "Corrode", "Haven", "Lotus", "Summit", "Sunset"],
     retakeMaps:   ["Abyss", "Corrode", "Haven", "Lotus", "Summit", "Sunset"],
-    playerColors: {"Bishepss": "#1565C0", "reblyik": "#F9A825", "innersavage": "#C62828", "kospa1n": "#2E7D32", "xserten": "#E91E63", "feithjay": "#9E9E9E", "Raz": "#9E9E9E", "zeddy": "#9E9E9E"},
-    playerOrder:  ["Bishepss", "reblyik", "innersavage", "kospa1n", "xserten", "feithjay", "Raz", "zeddy"],
+    playerColors: {"Bishepss": "#1565C0", "reblyik": "#F9A825", "innersavage": "#C62828", "kospa1n": "#2E7D32", "Indra": "#E91E63", "feithjay": "#9E9E9E", "Raz": "#9E9E9E", "zeddy": "#9E9E9E"},
+    playerOrder:  ["Bishepss", "reblyik", "innersavage", "kospa1n", "Indra", "feithjay", "Raz", "zeddy"],
     displayName:  "MIR (VictimLoc)",
     victimLoc:    true,
   },
@@ -221,9 +221,9 @@ const TEAM_MAP_CONTROL_DATA = Object.fromEntries(
   Object.entries(TEAMS_CONFIG).map(([key, cfg]) => [key, cfg.mapControl])
 );
 const allDefensiveRetake = {};
-const RETAKE_DATA_VERSION = "202612010955";
-const AGENTS_DATA_VERSION = "202612010955";
-const ECONOMY_DATA_VERSION = "202612010955";
+const RETAKE_DATA_VERSION = "202612011004";
+const AGENTS_DATA_VERSION = "202612011004";
+const ECONOMY_DATA_VERSION = "202612011004";
 const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =>
   ["ct", "t"].flatMap(side =>
     cfg.retakeMaps.map(map => ({
@@ -234,7 +234,7 @@ const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =
     }))
   )
 );
-  const MAP_IMAGE_VERSION = "202612010955";
+  const MAP_IMAGE_VERSION = "202612011004";
   const MAP_IMAGE_ASPECTS = {
     Abyss: 1,
     Summit: 1,

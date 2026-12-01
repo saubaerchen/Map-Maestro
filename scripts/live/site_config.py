@@ -48,7 +48,8 @@ PALETTE = ["#1565C0", "#F9A825", "#C62828", "#2E7D32", "#E91E63"]
 STANDIN_COLOR = "#9E9E9E"
 
 # Display-name aliases: VLR scoreboard name -> Liquipedia Kickoff roster name.
-NAME_ALIASES = {"Indra": "xserten", "sizo": "sizovskyy", "Darxcioo": "Darxcio", "Buld": "BULD"}
+# ("Indra" is no longer aliased to his old name "xserten": Vincent, 2026-12-01.)
+NAME_ALIASES = {"sizo": "sizovskyy", "Darxcioo": "Darxcio", "Buld": "BULD"}
 
 # key = site team key (TEAMS_CONFIG), prefix = file prefix (= registry key), tag = VLR team tag
 # roster = players coloured with the palette (current Kickoff roster first); others get STANDIN_COLOR.
@@ -56,7 +57,7 @@ TEAMS = {
     "eintracht": {"prefix": "sge", "tag": "SGE", "name": "Eintracht Frankfurt",
                   "roster": ["azury", "musashi", "Fizzy", "foe", "H1ber"]},
     "mir":       {"prefix": "mir", "tag": "MIR", "name": "MIR",
-                  "roster": ["Bishepss", "reblyik", "innersavage", "kospa1n", "xserten"],
+                  "roster": ["Bishepss", "reblyik", "innersavage", "kospa1n", "Indra"],
                   # Veto view: Kickoff Swiss Stage + Spike Series: IBIT (Playday 6 = forfeit, no veto) from
                   # Liquipedia; Swiss games the stale team Matches page lacks are in manual_vetoes.json.
                   # Requested by Vincent 2026-11-30.
@@ -69,7 +70,7 @@ TEAMS = {
     # plus each MIR death's victimLocation in that kill's playerLocations (like F9 Eicar (VictimLoc)).
     # Run prepare_site_data for mir first. Veto view = MIR's (veto_copy_of).
     "mirvictim": {"prefix": "mirv", "tag": "MIR", "name": "MIR (VictimLoc)",
-                  "roster": ["Bishepss", "reblyik", "innersavage", "kospa1n", "xserten"],
+                  "roster": ["Bishepss", "reblyik", "innersavage", "kospa1n", "Indra"],
                   "esports_source": os.path.join(SITE_RAW_DIR, "mir_2026_raw_responses.jsonl"),
                   "victim_loc": True,
                   "veto_copy_of": "mir"},
