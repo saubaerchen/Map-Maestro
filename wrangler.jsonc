@@ -1,0 +1,12 @@
+// Cloudflare deploy for the scouting site (static files only, no Worker code).
+// Publish after a site build:
+//   python scripts/live/build_cloudflare_site.py && npx wrangler deploy
+// (site-cloudflare/ = veto-history-site-publish/ without the VictimLoc teams in the dropdown)
+// Live: https://map-maestro.pinkas-paolo.workers.dev
+{
+  "name": "map-maestro",
+  "compatibility_date": "2026-11-27",
+  "assets": {
+    "directory": "./site-cloudflare"
+  }
+}

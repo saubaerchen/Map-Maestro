@@ -22,3 +22,7 @@ __pycache__/
 .vscode/
 Thumbs.db
 desktop.ini
+
+# ---- Cloudflare copy (built by scripts/live/build_cloudflare_site.py) ----
+/site-cloudflare/
+/.wrangler/
