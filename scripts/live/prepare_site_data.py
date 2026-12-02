@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import VLR_DIR, load_registry, match_detail  # noqa: E402
 from discover_accounts import try_match, vlr_maps  # noqa: E402
 from core import core_info, passes  # noqa: E402
-from site_config import NAME_ALIASES, SITE_RAW_DIR, TEAMS, in_team_window, site_jsonl  # noqa: E402
+from site_config import NAME_ALIASES, SITE_RAW_DIR, TEAMS, excluded_by_event, in_team_window, site_jsonl  # noqa: E402
 
 
 def add_victim_locations(d, tag):
@@ -73,6 +73,8 @@ def main():
                 continue
             if meta.get("date") and not in_team_window(cfg, meta["date"], meta.get("map")):
                 continue   # team-specific window (min_date / extra_windows), e.g. CGN = Qualifier Playoffs only
+            if excluded_by_event(cfg, meta.get("event"), meta.get("map")):
+                continue   # team-specific event exclusion, e.g. MIR: no Spike Series except Summit
             route = meta.get("route", "eu")
             d = match_detail(mid, route)
             if route == "esports":

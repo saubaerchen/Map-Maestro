@@ -63,6 +63,11 @@ TEAMS = {
                   # Requested by Vincent 2026-11-30.
                   # Map-Info Summit = only 12-01 vs O2G and 10-27 vs TGG (Vincent, 2026-12-02): the IBIT 10-23 vs THE ONE
                   # Summit (stand-in zeddy for Bishepss) was removed from the registry on purpose; do not re-add it.
+                  # Map-Info data (Vincent, 2026-12-02): every game since 2026-11-23, all used (no last-3 cut), no
+                  # Spike Series games — except Summit, which comes only from Spike Series (both Summits above).
+                  "min_date": "2026-11-23", "sample_maps": None,
+                  "extra_windows": [{"from": "2026-09-01", "to": "2026-11-22", "maps": ["Summit"]}],
+                  "exclude_events": ["Spike Series"], "exclude_events_keep_maps": ["Summit"],
                   # Refresh: python scripts/fetch_liquipedia_team_vetoes.py --page MIR --year 2026
                   #          --tag MIR --names "MIR" "MIR Gaming" --out data/staging/mir_vetoes_2026
                   "liquipedia_vetoes": os.path.join(ROOT, "data", "staging", "mir_vetoes_2026.json"),
@@ -74,7 +79,7 @@ TEAMS = {
     "mirvictim": {"prefix": "mirv", "tag": "MIR", "name": "MIR (VictimLoc)",
                   "roster": ["Bishepss", "reblyik", "innersavage", "kospa1n", "Indra"],
                   "esports_source": os.path.join(SITE_RAW_DIR, "mir_2026_raw_responses.jsonl"),
-                  "victim_loc": True,
+                  "victim_loc": True, "sample_maps": None,   # same as MIR: every game, no last-3 cut
                   "veto_copy_of": "mir"},
     "joblife":   {"prefix": "jl", "tag": "JL", "name": "Joblife", "hidden": True,
                   "roster": ["WanZeru", "Sevire", "hoody", "runneR", "soulcas"]},
@@ -196,6 +201,14 @@ def in_team_window(cfg, day, map_name):
         return True
     return any(w["from"] <= day <= w["to"] and map_name in w.get("maps", [map_name])
                for w in cfg.get("extra_windows", []))
+
+
+def excluded_by_event(cfg, event, map_name):
+    """True if a game's event (registry 'event') matches the team's exclude_events prefixes,
+    unless its map is in exclude_events_keep_maps (e.g. MIR: no Spike Series games except Summit)."""
+    if map_name in cfg.get("exclude_events_keep_maps", []):
+        return False
+    return any((event or "").startswith(p) for p in cfg.get("exclude_events", []))
 
 
 def site_jsonl(prefix):

@@ -19,12 +19,18 @@
       "opponent": "F9",
       "matchId": "da798f3c-af7a-4b65-bb78-6f308320fab8",
       "score": "13-5"
+    },
+    {
+      "date": "2026-11-26",
+      "opponent": "MDR",
+      "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+      "score": "13-6"
     }
   ],
   "sites": {
     "A": {
-      "roundCount": 7,
-      "pointCount": 23,
+      "roundCount": 12,
+      "pointCount": 34,
       "points": [
         {
           "site": "A",
@@ -301,12 +307,144 @@
           "opponent": "F9",
           "matchId": "da798f3c-af7a-4b65-bb78-6f308320fab8",
           "score": "13-5"
+        },
+        {
+          "site": "A",
+          "player": "innersavage",
+          "normX": 18.7376,
+          "normY": 65.1579,
+          "roundNum": 0,
+          "plantRoundTimeMs": 55304,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "Bishepss",
+          "normX": 46.5134,
+          "normY": 52.4517,
+          "roundNum": 2,
+          "plantRoundTimeMs": 66681,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "reblyik",
+          "normX": 64.1414,
+          "normY": 16.5093,
+          "roundNum": 6,
+          "plantRoundTimeMs": 30473,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "Bishepss",
+          "normX": 66.0134,
+          "normY": 30.9315,
+          "roundNum": 6,
+          "plantRoundTimeMs": 30473,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "innersavage",
+          "normX": 74.882,
+          "normY": 61.5465,
+          "roundNum": 6,
+          "plantRoundTimeMs": 30473,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "kospa1n",
+          "normX": 75.0068,
+          "normY": 21.1971,
+          "roundNum": 6,
+          "plantRoundTimeMs": 30473,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "Indra",
+          "normX": 74.0864,
+          "normY": 62.0379,
+          "roundNum": 6,
+          "plantRoundTimeMs": 30473,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "reblyik",
+          "normX": 64.5626,
+          "normY": 14.0211,
+          "roundNum": 7,
+          "plantRoundTimeMs": 76185,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "Indra",
+          "normX": 27.3254,
+          "normY": 28.5213,
+          "roundNum": 7,
+          "plantRoundTimeMs": 76185,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "Bishepss",
+          "normX": 70.0772,
+          "normY": 65.3373,
+          "roundNum": 9,
+          "plantRoundTimeMs": 80189,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "A",
+          "player": "innersavage",
+          "normX": 32.0054,
+          "normY": 69.5493,
+          "roundNum": 9,
+          "plantRoundTimeMs": 80189,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
         }
       ]
     },
     "B": {
-      "roundCount": 6,
-      "pointCount": 20,
+      "roundCount": 10,
+      "pointCount": 31,
       "points": [
         {
           "site": "B",
@@ -547,6 +685,138 @@
           "opponent": "F9",
           "matchId": "da798f3c-af7a-4b65-bb78-6f308320fab8",
           "score": "13-5"
+        },
+        {
+          "site": "B",
+          "player": "Bishepss",
+          "normX": 26.4362,
+          "normY": 49.1289,
+          "roundNum": 1,
+          "plantRoundTimeMs": 49635,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "reblyik",
+          "normX": 21.218,
+          "normY": 31.1967,
+          "roundNum": 5,
+          "plantRoundTimeMs": 46711,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "innersavage",
+          "normX": 53.3384,
+          "normY": 30.8067,
+          "roundNum": 5,
+          "plantRoundTimeMs": 46711,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "kospa1n",
+          "normX": 31.5686,
+          "normY": 27.2889,
+          "roundNum": 5,
+          "plantRoundTimeMs": 46711,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "Indra",
+          "normX": 26.0072,
+          "normY": 27.9285,
+          "roundNum": 5,
+          "plantRoundTimeMs": 46711,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "reblyik",
+          "normX": 25.8902,
+          "normY": 30.5805,
+          "roundNum": 8,
+          "plantRoundTimeMs": 21954,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "Bishepss",
+          "normX": 58.3772,
+          "normY": 12.9681,
+          "roundNum": 8,
+          "plantRoundTimeMs": 21954,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "innersavage",
+          "normX": 38.7758,
+          "normY": 20.0193,
+          "roundNum": 8,
+          "plantRoundTimeMs": 21954,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "kospa1n",
+          "normX": 38.0192,
+          "normY": 26.6727,
+          "roundNum": 8,
+          "plantRoundTimeMs": 21954,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "Indra",
+          "normX": 36.5528,
+          "normY": 44.1525,
+          "roundNum": 8,
+          "plantRoundTimeMs": 21954,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
+        },
+        {
+          "site": "B",
+          "player": "Indra",
+          "normX": 32.3408,
+          "normY": 26.6337,
+          "roundNum": 10,
+          "plantRoundTimeMs": 52209,
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "score": "13-6"
         }
       ]
     }
@@ -784,6 +1054,45 @@
           "date": "2026-11-28",
           "opponent": "PXL",
           "score": "13-9"
+        },
+        {
+          "roundNum": 7,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 10470,
+              "players": [
+                {
+                  "player": "reblyik",
+                  "normX": 82.7678,
+                  "normY": 24.7305
+                },
+                {
+                  "player": "Indra",
+                  "normX": 45.9284,
+                  "normY": 28.6383
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 13303,
+              "players": [
+                {
+                  "player": "reblyik",
+                  "normX": 79.835,
+                  "normY": 28.0377
+                },
+                {
+                  "player": "Indra",
+                  "normX": 56.4428,
+                  "normY": 27.1875
+                }
+              ]
+            }
+          ],
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "score": "13-6"
         }
       ]
     },
@@ -959,6 +1268,155 @@
           "date": "2026-11-27",
           "opponent": "F9",
           "score": "13-5"
+        },
+        {
+          "roundNum": 8,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 16216,
+              "players": [
+                {
+                  "player": "reblyik",
+                  "normX": 28.9556,
+                  "normY": 47.1165
+                },
+                {
+                  "player": "Bishepss",
+                  "normX": 25.3832,
+                  "normY": 36.4773
+                },
+                {
+                  "player": "innersavage",
+                  "normX": 17.2946,
+                  "normY": 35.6505
+                },
+                {
+                  "player": "kospa1n",
+                  "normX": 22.4114,
+                  "normY": 31.5009
+                },
+                {
+                  "player": "Indra",
+                  "normX": 31.6622,
+                  "normY": 49.6125
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 16947,
+              "players": [
+                {
+                  "player": "reblyik",
+                  "normX": 28.589,
+                  "normY": 46.3989
+                },
+                {
+                  "player": "Bishepss",
+                  "normX": 25.742,
+                  "normY": 33.2325
+                },
+                {
+                  "player": "innersavage",
+                  "normX": 17.7002,
+                  "normY": 37.5693
+                },
+                {
+                  "player": "kospa1n",
+                  "normX": 20.3054,
+                  "normY": 31.5321
+                },
+                {
+                  "player": "Indra",
+                  "normX": 31.6076,
+                  "normY": 50.2521
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 17811,
+              "players": [
+                {
+                  "player": "reblyik",
+                  "normX": 30.9056,
+                  "normY": 45.8295
+                },
+                {
+                  "player": "Bishepss",
+                  "normX": 22.778,
+                  "normY": 29.7537
+                },
+                {
+                  "player": "kospa1n",
+                  "normX": 16.85,
+                  "normY": 31.8987
+                },
+                {
+                  "player": "Indra",
+                  "normX": 29.5406,
+                  "normY": 52.7637
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 18694,
+              "players": [
+                {
+                  "player": "reblyik",
+                  "normX": 32.411,
+                  "normY": 48.5127
+                },
+                {
+                  "player": "Bishepss",
+                  "normX": 19.6736,
+                  "normY": 29.9175
+                },
+                {
+                  "player": "kospa1n",
+                  "normX": 16.9982,
+                  "normY": 34.8471
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 19814,
+              "players": [
+                {
+                  "player": "reblyik",
+                  "normX": 32.3174,
+                  "normY": 50.3691
+                },
+                {
+                  "player": "Bishepss",
+                  "normX": 16.0856,
+                  "normY": 32.7177
+                },
+                {
+                  "player": "kospa1n",
+                  "normX": 16.9358,
+                  "normY": 34.6209
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 19836,
+              "players": [
+                {
+                  "player": "Bishepss",
+                  "normX": 16.0544,
+                  "normY": 32.7879
+                },
+                {
+                  "player": "kospa1n",
+                  "normX": 16.9358,
+                  "normY": 34.6209
+                }
+              ]
+            }
+          ],
+          "matchId": "caf8d239-9dbe-449c-ae87-cada9222c941",
+          "date": "2026-11-26",
+          "opponent": "MDR",
+          "score": "13-6"
         }
       ]
     }
