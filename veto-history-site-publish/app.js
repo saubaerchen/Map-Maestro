@@ -368,6 +368,60 @@ function passesEconomyFilter(matchId, roundNum) {
   return true;
 }
 
+// Site-stats table under the economy filter: recount from the per-round rows that
+// scripts/live/site_stats_rounds.py adds (same aggregation as build_team_site_stats_bundle.py).
+function siteStatsFromRounds(sideStats, side) {
+  const all = sideStats?.rounds;
+  if (!all) return null;
+  const rows = all.filter(r => passesEconomyFilter(r.m, r.r));
+  const sites = Object.keys(sideStats.sites);
+  // round to 1 decimal like Python's round(v, 1): exact ties (31.25) go to the even digit
+  const r1 = (v) => /\.\d50+$/.test(v.toFixed(20))
+    ? (Math.floor(v * 10) % 2 === 0 ? Math.floor(v * 10) : Math.floor(v * 10) + 1) / 10
+    : Number(v.toFixed(1));
+  const avg = (a) => a.length ? r1(a.reduce((x, y) => x + y, 0) / a.length) : null;
+  const pct = (a, b) => b ? r1(a / b * 100) : null;
+  const n = rows.length;
+  const planted = rows.filter(r => sites.includes(r.s));
+  const kills = rows.filter(r => r.w && r.c === "Elimination").length;
+  const out = { total_rounds: n, all_rounds: all.length, avg_fk_time: avg(rows.filter(r => r.fk != null).map(r => r.fk)), sites: {} };
+  out.won_by_kills = kills; out.pct_won_by_kills = pct(kills, n);
+  if (side === "t") {
+    const det = rows.filter(r => r.w && r.c === "Detonate").length;
+    out.won_by_explosion = det; out.pct_won_by_explosion = pct(det, n);
+    out.rounds_won = kills + det;
+    for (const s of sites) {
+      const p = planted.filter(r => r.s === s), pt = p.map(r => r.pt);
+      out.sites[s] = {
+        plant_count: p.length,
+        pct_plant: pct(p.length, planted.length),
+        pct_win: pct(p.filter(r => r.w).length, p.length),
+        avg_plant_time: avg(pt),
+        min_plant_time: pt.length ? r1(Math.min(...pt)) : null,
+        max_plant_time: pt.length ? r1(Math.max(...pt)) : null,
+        fk_to_plant_avg: avg(p.filter(r => r.fp != null).map(r => r.fp)),
+      };
+    }
+  } else {
+    const defuses = planted.filter(r => r.w).length;
+    out.won_by_defuse = defuses; out.pct_won_by_defuse = pct(defuses, n);
+    out.rounds_won = kills + defuses;
+    for (const s of sites) {
+      const p = planted.filter(r => r.s === s), won = p.filter(r => r.w).length;
+      out.sites[s] = {
+        plant_count: p.length,
+        defuse_count: won,
+        pct_defuse_win: pct(won, p.length),
+        pct_defuse_share: pct(won, defuses),
+        avg_defuse_time: avg(p.filter(r => r.dt != null).map(r => r.dt)),
+        fk_after_plant_avg: avg(p.filter(r => r.fp != null).map(r => r.fp)),
+      };
+    }
+  }
+  out.pct_rounds_won = pct(out.rounds_won, n);
+  return out;
+}
+
 function applyEconomyFilter(items) {
   if (!activeEcoTiers.size && !activeEcoOp && !activeEnemyEco) return items;
   return items.filter(item => {
@@ -1832,9 +1886,23 @@ function renderDefensivePanels(info) {
   if (mapStats) {
     const fmt = (v, suffix = "") => v != null ? `${v}${suffix}` : "—";
     const fmtTime = (v) => v != null ? `${v}s` : "—";
+    const ecoActive = activeEcoTiers.size > 0 || activeEcoOp || activeEnemyEco;
+    const roundsPlayedMarkup = (st) => {
+      const filtered = ecoActive && st.all_rounds != null;
+      return `<div class="sst-rounds-played${filtered ? " sst-rounds-played--filtered" : ""}" title="${filtered ? "Rounds that match the economy filter; every number in the table below counts only these rounds." : "Every round of this side in the games in our data for this map."}">
+        <span class="sst-rp-label">ROUNDS PLAYED</span>
+        <span class="sst-rp-val">${st.total_rounds ?? "—"}</span>
+        ${filtered ? `<span class="sst-rp-of">of ${st.all_rounds} · economy filter</span>` : ""}
+      </div>`;
+    };
+    const summaryColsMarkup = (cols) => `
+      <table class="site-stats-summary sst-summary-cols">
+        <thead><tr>${cols.map(([label]) => `<th style="width:${100 / cols.length}%">${label}</th>`).join("")}</tr></thead>
+        <tbody><tr>${cols.map(([, val]) => `<td>${val}</td>`).join("")}</tr></tbody>
+      </table>`;
 
     if (activeSideView === "t") {
-      const ts = mapStats.t_side;
+      const ts = (ecoActive && siteStatsFromRounds(mapStats.t_side, "t")) || mapStats.t_side;
       const sites = Object.keys(ts.sites);
       const rows = sites.map((site) => {
         const s = ts.sites[site];
@@ -1847,15 +1915,15 @@ function renderDefensivePanels(info) {
           <td>${fmtTime(s.fk_to_plant_avg)}</td>
         </tr>`;
       }).join("");
-      const summaryRows = [
-        ["ROUNDS PLAYED", ts.total_rounds != null ? `${ts.total_rounds}` : "—"],
+      const summaryCols = summaryColsMarkup([
         ["ROUNDS WON", ts.rounds_won != null ? `${ts.rounds_won} (${fmt(ts.pct_rounds_won, "%")})` : "—"],
         ["WON BY KILLS", ts.won_by_kills != null ? `${ts.won_by_kills} (${fmt(ts.pct_won_by_kills, "%")})` : "—"],
         ["WON BY SPIKE EXPLOSION", ts.won_by_explosion != null ? `${ts.won_by_explosion} (${fmt(ts.pct_won_by_explosion, "%")})` : "—"],
         ["AVG FK", ts.avg_fk_time != null ? fmtTime(ts.avg_fk_time) : "—"],
-      ].map(([label, val]) => `<tr><td class="sst-summary-label">${label}</td><td class="sst-summary-val">${val}</td></tr>`).join("");
+      ]);
       siteStatsMarkup = `
         <div class="site-stats-wrap">
+          ${roundsPlayedMarkup(ts)}
           <table class="site-stats-table">
             <thead><tr>
               <th title="Which bombsite (A, B, or C) the row refers to.">SITE</th>
@@ -1867,12 +1935,10 @@ function renderDefensivePanels(info) {
             </tr></thead>
             <tbody>${rows}</tbody>
           </table>
-          <table class="site-stats-summary">
-            <tbody>${summaryRows}</tbody>
-          </table>
+          ${summaryCols}
         </div>`;
     } else {
-      const cs = mapStats.ct_side;
+      const cs = (ecoActive && siteStatsFromRounds(mapStats.ct_side, "ct")) || mapStats.ct_side;
       const sites = Object.keys(cs.sites);
       const rows = sites.map((site) => {
         const s = cs.sites[site];
@@ -1884,15 +1950,15 @@ function renderDefensivePanels(info) {
           <td>${fmtTime(s.fk_after_plant_avg)}</td>
         </tr>`;
       }).join("");
-      const summaryRows = [
-        ["ROUNDS PLAYED", cs.total_rounds != null ? `${cs.total_rounds}` : "—"],
+      const summaryCols = summaryColsMarkup([
         ["ROUNDS WON", cs.rounds_won != null ? `${cs.rounds_won} (${fmt(cs.pct_rounds_won, "%")})` : "—"],
         ["WON BY KILLS", cs.won_by_kills != null ? `${cs.won_by_kills} (${fmt(cs.pct_won_by_kills, "%")})` : "—"],
         ["WON BY DEFUSE", cs.won_by_defuse != null ? `${cs.won_by_defuse} (${fmt(cs.pct_won_by_defuse, "%")})` : "—"],
         ["AVG FK", cs.avg_fk_time != null ? fmtTime(cs.avg_fk_time) : "—"],
-      ].map(([label, val]) => `<tr><td class="sst-summary-label">${label}</td><td class="sst-summary-val">${val}</td></tr>`).join("");
+      ]);
       siteStatsMarkup = `
         <div class="site-stats-wrap">
+          ${roundsPlayedMarkup(cs)}
           <table class="site-stats-table">
             <thead><tr>
               <th title="Which bombsite (A, B, or C) the row refers to.">SITE</th>
@@ -1903,9 +1969,7 @@ function renderDefensivePanels(info) {
             </tr></thead>
             <tbody>${rows}</tbody>
           </table>
-          <table class="site-stats-summary">
-            <tbody>${summaryRows}</tbody>
-          </table>
+          ${summaryCols}
         </div>`;
     }
   }
@@ -2733,7 +2797,7 @@ async function preloadSiteStats(teamKey) {
   allSiteStats[teamKey] = allSiteStats[teamKey] ?? {};
   await Promise.all(maps.map(async (map) => {
     try {
-      const resp = await fetch(`./data/${prefix}_${map.toLowerCase()}_site_stats.json`);
+      const resp = await fetch(`./data/${prefix}_${map.toLowerCase()}_site_stats.json?v=${ECONOMY_DATA_VERSION}`);   // same stamp: wire_site bumps it on every rebuild
       if (!resp.ok) return;
       allSiteStats[teamKey][map] = await resp.json();
     } catch (_) {

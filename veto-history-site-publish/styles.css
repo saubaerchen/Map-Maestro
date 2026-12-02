@@ -1170,6 +1170,64 @@ polyline.pp-round-sel {
   border-bottom: none;
 }
 
+/* Rounds played: sits under the team title, above the site table; purple when the economy filter narrows it */
+.sst-rounds-played {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0 0 8px;
+  font-size: 0.78rem;
+}
+
+.sst-rp-label {
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  color: #555;
+}
+
+.sst-rp-val {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #1a1a1a;
+}
+
+.sst-rp-of {
+  color: #666;
+}
+
+.sst-rounds-played--filtered .sst-rp-val {
+  color: #6d3fc0;
+}
+
+/* Summary as one row of columns (label header + value) */
+.sst-summary-cols {
+  table-layout: fixed;
+}
+
+.sst-summary-cols th {
+  padding: 6px 10px 2px;
+  text-align: left;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #555;
+  white-space: nowrap;
+  border-right: 1px solid rgba(0, 0, 0, 0.13);
+}
+
+.sst-summary-cols td {
+  padding: 2px 10px 7px;
+  font-weight: 600;
+  white-space: nowrap;
+  border-bottom: none;
+  border-right: 1px solid rgba(0, 0, 0, 0.13);
+}
+
+.sst-summary-cols th:last-child,
+.sst-summary-cols td:last-child {
+  border-right: none;
+}
+
 .sst-summary-label {
   font-size: 0.72rem;
   font-weight: 700;

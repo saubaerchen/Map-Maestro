@@ -89,6 +89,8 @@ def build_per_team(key):
     m.TEAM_CONFIG = {pre: {"name": cfg["name"], "prefix": pre, "jsonl": jsonl, "player_prefix": tag + " ",
                            "min_date": MIN_DATE, "maps": {mp: MAP_SITES[mp] for mp in maps}}}
     run_main(m, ["--team", pre])
+    from site_stats_rounds import add_rounds   # per-round rows: the stats table follows the economy filter
+    add_rounds(key, m)
 
     m = load_module("build_map_control_bundle")
     m.MAP_TRANSFORMS = transforms_short()
