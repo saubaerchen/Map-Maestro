@@ -61,6 +61,8 @@ TEAMS = {
                   # Veto view: Kickoff Swiss Stage + Spike Series: IBIT (Playday 6 = forfeit, no veto) from
                   # Liquipedia; Swiss games the stale team Matches page lacks are in manual_vetoes.json.
                   # Requested by Vincent 2026-11-30.
+                  # Map-Info Summit = only 12-01 vs O2G and 10-27 vs TGG (Vincent, 2026-12-02): the IBIT 10-23 vs THE ONE
+                  # Summit (stand-in zeddy for Bishepss) was removed from the registry on purpose; do not re-add it.
                   # Refresh: python scripts/fetch_liquipedia_team_vetoes.py --page MIR --year 2026
                   #          --tag MIR --names "MIR" "MIR Gaming" --out data/staging/mir_vetoes_2026
                   "liquipedia_vetoes": os.path.join(ROOT, "data", "staging", "mir_vetoes_2026.json"),
