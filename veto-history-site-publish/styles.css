@@ -1191,6 +1191,11 @@ polyline.pp-round-sel {
   color: #1a1a1a;
 }
 
+.sst-rp-planted {
+  font-weight: 600;
+  color: #333;
+}
+
 .sst-rp-of {
   color: #666;
 }

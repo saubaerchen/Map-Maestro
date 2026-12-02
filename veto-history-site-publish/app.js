@@ -1892,7 +1892,9 @@ function renderDefensivePanels(info) {
       return `<div class="sst-rounds-played${filtered ? " sst-rounds-played--filtered" : ""}" title="${filtered ? "Rounds that match the economy filter; every number in the table below counts only these rounds." : "Every round of this side in the games in our data for this map."}">
         <span class="sst-rp-label">ROUNDS PLAYED</span>
         <span class="sst-rp-val">${st.total_rounds ?? "—"}</span>
-        ${filtered ? `<span class="sst-rp-of">of ${st.all_rounds} · economy filter</span>` : ""}
+        ${filtered ? `<span class="sst-rp-of">of ${st.all_rounds}</span>` : ""}
+        <span class="sst-rp-planted">(${Object.values(st.sites ?? {}).reduce((n, s) => n + (s.plant_count ?? 0), 0)} ${activeSideView === "t" ? "rounds spike planted" : "rounds enemy planted spike"})</span>
+        ${filtered ? `<span class="sst-rp-of">· economy filter</span>` : ""}
       </div>`;
     };
     const summaryColsMarkup = (cols) => `
