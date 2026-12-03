@@ -11,6 +11,11 @@
      "decider": "Sunset", "scores": {"Summit": "13:9", "Lotus": "12:14", "Sunset": "13:4"}}
   ],
   "mandatory": [
+    {"date": "2026-12-03", "opponent": "Eintracht Frankfurt", "opponentAbbr": "SGE", "score": "2 - 0",
+     "source": "https://www.vlr.gg/795817", "sourceLabel": "vlr.gg", "event": "VCT EMEA: Kickoff EU - Playoffs Semifinal (A)",
+     "_note": "Veto from Liquipedia Match:ID_2XQaRKnorv_R01-M001 (mapveto firstpick=2). VLR lists the same picks/decider but different bans (MDR Haven+Summit, SGE Lotus+Corrode); Liquipedia kept: it matches MDR's Summit-first and SGE's Haven ban pattern. Map scores from VLR 795817.",
+     "steps": [["team", "ban", "Summit"], ["opp", "ban", "Haven"], ["team", "pick", "Bind"], ["opp", "pick", "Abyss"], ["team", "ban", "Corrode"], ["opp", "ban", "Lotus"]],
+     "decider": "Sunset", "scores": {"Bind": "13:11", "Abyss": "13:10"}},
     {"date": "2026-11-28", "opponent": "La Masia", "opponentAbbr": "MSA", "score": "2 - 0",
      "source": "https://liquipedia.net/valorant/Match:ID_rBoOS0SoAe_0002", "sourceLabel": "liquipedia", "event": "VCT EMEA: Kickoff EU - Swiss Stage",
      "steps": [["opp", "ban", "Corrode"], ["team", "ban", "Summit"], ["opp", "pick", "Lotus"], ["team", "pick", "Abyss"], ["opp", "ban", "Sunset"], ["team", "ban", "Haven"]],

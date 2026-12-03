@@ -5,6 +5,70 @@ const vetoHistoryData = {
     "subtitle": "VCT 2027 Kickoff prep — official vetoes since 2026-09-01 (VLR)",
     "rows": [
       {
+        "date": "2026-12-03",
+        "opponent": "Mandatory",
+        "opponentAbbr": "MDR",
+        "score": "0 - 2",
+        "source": "https://www.vlr.gg/795817",
+        "sourceLabel": "vlr.gg",
+        "event": "VCT EMEA: Kickoff EU - Playoffs Semifinal (A)",
+        "decider": "Sunset",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "opp"
+        },
+        "ban2": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "SGE",
+          "ownerKind": "team"
+        },
+        "pick1": {
+          "map": "Bind",
+          "type": "pick",
+          "ownerLabel": "MDR",
+          "ownerKind": "opp",
+          "score": "11:13",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "SGE",
+          "ownerKind": "team",
+          "score": "10:13",
+          "pickLabel": "SGE PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "opp"
+        },
+        "ban4": {
+          "map": "Lotus",
+          "type": "ban",
+          "ownerLabel": "SGE",
+          "ownerKind": "team"
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
+      },
+      {
         "date": "2026-11-27",
         "opponent": "UCAM Esports Club",
         "opponentAbbr": "UCAM",
@@ -6290,6 +6354,70 @@ const vetoHistoryData = {
     "ownerLabel": "MDR",
     "subtitle": "VCT 2027 Kickoff prep — official vetoes since 2026-09-01 (VLR)",
     "rows": [
+      {
+        "date": "2026-12-03",
+        "opponent": "Eintracht Frankfurt",
+        "opponentAbbr": "SGE",
+        "score": "2 - 0",
+        "source": "https://www.vlr.gg/795817",
+        "sourceLabel": "vlr.gg",
+        "event": "VCT EMEA: Kickoff EU - Playoffs Semifinal (A)",
+        "decider": "Sunset",
+        "deciderScore": "",
+        "deciderLabel": "DECIDER",
+        "deciderTeamStartSide": "",
+        "ban1": {
+          "map": "Summit",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "team"
+        },
+        "ban2": {
+          "map": "Haven",
+          "type": "ban",
+          "ownerLabel": "SGE",
+          "ownerKind": "opp"
+        },
+        "pick1": {
+          "map": "Bind",
+          "type": "pick",
+          "ownerLabel": "MDR",
+          "ownerKind": "team",
+          "score": "13:11",
+          "pickLabel": "MDR PICK",
+          "teamStartSide": ""
+        },
+        "pick2": {
+          "map": "Abyss",
+          "type": "pick",
+          "ownerLabel": "SGE",
+          "ownerKind": "opp",
+          "score": "13:10",
+          "pickLabel": "OPPONENT PICK",
+          "teamStartSide": ""
+        },
+        "ban3": {
+          "map": "Corrode",
+          "type": "ban",
+          "ownerLabel": "MDR",
+          "ownerKind": "team"
+        },
+        "ban4": {
+          "map": "Lotus",
+          "type": "ban",
+          "ownerLabel": "SGE",
+          "ownerKind": "opp"
+        },
+        "mapPool": [
+          "Abyss",
+          "Bind",
+          "Corrode",
+          "Haven",
+          "Lotus",
+          "Summit",
+          "Sunset"
+        ]
+      },
       {
         "date": "2026-11-29",
         "opponent": "Enterprise Esports",
