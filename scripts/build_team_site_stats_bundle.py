@@ -419,6 +419,9 @@ def compute_stats(
                 if ps.get("puuid") in team_puuids
                 for kill in ps.get("kills", [])
                 if kill.get("timeSinceRoundStartMillis") is not None
+                # fall deaths / self-kills (Abyss void) are not kills (2026-12-04, as is_real_kill in analyze_nvj_*)
+                and kill.get("killer") != kill.get("victim")
+                and (kill.get("finishingDamage") or {}).get("damageType") != "Fall"
             )
 
             if side == "atk":

@@ -37,7 +37,10 @@ def round_rows(match_obj, team_tag, legacy):
             continue
         kills = sorted(k["timeSinceRoundStartMillis"] for ps in rr.get("playerStats", [])
                        if ps.get("puuid") in puuids for k in ps.get("kills", [])
-                       if k.get("timeSinceRoundStartMillis") is not None)
+                       if k.get("timeSinceRoundStartMillis") is not None
+                       # fall deaths / self-kills are not kills (same filter as the legacy site-stats script)
+                       and k.get("killer") != k.get("victim")
+                       and (k.get("finishingDamage") or {}).get("damageType") != "Fall")
         plant = rr.get("plantRoundTime") or 0
         defuse = rr.get("defuseRoundTime") or 0
         won = rr.get("winningTeam") == team_id
