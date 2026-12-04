@@ -221,9 +221,9 @@ const TEAM_MAP_CONTROL_DATA = Object.fromEntries(
   Object.entries(TEAMS_CONFIG).map(([key, cfg]) => [key, cfg.mapControl])
 );
 const allDefensiveRetake = {};
-const RETAKE_DATA_VERSION = "202612040924";
-const AGENTS_DATA_VERSION = "202612040924";
-const ECONOMY_DATA_VERSION = "202612040924";
+const RETAKE_DATA_VERSION = "202612040932";
+const AGENTS_DATA_VERSION = "202612040932";
+const ECONOMY_DATA_VERSION = "202612040932";
 const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =>
   ["ct", "t"].flatMap(side =>
     cfg.retakeMaps.map(map => ({
@@ -234,7 +234,7 @@ const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =
     }))
   )
 );
-  const MAP_IMAGE_VERSION = "202612040924";
+  const MAP_IMAGE_VERSION = "202612040932";
   const MAP_IMAGE_ASPECTS = {
     Abyss: 1,
     Summit: 1,
@@ -389,7 +389,7 @@ function siteStatsFromRounds(sideStats, side) {
   if (side === "t") {
     const det = rows.filter(r => r.w && r.c === "Detonate").length;
     out.won_by_explosion = det; out.pct_won_by_explosion = pct(det, n);
-    out.rounds_won = kills + det;
+    out.rounds_won = rows.filter(r => r.w).length;
     for (const s of sites) {
       const p = planted.filter(r => r.s === s), pt = p.map(r => r.pt);
       out.sites[s] = {
@@ -405,7 +405,7 @@ function siteStatsFromRounds(sideStats, side) {
   } else {
     const defuses = planted.filter(r => r.w).length;
     out.won_by_defuse = defuses; out.pct_won_by_defuse = pct(defuses, n);
-    out.rounds_won = kills + defuses;
+    out.rounds_won = rows.filter(r => r.w).length;   // every won round, incl. time-out wins
     for (const s of sites) {
       const p = planted.filter(r => r.s === s), won = p.filter(r => r.w).length;
       out.sites[s] = {

@@ -376,11 +376,13 @@ def compute_stats(
     player_prefix: str,
 ) -> dict:
     t_rounds_total = 0
+    t_rounds_won = 0
     t_won_by_kills = 0
     t_won_by_explosion = 0
     t_fk_times: list[float] = []
     t_site: dict[str, dict] = {s: {"plant_count": 0, "win_count": 0, "plant_times": [], "fk_to_plant": []} for s in sites}
     ct_rounds_total = 0
+    ct_rounds_won = 0
     ct_won_by_kills = 0
     ct_fk_times: list[float] = []
     ct_site: dict[str, dict] = {s: {"plant_count": 0, "win_count": 0, "defuse_times": [], "fk_after_plant": []} for s in sites}
@@ -426,6 +428,7 @@ def compute_stats(
 
             if side == "atk":
                 t_rounds_total += 1
+                t_rounds_won += int(team_won)
                 if team_kills_ms:
                     t_fk_times.append(team_kills_ms[0] / 1000)
                 if team_won:
@@ -444,6 +447,7 @@ def compute_stats(
 
             elif side == "def":
                 ct_rounds_total += 1
+                ct_rounds_won += int(team_won)   # every won round, incl. time-out wins (Vincent, 2026-12-04)
                 if team_kills_ms:
                     ct_fk_times.append(team_kills_ms[0] / 1000)
                 if team_won and result_code == "Elimination":
@@ -461,8 +465,6 @@ def compute_stats(
 
     total_plants = sum(t_site[s]["plant_count"] for s in sites)
     total_defuses = sum(ct_site[s]["win_count"] for s in sites)
-    t_rounds_won = t_won_by_kills + t_won_by_explosion
-    ct_rounds_won = ct_won_by_kills + total_defuses
 
     t_output: dict[str, dict] = {}
     for site in sites:

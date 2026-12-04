@@ -73,14 +73,14 @@ def totals(rows, sites, side, legacy):
     out["won_by_kills"] = kills
     if side == "t":
         out["won_by_explosion"] = sum(1 for r in rows if r["w"] and r["c"] == "Detonate")
-        out["rounds_won"] = kills + out["won_by_explosion"]
+        out["rounds_won"] = sum(r["w"] for r in rows)
         out["sites"] = {s: {"plant_count": sum(1 for r in planted if r["s"] == s),
                             "pct_win": pct(sum(r["w"] for r in planted if r["s"] == s), sum(1 for r in planted if r["s"] == s)),
                             "avg_plant_time": avg([r["pt"] for r in planted if r["s"] == s]),
                             "fk_to_plant_avg": avg([r["fp"] for r in planted if r["s"] == s and "fp" in r])} for s in sites}
     else:
         out["won_by_defuse"] = sum(r["w"] for r in planted)
-        out["rounds_won"] = kills + out["won_by_defuse"]
+        out["rounds_won"] = sum(r["w"] for r in rows)   # incl. time-out wins (Vincent, 2026-12-04)
         out["sites"] = {s: {"plant_count": sum(1 for r in planted if r["s"] == s),
                             "defuse_count": sum(r["w"] for r in planted if r["s"] == s),
                             "avg_defuse_time": avg([r["dt"] for r in planted if r["s"] == s and "dt" in r]),
