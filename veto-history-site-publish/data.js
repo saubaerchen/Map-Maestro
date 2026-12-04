@@ -6359,7 +6359,7 @@ const vetoHistoryData = {
         "opponent": "Eintracht Frankfurt",
         "opponentAbbr": "SGE",
         "score": "2 - 0",
-        "source": "https://www.vlr.gg/795817",
+        "source": "https://www.vlr.gg/795817/eintracht-frankfurt-vs-mandatory-vct-2027-emea-kickoff-europe-qualifier-playoffs-playoffs-sf-a",
         "sourceLabel": "vlr.gg",
         "event": "VCT EMEA: Kickoff EU - Playoffs Semifinal (A)",
         "decider": "Sunset",

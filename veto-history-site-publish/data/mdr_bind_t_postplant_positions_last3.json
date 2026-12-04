@@ -3,6 +3,12 @@
   "side": "t",
   "selectedMaps": [
     {
+      "date": "2026-12-03",
+      "opponent": "SGE",
+      "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+      "score": "13-11"
+    },
+    {
       "date": "2026-11-27",
       "opponent": "AURA",
       "matchId": "8e5f7776-34a5-49d0-821a-c974a7b19c4b",
@@ -11,9 +17,153 @@
   ],
   "sites": {
     "A": {
-      "roundCount": 4,
-      "pointCount": 12,
+      "roundCount": 8,
+      "pointCount": 24,
       "points": [
+        {
+          "site": "A",
+          "player": "starxo",
+          "normX": 68.0486,
+          "normY": 34.6768,
+          "roundNum": 14,
+          "plantRoundTimeMs": 52560,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "Kicks",
+          "normX": 78.4503,
+          "normY": 26.8829,
+          "roundNum": 14,
+          "plantRoundTimeMs": 52560,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "MiniBoo",
+          "normX": 17.285,
+          "normY": 26.3401,
+          "roundNum": 14,
+          "plantRoundTimeMs": 52560,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "runneR",
+          "normX": 53.2868,
+          "normY": 51.6393,
+          "roundNum": 14,
+          "plantRoundTimeMs": 52560,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "starxo",
+          "normX": 76.4148,
+          "normY": 32.246,
+          "roundNum": 16,
+          "plantRoundTimeMs": 66939,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "Kicks",
+          "normX": 74.7923,
+          "normY": 35.6503,
+          "roundNum": 16,
+          "plantRoundTimeMs": 66939,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "starxo",
+          "normX": 64.0189,
+          "normY": 43.4088,
+          "roundNum": 19,
+          "plantRoundTimeMs": 59420,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "Kicks",
+          "normX": 75.7776,
+          "normY": 39.8983,
+          "roundNum": 19,
+          "plantRoundTimeMs": 59420,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "runneR",
+          "normX": 74.1669,
+          "normY": 35.7978,
+          "roundNum": 19,
+          "plantRoundTimeMs": 59420,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "Veqaj",
+          "normX": 79.8604,
+          "normY": 35.6503,
+          "roundNum": 19,
+          "plantRoundTimeMs": 59420,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "runneR",
+          "normX": 68.7212,
+          "normY": 34.8656,
+          "roundNum": 20,
+          "plantRoundTimeMs": 28894,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "A",
+          "player": "Veqaj",
+          "normX": 66.9984,
+          "normY": 41.8512,
+          "roundNum": 20,
+          "plantRoundTimeMs": 28894,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
         {
           "site": "A",
           "player": "runneR",
@@ -161,9 +311,237 @@
       ]
     },
     "B": {
-      "roundCount": 5,
-      "pointCount": 19,
+      "roundCount": 10,
+      "pointCount": 38,
       "points": [
+        {
+          "site": "B",
+          "player": "starxo",
+          "normX": 35.8877,
+          "normY": 28.234,
+          "roundNum": 12,
+          "plantRoundTimeMs": 58284,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "Kicks",
+          "normX": 31.1736,
+          "normY": 26.1808,
+          "roundNum": 12,
+          "plantRoundTimeMs": 58284,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "MiniBoo",
+          "normX": 27.8342,
+          "normY": 31.3138,
+          "roundNum": 12,
+          "plantRoundTimeMs": 58284,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "Veqaj",
+          "normX": 29.0968,
+          "normY": 56.6484,
+          "roundNum": 12,
+          "plantRoundTimeMs": 58284,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "starxo",
+          "normX": 27.3563,
+          "normY": 30.1043,
+          "roundNum": 17,
+          "plantRoundTimeMs": 39379,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "Kicks",
+          "normX": 34.3478,
+          "normY": 51.5862,
+          "roundNum": 17,
+          "plantRoundTimeMs": 39379,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "MiniBoo",
+          "normX": 21.12,
+          "normY": 22.8827,
+          "roundNum": 17,
+          "plantRoundTimeMs": 39379,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "Veqaj",
+          "normX": 18.701,
+          "normY": 31.5203,
+          "roundNum": 17,
+          "plantRoundTimeMs": 39379,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "MiniBoo",
+          "normX": 34.4245,
+          "normY": 25.3548,
+          "roundNum": 18,
+          "plantRoundTimeMs": 86412,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "runneR",
+          "normX": 33.8227,
+          "normY": 36.9778,
+          "roundNum": 18,
+          "plantRoundTimeMs": 86412,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "Veqaj",
+          "normX": 27.3563,
+          "normY": 30.3462,
+          "roundNum": 18,
+          "plantRoundTimeMs": 86412,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "starxo",
+          "normX": 27.3563,
+          "normY": 30.1043,
+          "roundNum": 21,
+          "plantRoundTimeMs": 44460,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "Kicks",
+          "normX": 32.6368,
+          "normY": 39.4617,
+          "roundNum": 21,
+          "plantRoundTimeMs": 44460,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "MiniBoo",
+          "normX": 20.1878,
+          "normY": 35.1724,
+          "roundNum": 21,
+          "plantRoundTimeMs": 44460,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "Veqaj",
+          "normX": 35.8641,
+          "normY": 26.7885,
+          "roundNum": 21,
+          "plantRoundTimeMs": 44460,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "Kicks",
+          "normX": 22.3708,
+          "normY": 38.677,
+          "roundNum": 23,
+          "plantRoundTimeMs": 50261,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "MiniBoo",
+          "normX": 30.8078,
+          "normY": 30.1043,
+          "roundNum": 23,
+          "plantRoundTimeMs": 50261,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "runneR",
+          "normX": 31.3683,
+          "normY": 28.3638,
+          "roundNum": 23,
+          "plantRoundTimeMs": 50261,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
+        {
+          "site": "B",
+          "player": "Veqaj",
+          "normX": 20.4592,
+          "normY": 45.6508,
+          "roundNum": 23,
+          "plantRoundTimeMs": 50261,
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "score": "13-11"
+        },
         {
           "site": "B",
           "player": "runneR",
@@ -399,6 +777,232 @@
     "B": {
       "rounds": [
         {
+          "roundNum": 17,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 12261,
+              "players": [
+                {
+                  "player": "starxo",
+                  "normX": 20.7129,
+                  "normY": 53.5922
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 34.69,
+                  "normY": 51.5862
+                },
+                {
+                  "player": "MiniBoo",
+                  "normX": 28.79,
+                  "normY": 31.3256
+                },
+                {
+                  "player": "Veqaj",
+                  "normX": 25.0553,
+                  "normY": 41.5031
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 17912,
+              "players": [
+                {
+                  "player": "starxo",
+                  "normX": 21.1259,
+                  "normY": 41.9161
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 37.9999,
+                  "normY": 44.9841
+                },
+                {
+                  "player": "MiniBoo",
+                  "normX": 25.2205,
+                  "normY": 28.7591
+                },
+                {
+                  "player": "Veqaj",
+                  "normX": 25.7987,
+                  "normY": 40.9072
+                }
+              ]
+            }
+          ],
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "score": "13-11"
+        },
+        {
+          "roundNum": 18,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 13560,
+              "players": [
+                {
+                  "player": "MiniBoo",
+                  "normX": 18.0048,
+                  "normY": 32.8065
+                },
+                {
+                  "player": "runneR",
+                  "normX": 35.8228,
+                  "normY": 43.6684
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 14860,
+              "players": [
+                {
+                  "player": "runneR",
+                  "normX": 35.3154,
+                  "normY": 43.9221
+                }
+              ]
+            }
+          ],
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "score": "13-11"
+        },
+        {
+          "roundNum": 21,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 13698,
+              "players": [
+                {
+                  "player": "starxo",
+                  "normX": 25.4388,
+                  "normY": 39.6918
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 31.0025,
+                  "normY": 40.5709
+                },
+                {
+                  "player": "MiniBoo",
+                  "normX": 20.1878,
+                  "normY": 36.5294
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 13716,
+              "players": [
+                {
+                  "player": "starxo",
+                  "normX": 25.4388,
+                  "normY": 39.6918
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 30.9907,
+                  "normY": 40.5532
+                },
+                {
+                  "player": "MiniBoo",
+                  "normX": 20.1878,
+                  "normY": 36.5294
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 14703,
+              "players": [
+                {
+                  "player": "starxo",
+                  "normX": 24.8193,
+                  "normY": 40.2464
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 30.1588,
+                  "normY": 39.562
+                },
+                {
+                  "player": "MiniBoo",
+                  "normX": 20.2291,
+                  "normY": 36.6592
+                }
+              ]
+            }
+          ],
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "score": "13-11"
+        },
+        {
+          "roundNum": 23,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 15432,
+              "players": [
+                {
+                  "player": "Kicks",
+                  "normX": 15.9516,
+                  "normY": 42.2819
+                },
+                {
+                  "player": "MiniBoo",
+                  "normX": 23.7278,
+                  "normY": 30.5114
+                },
+                {
+                  "player": "Veqaj",
+                  "normX": 21.769,
+                  "normY": 42.2937
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 16762,
+              "players": [
+                {
+                  "player": "Kicks",
+                  "normX": 18.17,
+                  "normY": 43.4088
+                },
+                {
+                  "player": "MiniBoo",
+                  "normX": 23.9461,
+                  "normY": 31.1545
+                },
+                {
+                  "player": "Veqaj",
+                  "normX": 22.2705,
+                  "normY": 42.8247
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 19154,
+              "players": [
+                {
+                  "player": "Kicks",
+                  "normX": 19.6155,
+                  "normY": 46.5889
+                },
+                {
+                  "player": "Veqaj",
+                  "normX": 20.7424,
+                  "normY": 41.7332
+                }
+              ]
+            }
+          ],
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "score": "13-11"
+        },
+        {
           "roundNum": 18,
           "snapshots": [
             {
@@ -436,6 +1040,84 @@
     },
     "A": {
       "rounds": [
+        {
+          "roundNum": 19,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 11698,
+              "players": [
+                {
+                  "player": "starxo",
+                  "normX": 69.736,
+                  "normY": 56.5953
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 79.8958,
+                  "normY": 43.2731
+                },
+                {
+                  "player": "runneR",
+                  "normX": 64.8508,
+                  "normY": 35.3199
+                },
+                {
+                  "player": "Veqaj",
+                  "normX": 78.9695,
+                  "normY": 36.4586
+                }
+              ]
+            },
+            {
+              "timeSincePlantMs": 16391,
+              "players": [
+                {
+                  "player": "starxo",
+                  "normX": 57.4404,
+                  "normY": 52.3237
+                },
+                {
+                  "player": "Kicks",
+                  "normX": 79.2999,
+                  "normY": 43.1256
+                },
+                {
+                  "player": "Veqaj",
+                  "normX": 76.1021,
+                  "normY": 33.2667
+                }
+              ]
+            }
+          ],
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "score": "13-11"
+        },
+        {
+          "roundNum": 20,
+          "snapshots": [
+            {
+              "timeSincePlantMs": 19742,
+              "players": [
+                {
+                  "player": "runneR",
+                  "normX": 80.9519,
+                  "normY": 35.6975
+                },
+                {
+                  "player": "Veqaj",
+                  "normX": 60.4671,
+                  "normY": 35.2137
+                }
+              ]
+            }
+          ],
+          "matchId": "e0d4f833-baa5-4674-9c61-52b313d528d6",
+          "date": "2026-12-03",
+          "opponent": "SGE",
+          "score": "13-11"
+        },
         {
           "roundNum": 19,
           "snapshots": [

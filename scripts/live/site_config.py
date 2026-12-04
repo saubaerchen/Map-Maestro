@@ -54,9 +54,10 @@ NAME_ALIASES = {"sizo": "sizovskyy", "Darxcioo": "Darxcio", "Buld": "BULD"}
 # key = site team key (TEAMS_CONFIG), prefix = file prefix (= registry key), tag = VLR team tag
 # roster = players coloured with the palette (current Kickoff roster first); others get STANDIN_COLOR.
 TEAMS = {
-    "eintracht": {"prefix": "sge", "tag": "SGE", "name": "Eintracht Frankfurt",
+    # 2026-12-04: Eintracht, MIR and MIR (VictimLoc) hidden on Vincent's request (dropdown = Mandatory + CGN).
+    "eintracht": {"prefix": "sge", "tag": "SGE", "name": "Eintracht Frankfurt", "hidden": True,
                   "roster": ["azury", "musashi", "Fizzy", "foe", "H1ber"]},
-    "mir":       {"prefix": "mir", "tag": "MIR", "name": "MIR",
+    "mir":       {"prefix": "mir", "tag": "MIR", "name": "MIR", "hidden": True,
                   "roster": ["Bishepss", "reblyik", "innersavage", "kospa1n", "Indra"],
                   # Veto view: Kickoff Swiss Stage + Spike Series: IBIT (Playday 6 = forfeit, no veto) from
                   # Liquipedia; Swiss games the stale team Matches page lacks are in manual_vetoes.json.
@@ -76,7 +77,7 @@ TEAMS = {
     # MIR (VictimLoc), requested by Vincent 2026-11-30: MIR's exact games (copied from MIR's prepared site data),
     # plus each MIR death's victimLocation in that kill's playerLocations (like F9 Eicar (VictimLoc)).
     # Run prepare_site_data for mir first. Veto view = MIR's (veto_copy_of).
-    "mirvictim": {"prefix": "mirv", "tag": "MIR", "name": "MIR (VictimLoc)",
+    "mirvictim": {"prefix": "mirv", "tag": "MIR", "name": "MIR (VictimLoc)", "hidden": True,
                   "roster": ["Bishepss", "reblyik", "innersavage", "kospa1n", "Indra"],
                   "esports_source": os.path.join(SITE_RAW_DIR, "mir_2026_raw_responses.jsonl"),
                   "victim_loc": True, "sample_maps": None,   # same as MIR: every game, no last-3 cut
@@ -147,8 +148,12 @@ TEAMS = {
                     # Liquipedia match pages (the UCAM team Matches page did not list them yet). Requested 2026-11-29.
                     "veto_since": "2026-11-25",
                     "veto_subtitle": "VCT 2027 Kickoff Qualifier Playoffs — official vetoes (Liquipedia)"},
+    # Mandatory Map-Info (Vincent, 2026-12-04): every official game since 2026-11-01, all used (no last-3 cut).
+    # = Kickoff Qualifier Playoffs Swiss Stage 11-25..11-29 + Playoffs SF vs Eintracht 12-03 (no other official
+    # Mandatory games since 07-11 on VLR/Liquipedia).
     "mandatory":   {"prefix": "mdr", "tag": "MDR", "name": "Mandatory",
-                    "roster": ["Veqaj", "starxo", "runneR", "Kicks", "MiniBoo"]},
+                    "roster": ["Veqaj", "starxo", "runneR", "Kicks", "MiniBoo"],
+                    "min_date": "2026-11-01", "sample_maps": None},
     "enterprise":  {"prefix": "ep", "tag": "EP", "name": "Enterprise Esports", "hidden": True,
                     "roster": ["sh1n", "rexxtoned", "iluri", "koshmaras", "stonezy"],
                     # Veto view: every 2026 veto from Liquipedia (+ tournament map pool), requested 2026-11-26.
