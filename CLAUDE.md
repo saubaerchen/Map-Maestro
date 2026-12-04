@@ -69,7 +69,7 @@ $port=4173
 ### Map-Info view panels
 
 - **Position at First Kill** — player positions at FK moment, grouped by timing (<10s / <20s / <30s). Data from analysis JSONs.
-- **Position OP-Kill** — sniper kills (Operator + Marshal) by SGE on CT side. Data computed at build time from raw JSONL.
+- **Position OP-Kill / All Sniper Kills** — sniper kills (Operator + Outlaw + Marshal, `SNIPER_UUIDS` in `build_sge_defensive_early_bundle.py`; verified 2026-12-04) by the team, both sides. Data computed at build time from raw JSONL.
 - **All First Kills** — every first kill event on the map, not scoped to timing thresholds.
 - **Map Control** — player positioning across 3 time windows into the round.
 - **Rotation Patterns** — per-round player trails showing rotations.
