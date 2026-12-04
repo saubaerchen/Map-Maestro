@@ -221,9 +221,9 @@ const TEAM_MAP_CONTROL_DATA = Object.fromEntries(
   Object.entries(TEAMS_CONFIG).map(([key, cfg]) => [key, cfg.mapControl])
 );
 const allDefensiveRetake = {};
-const RETAKE_DATA_VERSION = "202612040858";
-const AGENTS_DATA_VERSION = "202612040858";
-const ECONOMY_DATA_VERSION = "202612040858";
+const RETAKE_DATA_VERSION = "202612040905";
+const AGENTS_DATA_VERSION = "202612040905";
+const ECONOMY_DATA_VERSION = "202612040905";
 const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =>
   ["ct", "t"].flatMap(side =>
     cfg.retakeMaps.map(map => ({
@@ -234,7 +234,7 @@ const RETAKE_DATA_SOURCES = Object.entries(TEAMS_CONFIG).flatMap(([team, cfg]) =
     }))
   )
 );
-  const MAP_IMAGE_VERSION = "202612040858";
+  const MAP_IMAGE_VERSION = "202612040905";
   const MAP_IMAGE_ASPECTS = {
     Abyss: 1,
     Summit: 1,
@@ -2821,11 +2821,18 @@ async function preloadPostPlantData() {
   }
 }
 
-async function preloadRetakeData() {
-  for (const source of RETAKE_DATA_SOURCES) {
+// Retake/post-plant files are loaded per team, in parallel, only for teams that can be shown
+// (dropdown teams + a hidden team opened via the URL hash). Loading every built team one file at a
+// time made the panel wait ~40 s on the live site (2026-12-04).
+const retakeRequested = new Set();
+async function preloadRetakeData(teams = [...teamOrder, activeTeam]) {
+  const todo = [...new Set(teams)].filter(t => t && !retakeRequested.has(t));
+  if (!todo.length) return;
+  todo.forEach(t => retakeRequested.add(t));
+  await Promise.all(RETAKE_DATA_SOURCES.filter(s => todo.includes(s.team)).map(async (source) => {
     try {
       const resp = await fetch(source.url, { cache: "no-store" });
-      if (!resp.ok) continue;
+      if (!resp.ok) return;
       const payload = await resp.json();
       allDefensiveRetake[source.team] ||= {};
       allDefensiveRetake[source.team][source.side] ||= {};
@@ -2833,7 +2840,7 @@ async function preloadRetakeData() {
     } catch (_error) {
       reportDataError(`${source.team} retake/${source.side}/${source.map} (network error)`);
     }
-  }
+  }));
   renderMapInfo();
 }
 
@@ -3227,6 +3234,7 @@ window.addEventListener("hashchange", () => {
   if (view === activeView && team === activeTeam) return;
   applyHash();
   render();
+  preloadRetakeData([activeTeam]);
 });
 
 applyHash();
